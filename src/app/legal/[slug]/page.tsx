@@ -5,6 +5,7 @@ import { Header } from "@/components/Header";
 import { PageBackground } from "@/components/PageBackground";
 import { SiteFooter } from "@/components/SiteFooter";
 import { LEGAL_PAGES, getLegalPage } from "@/lib/legal/pages";
+import { getOperatorLabel, hasCompanyRequisites } from "@/lib/company";
 
 export function generateStaticParams() {
   return LEGAL_PAGES.map((page) => ({ slug: page.slug }));
@@ -62,7 +63,14 @@ export default async function LegalDocumentPage({
           ))}
         </div>
         <p className="mt-12 border-t border-white/10 pt-6 text-xs leading-relaxed text-white/35">
-          {"\u0420\u0435\u043a\u0432\u0438\u0437\u0438\u0442\u044b \u044e\u0440\u0438\u0434\u0438\u0447\u0435\u0441\u043a\u043e\u0433\u043e \u043b\u0438\u0446\u0430 \u043c\u043e\u0433\u0443\u0442 \u0431\u044b\u0442\u044c \u0434\u043e\u043f\u043e\u043b\u043d\u0435\u043d\u044b \u043f\u043e\u0437\u0436\u0435."}
+          Оператор: {getOperatorLabel()}.{" "}
+          {hasCompanyRequisites() ? (
+            <Link href="/about" className="underline-offset-2 hover:underline">
+              Полные реквизиты на странице «О компании»
+            </Link>
+          ) : (
+            "Реквизиты юридического лица будут опубликованы после оформления карточки предприятия."
+          )}
         </p>
       </article>
       <SiteFooter />

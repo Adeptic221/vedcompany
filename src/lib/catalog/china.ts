@@ -1,6 +1,8 @@
 import type { Car } from "@/types/car";
 import { isRussiaCar } from "@/lib/catalog/russia";
 
+export { isRussiaCar };
+
 const CHINA_BRAND_SLUGS = new Set([
   "byd",
   "geely",
@@ -71,6 +73,13 @@ export function isChinaCar(car: Pick<Car, "country" | "brandSlug">): boolean {
 }
 
 export function withoutChinaCars<T extends Pick<Car, "country" | "brandSlug">>(cars: T[]): T[] {
-  // Also drop Russian domestic brands — catalog is import-only (no China, no Russia).
+  // Legacy helper: previously the public catalog hid China. Prefer importCatalogCars.
   return cars.filter((car) => !isChinaCar(car) && !isRussiaCar(car));
+}
+
+/** Public catalog: Autohome / import cars including China; exclude Russian domestic brands. */
+export function importCatalogCars<T extends Pick<Car, "country" | "brandSlug">>(
+  cars: T[]
+): T[] {
+  return cars.filter((car) => !isRussiaCar(car));
 }

@@ -3,6 +3,7 @@ import { Header } from "@/components/Header";
 import { VedLogoMark } from "@/components/VedLogo";
 import { PageBackground } from "@/components/PageBackground";
 import { SiteFooter } from "@/components/SiteFooter";
+import { CompanyRequisites } from "@/components/CompanyRequisites";
 
 export const metadata: Metadata = {
   title: "О компании",
@@ -101,7 +102,9 @@ export default function AboutPage() {
           </li>
         </ul>
 
-        <div className="mt-14 border border-white/10 bg-white/[0.03] p-6 text-sm leading-relaxed text-white/50">
+        <CompanyRequisites className="mt-14" />
+
+        <div className="mt-8 border border-white/10 bg-white/[0.03] p-6 text-sm leading-relaxed text-white/50">
           <h2 className="text-xs uppercase tracking-[0.2em] text-white/55">Важно знать</h2>
           <p className="mt-3">
             Сведения об автомобилях на сайте носят ознакомительный характер. Итоговая цена,

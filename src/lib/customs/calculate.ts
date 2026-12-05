@@ -34,7 +34,8 @@ export interface CustomsResult {
   source: "tks.ru" | "estimate";
 }
 
-const DEFAULT_EURO_RATE = 98;
+/** Fallback if env/CBR unavailable — keep near current CBR, not an old peak. */
+const DEFAULT_EURO_RATE = 90.5;
 
 /** Preferential recycling (физлицо, личное пользование): base 20_000 × 0.17 / 0.26. */
 const RECYCLING_PREF_NEW = 3_400;
@@ -247,4 +248,51 @@ export function parsePowerHp(powerStr: string): number | undefined {
 
 export function carAgeYears(year: number, now = new Date()): number {
   return Math.max(0, now.getFullYear() - year);
+}
+
+export type CustomsAgeBand = {
+  key: "under3" | "from3to5" | "over5";
+  ageYears: number;
+  label: string;
+  shortLabel: string;
+  hint: string;
+};
+
+/** Client-facing explanation of how age changes personal-import customs. */
+export function getCustomsAgeBand(
+  yearOrAge: number,
+  opts?: { asAge?: boolean; now?: Date }
+): CustomsAgeBand {
+  const ageYears = opts?.asAge
+    ? Math.max(0, yearOrAge)
+    : carAgeYears(yearOrAge, opts?.now);
+
+  if (ageYears <= 3) {
+    return {
+      key: "under3",
+      ageYears,
+      label: "до 3 лет",
+      shortLabel: "до 3 лет",
+      hint:
+        "Для авто младше 3 лет пошлина считается от стоимости и объёма двигателя (единая ставка). Обычно это самый «дорогой» возрастной коридор по таможне.",
+    };
+  }
+  if (ageYears <= 5) {
+    return {
+      key: "from3to5",
+      ageYears,
+      label: "от 3 до 5 лет",
+      shortLabel: "3–5 лет",
+      hint:
+        "Для авто 3–5 лет пошлина идёт от объёма двигателя (€/см³). Часто выгоднее, чем у новых, но утильсбор уже выше льготного «нового».",
+    };
+  }
+  return {
+    key: "over5",
+    ageYears,
+    label: "старше 5 лет",
+    shortLabel: "5+ лет",
+    hint:
+      "Для авто старше 5 лет ставка €/см³ выше, чем в коридоре 3–5 лет. На сайте таможня уже пересчитана под год выпуска этой машины.",
+  };
 }

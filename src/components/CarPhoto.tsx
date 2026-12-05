@@ -1,7 +1,7 @@
 "use client";
 
 import Image from "next/image";
-import { useState } from "react";
+import { useMemo, useState } from "react";
 import { normalizeCarPhotoUrl } from "@/lib/catalog/photo-url";
 
 type Props = {
@@ -14,6 +14,22 @@ type Props = {
   fallbackLabel?: string;
 };
 
+function toDisplaySrc(url: string): string {
+  try {
+    const parsed = new URL(url);
+    if (
+      parsed.hostname === "upload.wikimedia.org" ||
+      parsed.hostname.endsWith(".autoimg.cn") ||
+      parsed.hostname.endsWith(".autohome.com.cn")
+    ) {
+      return `/api/car-photo?u=${encodeURIComponent(url)}`;
+    }
+    return url;
+  } catch {
+    return url;
+  }
+}
+
 export function CarPhoto({
   src,
   alt,
@@ -24,9 +40,13 @@ export function CarPhoto({
   fallbackLabel,
 }: Props) {
   const normalized = normalizeCarPhotoUrl(src);
+  const displaySrc = useMemo(
+    () => (normalized ? toDisplaySrc(normalized) : undefined),
+    [normalized]
+  );
   const [failed, setFailed] = useState(false);
 
-  if (!normalized || failed) {
+  if (!displaySrc || failed) {
     return (
       <div
         className="flex h-full w-full items-center justify-center"
@@ -41,7 +61,7 @@ export function CarPhoto({
 
   return (
     <Image
-      src={normalized}
+      src={displaySrc}
       alt={alt}
       fill
       className={className}

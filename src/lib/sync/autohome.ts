@@ -4,6 +4,7 @@ import { autohomeDemoCars } from "@/data/cars.autohome-demo";
 import { convertCnyToRub } from "@/lib/exchange/vtb";
 import {
   calculateCustoms,
+  getEuroRate,
   parseEngineVolumeCc,
   parsePowerHp,
 } from "@/lib/customs/calculate";
@@ -314,6 +315,7 @@ export async function mapAutohomeToCatalog(raw: AutohomeRawCar, exchangeRate: Vt
     ageYears,
     fuel: raw.specs.fuel,
     powerHp: parsePowerHp(raw.specs.power),
+    euroRate: getEuroRate(),
   });
   return {
     id: raw.sourceId,

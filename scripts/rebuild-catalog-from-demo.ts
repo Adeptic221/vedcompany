@@ -1,11 +1,12 @@
 /**
- * Rebuild data/cars.catalog.json from autohomeDemoCars (non-China) with current customs math.
+ * Rebuild data/cars.catalog.json from autohomeDemoCars (non-China only).
  * Usage: npx --yes tsx scripts/rebuild-catalog-from-demo.ts
  */
 import fs from "fs";
 import path from "path";
 import { autohomeDemoCars } from "../src/data/cars.autohome-demo.ts";
-import { withoutChinaCars } from "../src/lib/catalog/china.ts";
+import { isChinaCar, withoutChinaCars } from "../src/lib/catalog/china.ts";
+import { isRussiaCar } from "../src/lib/catalog/russia.ts";
 
 const ROOT = path.join(__dirname, "..");
 const OUT = path.join(ROOT, "data", "cars.catalog.json");
@@ -16,17 +17,8 @@ const cars = withoutChinaCars(autohomeDemoCars).sort((a, b) => {
   return a.year - b.year;
 });
 
-const china = cars.filter(
-  (c) =>
-    /china|китай/i.test(c.country || "") ||
-    ["byd", "geely", "chery", "haval", "changan"].includes(c.brandSlug)
-);
-const russia = cars.filter(
-  (c) =>
-    /russia|россия/i.test(c.country || "") ||
-    ["lada", "vaz", "uaz", "gaz", "moskvich"].includes(c.brandSlug)
-);
-
+const china = cars.filter((c) => isChinaCar(c));
+const russia = cars.filter((c) => isRussiaCar(c));
 if (china.length) {
   console.error("China cars leaked:", china.map((c) => c.id));
   process.exit(1);
@@ -39,26 +31,21 @@ if (russia.length) {
 fs.writeFileSync(OUT, JSON.stringify(cars, null, 2) + "\n", "utf8");
 
 const years: Record<number, number> = {};
-const prices = cars.map((c) => c.price).sort((a, b) => a - b);
+const brands = new Set<string>();
 cars.forEach((c) => {
   years[c.year] = (years[c.year] || 0) + 1;
+  brands.add(c.brand);
 });
-
-const cheapest = [...cars].sort((a, b) => a.price - b.price).slice(0, 8);
 
 console.log(
   JSON.stringify(
     {
       count: cars.length,
+      brands: brands.size,
+      brandList: [...brands].sort(),
+      yearMin: Math.min(...cars.map((c) => c.year)),
+      yearMax: Math.max(...cars.map((c) => c.year)),
       years,
-      minPrice: prices[0],
-      under1M: prices.filter((p) => p < 1_000_000).length,
-      under1_2M: prices.filter((p) => p <= 1_200_000).length,
-      sampleCustoms: cars
-        .filter((c) => /rio|polo|solaris|rapid|corolla/i.test(c.model))
-        .slice(0, 12)
-        .map((c) => `${c.id} price=${c.price} customs=${c.customsCost}`),
-      cheapest: cheapest.map((c) => `${c.brand} ${c.model} ${c.year} ${c.price}`),
     },
     null,
     2

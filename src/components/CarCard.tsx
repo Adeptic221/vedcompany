@@ -1,6 +1,7 @@
 import Link from "next/link";
 import type { Car } from "@/types/car";
 import { carTypeLabels, formatCarEngine, formatPrice, getTotalPrice } from "@/data/cars";
+import { fallbackPhotoForType } from "@/data/demo-car-photos";
 import { AddToCartButton } from "@/components/AddToCartButton";
 import { AddToFavoritesButton } from "@/components/AddToFavoritesButton";
 import { CarPhoto } from "@/components/CarPhoto";
@@ -20,6 +21,7 @@ export function CarCard({ car }: { car: Car }) {
             sizes="400px"
             fallbackColor={car.imageColor}
             fallbackLabel={car.brand}
+            fallbackSrc={fallbackPhotoForType(car.type, car.id)}
           />
           <span className="absolute bottom-3 left-3 rounded bg-black/40 px-2 py-1 text-xs text-white/80">
             {carTypeLabels[car.type]}

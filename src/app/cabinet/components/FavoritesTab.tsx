@@ -3,6 +3,7 @@
 import Link from "next/link";
 import type { Car } from "@/types/car";
 import { formatCarEngine, formatPrice, getTotalPrice } from "@/data/cars";
+import { fallbackPhotoForType } from "@/data/demo-car-photos";
 import { useCart } from "@/context/CartContext";
 import { CarPhoto } from "@/components/CarPhoto";
 
@@ -61,6 +62,7 @@ export function FavoritesTab({ cars }: { cars: Car[] }) {
                   sizes="96px"
                   fallbackColor={car.imageColor}
                   fallbackLabel={car.brand.slice(0, 2)}
+                  fallbackSrc={fallbackPhotoForType(car.type, car.id)}
                 />
               </div>
               <div className="min-w-0">

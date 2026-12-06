@@ -2,234 +2,78 @@ import type { CarType } from "@/types/car";
 
 /** Stable slug — year variants of the same model share one photo. */
 export function modelPhotoKey(brandSlug: string, model: string): string {
-  const slug = model.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+  const slug = model
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-|-$/g, "");
   return `${brandSlug}:${slug}`;
 }
 
-/** Exact model photos from Wikimedia (Wikipedia lead images). */
-const MODEL_PHOTOS: Record<string, string> = {
-  "aito:m5": "https://upload.wikimedia.org/wikipedia/commons/4/47/2022_Seres_AITO_M5_%28front%29.jpg",
-  "aito:m7": "https://upload.wikimedia.org/wikipedia/commons/6/6f/AITO_M7_II_008.jpg",
-  "aito:m9": "https://upload.wikimedia.org/wikipedia/commons/1/17/AITO_M9_II_003.jpg",
-  "audi:a4": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Audi_A4_B9_Limousine_1X7A4456.jpg",
-  "audi:a6": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Audi_A6_C8.jpg",
-  "audi:q5": "https://upload.wikimedia.org/wikipedia/commons/0/09/Audi_Q5_45_TFSI_quattro_%282021%29_%2852182104894%29.jpg",
-  "audi:q7": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Audi_Q7_4M_FL2_3.0_V6_MHEV_quattro_Satellite_Silver_Metallic_01_%28cropped%29.jpg",
-  "chevrolet:equinox": "https://upload.wikimedia.org/wikipedia/commons/5/5b/2025_Chevrolet_Equinox_ACTIV_AWD%2C_front_left%2C_04-06-2025.jpg",
-  "chevrolet:malibu": "https://upload.wikimedia.org/wikipedia/commons/2/2b/2019_Chevrolet_Malibu_LT%2C_front_7.4.19.jpg",
-  "chevrolet:traverse": "https://upload.wikimedia.org/wikipedia/commons/1/1e/2024_Chevrolet_Traverse_RS%2C_front_left%2C_06-16-2024.jpg",
-  "citroen:c3": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Citro%C3%ABn_C3_%28CC21%29_IMG_4959.jpg",
-  "citroen:c4": "https://upload.wikimedia.org/wikipedia/commons/6/62/Citroen_C4_%28C41%29_IMG_4451.jpg",
-  "citroen:c5-aircross": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Citro%C3%ABn_C5_Aircross_1X7A1848.jpg",
-  "cupra:formentor": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Cupra_Formentor_1X7A1937.jpg",
-  "dacia:duster": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Dacia_Duster_TCe_130_Extreme_%28III%29_%E2%80%93_f_13102024.jpg",
-  "dacia:jogger": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Dacia_Jogger_Hybrid_140_Extreme_%E2%80%93_f_05052026.jpg",
-  "dacia:sandero": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Dacia_Sandero_Stepway_TCe_90_Expression_%28III%29_%E2%80%93_f_14072024.jpg",
-  "fiat:500x": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Fiat_500X_1.3_FireFly_Turbo_%28Facelift%29_%E2%80%93_f_15092024.jpg",
-  "fiat:tipo": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Fiat_Tipo_Sedan_1.0_FireFly_%28Facelift%29_%E2%80%93_f_21042025.jpg",
-  "ford:escape": "https://upload.wikimedia.org/wikipedia/commons/4/4b/2023_Ford_Escape_ST-Line_Select%2C_front_left%2C_08-13-2023.jpg",
-  "ford:explorer": "https://upload.wikimedia.org/wikipedia/commons/2/2e/2025_Ford_Explorer_Active_AWD%2C_front_left%2C_06-30-2025.jpg",
-  "honda:hr-v": "https://upload.wikimedia.org/wikipedia/commons/3/3d/2023_Honda_HR-V_EX-L_AWD%2C_front_left.jpg",
-  "hyundai:palisade": "https://upload.wikimedia.org/wikipedia/commons/6/6a/2023_Hyundai_Palisade_Calligraphy%2C_front_left%2C_09-04-2023.jpg",
-  "infiniti:qx50": "https://upload.wikimedia.org/wikipedia/commons/0/0d/2019_Infiniti_QX50_Essential_AWD%2C_front_3.24.19.jpg",
-  "infiniti:qx60": "https://upload.wikimedia.org/wikipedia/commons/7/7a/2022_Infiniti_QX60_Autograph_AWD%2C_front_8.6.22.jpg",
-  "jeep:cherokee": "https://upload.wikimedia.org/wikipedia/commons/3/3d/2020_Jeep_Cherokee_Limited_4x4%2C_front_5.18.20.jpg",
-  "jeep:compass": "https://upload.wikimedia.org/wikipedia/commons/8/8a/2022_Jeep_Compass_Latitude_4x4%2C_front_7.4.22.jpg",
-  "jeep:renegade": "https://upload.wikimedia.org/wikipedia/commons/6/6e/2019_Jeep_Renegade_Latitude_4x4%2C_front_7.4.19.jpg",
-  "kgm:rexton": "https://upload.wikimedia.org/wikipedia/commons/6/6c/SsangYong_Rexton_Y400_1X7A6401.jpg",
-  "kgm:torres": "https://upload.wikimedia.org/wikipedia/commons/3/3b/KGM_Torres_1.5_T-GDI_IMG_8122.jpg",
-  "kia:seltos": "https://upload.wikimedia.org/wikipedia/commons/1/1d/2024_Kia_Seltos_EX%2C_front_left%2C_07-13-2024.jpg",
-  "land-rover:discovery-sport": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Land_Rover_Discovery_Sport_P250_S_%28L550%29_%E2%80%93_f_01092024.jpg",
-  "mazda:6": "https://upload.wikimedia.org/wikipedia/commons/4/4d/2018_Mazda6_Sport_%28GL%29_sedan_%282018-08-06%29_01.jpg",
-  "mazda:cx-30": "https://upload.wikimedia.org/wikipedia/commons/6/6a/2020_Mazda_CX-30_Select_AWD%2C_front_3.1.20.jpg",
-  "mini:cooper": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Mini_Cooper_S_%28F66%29_IMG_4487.jpg",
-  "mini:countryman": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Mini_Countryman_Cooper_S_%28U25%29_IMG_4491.jpg",
-  "mitsubishi:asx": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Mitsubishi_ASX_%28second_generation%29_IMG_9302.jpg",
-  "mitsubishi:eclipse-cross": "https://upload.wikimedia.org/wikipedia/commons/2/2c/2022_Mitsubishi_Eclipse_Cross_SE_S-AWC%2C_front_7.4.22.jpg",
-  "mitsubishi:pajero-sport": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Mitsubishi_Pajero_Sport_%28third_generation%29_1X7A6408.jpg",
-  "nissan:murano": "https://upload.wikimedia.org/wikipedia/commons/3/3a/2023_Nissan_Murano_Platinum_AWD%2C_front_left%2C_08-13-2023.jpg",
-  "nissan:sentra": "https://upload.wikimedia.org/wikipedia/commons/7/7a/2024_Nissan_Sentra_SV%2C_front_left%2C_05-18-2024.jpg",
-  "opel:astra": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Opel_Astra_L_1.2_Turbo_%E2%80%93_f_05052026.jpg",
-  "opel:grandland": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Opel_Grandland_%28second_generation%29_IMG_4482.jpg",
-  "opel:mokka": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Opel_Mokka_1.2_Turbo_%28Facelift%29_%E2%80%93_f_14072024.jpg",
-  "peugeot:2008": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Peugeot_2008_II_Phase_2_1X7A1879.jpg",
-  "peugeot:208": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Peugeot_208_II_Phase_2_1X7A1868.jpg",
-  "peugeot:5008": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Peugeot_5008_II_Phase_2_1X7A1895.jpg",
-  "renault:captur": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Renault_Captur_II_Phase_2_1X7A1904.jpg",
-  "renault:koleos": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Renault_Koleos_II_Phase_2_1X7A1912.jpg",
-  "seat:ateca": "https://upload.wikimedia.org/wikipedia/commons/2/2a/SEAT_Ateca_1.5_TSI_%28Facelift%29_%E2%80%93_f_21042025.jpg",
-  "seat:leon": "https://upload.wikimedia.org/wikipedia/commons/0/0d/SEAT_Leon_1.5_eTSI_%28KL%29_%E2%80%93_f_05052026.jpg",
-  "seat:tarraco": "https://upload.wikimedia.org/wikipedia/commons/7/7c/SEAT_Tarraco_2.0_TDI_4Drive_%E2%80%93_f_14072024.jpg",
-  "skoda:superb": "https://upload.wikimedia.org/wikipedia/commons/4/4a/%C5%A0koda_Superb_IV_liftback_IMG_9818.jpg",
-  "subaru:outback": "https://upload.wikimedia.org/wikipedia/commons/7/7a/2023_Subaru_Outback_Touring_XT%2C_front_left%2C_08-13-2023.jpg",
-  "subaru:xv": "https://upload.wikimedia.org/wikipedia/commons/4/4e/2022_Subaru_Crosstrek_Premium%2C_front_7.4.22.jpg",
-  "suzuki:jimny": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Suzuki_Jimny_%28JB74%29_1X7A6415.jpg",
-  "suzuki:s-cross": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Suzuki_S-Cross_%28second_generation_facelift%29_IMG_9310.jpg",
-  "suzuki:swift": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Suzuki_Swift_%28fourth_generation%29_IMG_9305.jpg",
-  "toyota:c-hr": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Toyota_C-HR_%28AX20%29_1X7A6368.jpg",
-  "volkswagen:t-roc": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Volkswagen_T-Roc_%28Facelift%29_IMG_8831.jpg",
-  "volvo:xc40": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Volvo_XC40_Recharge_%E2%80%93_f_01092024.jpg",
-  "genesis:g70": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Genesis_G70_IAA_2021_1X7A0230.jpg",
-  "avatr:11": "https://upload.wikimedia.org/wikipedia/commons/f/f2/2022_Avatr_11_%28front%29.jpg",
-  "avatr:12": "https://upload.wikimedia.org/wikipedia/commons/c/cc/%28CHN-Guangdong%29_Showcar_Avatr_12_No-plate_2024-05-26.jpg",
-  "baic:bj40": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Beijing_BJ40_II_009_%28cropped%29.jpg",
-  "bmw:3-series": "https://upload.wikimedia.org/wikipedia/commons/9/91/BMW_G20_%282022%29_IMG_7316_%282%29.jpg",
-  "bmw:x3": "https://upload.wikimedia.org/wikipedia/commons/7/72/BMW_G45_20_IMG_3794.jpg",
-  "bmw:x5": "https://upload.wikimedia.org/wikipedia/commons/4/41/BMW_X5_M50i_%28G05%2C_2022%29_%2853048779742%29.jpg",
-  "byd:dolphin": "https://upload.wikimedia.org/wikipedia/commons/6/60/2021_BYD_Dolphin_EV_%28front%29.jpg",
-  "byd:han-ev": "https://upload.wikimedia.org/wikipedia/commons/5/5a/BYD_Han_EV_facelift_001.jpg",
-  "byd:qin-plus": "https://upload.wikimedia.org/wikipedia/commons/5/59/BYD_Qin_Plus_DM-i_facelift_008.jpg",
-  "byd:seal": "https://upload.wikimedia.org/wikipedia/commons/6/60/2022_BYD_Seal.jpg",
-  "byd:seal-06": "https://upload.wikimedia.org/wikipedia/commons/1/1b/2024_BYD_Seal_06_DM-i.jpg",
-  "byd:song-plus": "https://upload.wikimedia.org/wikipedia/commons/0/02/2023_BYD_Song_Plus_DM-i_%28front%29.jpg",
-  "byd:tang": "https://upload.wikimedia.org/wikipedia/commons/b/bb/BYD_Tang_DM-p_front_quarter_trimmed_2.jpg",
-  "byd:yuan-plus": "https://upload.wikimedia.org/wikipedia/commons/5/50/BYD_Yuan_Plus_II_002.jpg",
-  "changan:cs75-plus": "https://upload.wikimedia.org/wikipedia/commons/2/27/Changan_CS75_Plus_IV_005.jpg",
-  "changan:uni-k": "https://upload.wikimedia.org/wikipedia/commons/8/84/Changan_UNI-K_001.jpg",
-  "changan:uni-v": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Changan_UNI-V_IMG01.jpg",
-  "chery:arrizo-8": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Chery_Arrizo_8_004_%28cropped%29.jpg",
-  "chery:tiggo-4-pro": "https://upload.wikimedia.org/wikipedia/commons/e/e1/2018_Chery_Tiggo_5x%2C_front_8.6.18.jpg",
-  "chery:tiggo-7-pro": "https://upload.wikimedia.org/wikipedia/commons/7/76/Chery_Tiggo_7_II_014_%28cropped%29.jpg",
-  "chery:tiggo-8-pro": "https://upload.wikimedia.org/wikipedia/commons/3/37/Chery_Tiggo_8_Plus_018_%28cropped%29.jpg",
-  "deepal:s7": "https://upload.wikimedia.org/wikipedia/commons/5/59/2023_Chang%27an_Shenlan_S7.jpg",
-  "deepal:sl03": "https://upload.wikimedia.org/wikipedia/commons/7/7e/2023_Chang%27an_Shenlan_SL03_%28front%29.jpg",
-  "denza:d9": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Denza_D9_DM-i_IAA_2025_DSC_2042.jpg",
-  "denza:n7": "https://upload.wikimedia.org/wikipedia/commons/8/8e/2024_Denza_N7_%28facelift%29.jpg",
-  "dongfeng:forthing-t5-evo": "https://upload.wikimedia.org/wikipedia/commons/9/98/Dongfeng_Forthing_5_1X7A7308.jpg",
-  "exeed:lx": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Exeed_LX_IMG001.jpg",
-  "exeed:txl": "https://upload.wikimedia.org/wikipedia/commons/f/fc/2019_Exeed_TXL_%28front%29.jpg",
-  "fangchengbao:bao-5": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Denza_B5_DMO_Granite_Gray_01.jpg",
-  "ford:focus": "https://upload.wikimedia.org/wikipedia/commons/7/75/2018_Ford_Focus_ST-Line_X_1.0.jpg",
-  "ford:kuga": "https://upload.wikimedia.org/wikipedia/commons/8/83/2020_Ford_Kuga_Titanium_First_Edition_EcoBlue_1.5.jpg",
-  "gac-aion:s-plus": "https://upload.wikimedia.org/wikipedia/commons/3/35/2019_G%D0%90C_Aion_S.jpg",
-  "gac-aion:v": "https://upload.wikimedia.org/wikipedia/commons/7/71/GAC_Aion_V_%28second_generation%29_IAA_2025_DSC_1406.jpg",
-  "gac-aion:y-plus": "https://upload.wikimedia.org/wikipedia/commons/6/6c/2021_GAC_Aion_Y_%28front%29.jpg",
-  "geely:coolray": "https://upload.wikimedia.org/wikipedia/commons/c/c1/2018_Geely_Binyue.jpg",
-  "geely:galaxy-l7": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Geely_Galaxy_L7_010_%28cropped%29.jpg",
-  "geely:monjaro": "https://upload.wikimedia.org/wikipedia/commons/d/da/Geely_Monjaro_%28cropped%29.jpg",
-  "geely:preface": "https://upload.wikimedia.org/wikipedia/commons/1/19/Geely_Preface_008.jpg",
-  "geely:xingyue-l": "https://upload.wikimedia.org/wikipedia/commons/d/da/Geely_Monjaro_%28cropped%29.jpg",
-  "genesis:g80": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Genesis_G80_IAA_2021_1X7A0229.jpg",
-  "genesis:gv70": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Genesis_GV70_IAA_2021_1X7A0228.jpg",
-  "great-wall:ora-good-cat": "https://upload.wikimedia.org/wikipedia/commons/1/1c/GWM_Ora_03_%E2%80%93_f_12102025.jpg",
-  "haval:dargo": "https://upload.wikimedia.org/wikipedia/commons/1/13/2020_Great_Wall_Haval_Big_Dog_front.jpg",
-  "haval:h6": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Haval_H6_III_IMG001_%28cropped%29.jpg",
-  "haval:h9": "https://upload.wikimedia.org/wikipedia/commons/a/a4/2019_Haval_H9_%28facelift%29.jpg",
-  "haval:jolion": "https://upload.wikimedia.org/wikipedia/commons/6/6e/2023_Haval_Jolion_HEV_Sport.jpg",
-  "honda:accord": "https://upload.wikimedia.org/wikipedia/commons/2/26/2023_Honda_Accord_LX%2C_front_left%2C_07-13-2023.jpg",
-  "honda:civic": "https://upload.wikimedia.org/wikipedia/commons/b/b5/2022_Honda_Civic_Touring_in_Lunar_Silver_Metallic%2C_Front_Left%2C_05-10-2022.jpg",
-  "honda:cr-v": "https://upload.wikimedia.org/wikipedia/commons/6/6a/2023_Honda_CR-V_EX-L_AWD%2C_front_right.jpg",
-  "hongqi:e-hs9": "https://upload.wikimedia.org/wikipedia/commons/1/12/Hongqi_E-HS9_IMG_0753_%28cropped%29.jpg",
-  "hongqi:h9": "https://upload.wikimedia.org/wikipedia/commons/8/88/Hongqi_H9_010.jpg",
-  "hongqi:hs5": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Hongqi_HS5_facelift_009.jpg",
-  "hongqi:hs7": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Hongqi_HS7_II_003.jpg",
-  "hyundai:creta": "https://upload.wikimedia.org/wikipedia/commons/2/25/2022_Hyundai_Creta_1.6_Plus_%28Chile%29_front_view.jpg",
-  "hyundai:elantra": "https://upload.wikimedia.org/wikipedia/commons/a/a4/2023_Hyundai_Elantra_Limited_in_Silver%2C_front_left%2C_04-04-2026.jpg",
-  "hyundai:santa-fe": "https://upload.wikimedia.org/wikipedia/commons/e/e6/2024_Hyundai_Santa_Fe_Luxury_AWD_in_Hampton_Grey%2C_front_left%2C_2024-06-30.jpg",
-  "hyundai:solaris": "https://upload.wikimedia.org/wikipedia/commons/9/9d/2019_Hyundai_Accent_1.6L%2C_front_10.8.19.jpg",
-  "hyundai:tucson": "https://upload.wikimedia.org/wikipedia/commons/c/c6/2022_Hyundai_Tucson_Preferred%2C_Front_Right%2C_05-24-2021.jpg",
-  "im:l7": "https://upload.wikimedia.org/wikipedia/commons/a/ab/IM_L7_GIMS_2024_1X7A2241.jpg",
-  "im:ls6": "https://upload.wikimedia.org/wikipedia/commons/0/02/IM_LS6_008.jpg",
-  "jaecoo:j7": "https://upload.wikimedia.org/wikipedia/commons/6/63/Jaecoo_J7_1.6T_4WD_%E2%80%93_f_21032025.jpg",
-  "jetour:dashing": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Moscow%2C_black_Jetour_Dashing%2C_April_2025_02.jpg",
-  "jetour:t2": "https://upload.wikimedia.org/wikipedia/commons/8/84/Jetour_T2_Lightning_i-DM_Panda_White.jpg",
-  "kia:cerato": "https://upload.wikimedia.org/wikipedia/commons/a/a8/2019_Kia_Cerato_S_hatchback_front.jpg",
-  "kia:rio": "https://upload.wikimedia.org/wikipedia/commons/c/c4/2021_Kia_Rio_3_MHEV_facelift_1.0.jpg",
-  "kia:sorento": "https://upload.wikimedia.org/wikipedia/commons/8/84/2024_Kia_Sorento_X-Line_SX_Prestige_%28facelift%29%2C_front_12.20.24.jpg",
-  "kia:sportage": "https://upload.wikimedia.org/wikipedia/commons/5/5d/2025_Kia_Sportage_S_front_only.jpg",
-  "land-rover:defender": "https://upload.wikimedia.org/wikipedia/commons/3/35/24_Land_Rover_Defender_110_P400_X.jpg",
-  "land-rover:range-rover-sport": "https://upload.wikimedia.org/wikipedia/commons/0/06/Land_Rover_Range_Rover_Sport_L461_Varesine_Blue_%2810%29.jpg",
-  "leapmotor:c01": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Leapmotor_C01_006_%28cropped%29.jpg",
-  "leapmotor:c10": "https://upload.wikimedia.org/wikipedia/commons/9/94/Leapmotor_C10_EREV_Classic-Gala_2025_DSC_0779.jpg",
-  "leapmotor:c11": "https://upload.wikimedia.org/wikipedia/commons/e/e8/2020_Leapmotor_C11_%28front%29.jpg",
-  "lexus:es": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Lexus_ES_300h_AXZH10_black_%281%29.jpg",
-  "lexus:nx": "https://upload.wikimedia.org/wikipedia/commons/a/ac/2023_Lexus_NX_450h%2C_front_4.5.23.jpg",
-  "lexus:rx": "https://upload.wikimedia.org/wikipedia/commons/1/1c/2023_Lexus_RX_350_%28front%29.jpg",
-  "li-auto:l6": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Li_Auto_L6_003.jpg",
-  "li-auto:l7": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Li_Auto_L7_006.jpg",
-  "li-auto:l8": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Lixiang_L8_01_China_2023-04-19.jpg",
-  "li-auto:l9": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Li_Auto_L9_IMG001.jpg",
-  "lynk-co:08": "https://upload.wikimedia.org/wikipedia/commons/d/da/2023_Lynk_%26_Co_08.jpg",
-  "lynk-co:09": "https://upload.wikimedia.org/wikipedia/commons/c/cc/2021_Lynk_%26_Co_09.jpg",
-  "maxus:mifa-9": "https://upload.wikimedia.org/wikipedia/commons/7/7e/2024_LDV_MIFA_Executive_front.jpg",
-  "mazda:3": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Mazda3_SKYACTIV-G.jpg",
-  "mazda:cx-5": "https://upload.wikimedia.org/wikipedia/commons/a/a5/2024_Mazda_CX-5_2.5_S_Select_in_Platinum_Quartz_Metallic%2C_front_right.jpg",
-  "mercedes:c-class": "https://upload.wikimedia.org/wikipedia/commons/b/be/Mercedes-Benz_W206_IMG_6380.jpg",
-  "mercedes:e-class": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Mercedes-Benz_W214_1X7A1841.jpg",
-  "mercedes:gle": "https://upload.wikimedia.org/wikipedia/commons/0/02/Mercedes-Benz_GLE_450_4MATIC_AMG_Line_W167_Black_%283%29.jpg",
-  "mg:mg4": "https://upload.wikimedia.org/wikipedia/commons/1/12/MG4_Electric_%E2%80%93_f_21042025.jpg",
-  "mg:mg7": "https://upload.wikimedia.org/wikipedia/commons/7/7c/MG_7_II_012_%28cropped%29.jpg",
-  "mg:zs": "https://upload.wikimedia.org/wikipedia/commons/2/2c/2018_SAIC-MG_ZS%2C_front_8.11.18.jpg",
-  "mitsubishi:outlander": "https://upload.wikimedia.org/wikipedia/commons/3/35/2025_Mitsubishi_Outlander_PHEV_%28fourth_generation%29_IMG_3129.jpg",
-  "neta:s": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Neta_S_IMG01_%28cropped%29.jpg",
-  "neta:x": "https://upload.wikimedia.org/wikipedia/commons/9/94/Neta_U_001.jpg",
-  "nio:es6": "https://upload.wikimedia.org/wikipedia/commons/2/2c/%28CHN-Guangdong%29_Showcar_Nio_ES6_No-plate_2024-05-25.jpg",
-  "nio:es8": "https://upload.wikimedia.org/wikipedia/commons/2/29/%28CHN-Jiangsu%29_Showcar_Nio_ES8_No-plate_2025-12-20.jpg",
-  "nio:et5": "https://upload.wikimedia.org/wikipedia/commons/7/7b/NIO_ET5_IMG_8291.jpg",
-  "nio:et7": "https://upload.wikimedia.org/wikipedia/commons/7/70/NIO_ET7_1X7A6679_%28cropped%29.jpg",
-  "nissan:qashqai": "https://upload.wikimedia.org/wikipedia/commons/d/dc/2024_Nissan_Qashqai_e-Power_IMG_2187.jpg",
-  "nissan:x-trail": "https://upload.wikimedia.org/wikipedia/commons/3/35/Nissan_X-Trail_%28T33%29_1X7A7179.jpg",
-  "omoda:c5": "https://upload.wikimedia.org/wikipedia/commons/4/43/2023_Omoda_C5_front_view.png",
-  "peugeot:3008": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Peugeot_3008_II_Phase_2_1X7A1887.jpg",
-  "porsche:cayenne": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Porsche_Cayenne_%28III%2C_Facelift%29_%E2%80%93_f_01012025.jpg",
-  "porsche:macan": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Porsche_Macan_S_%282023%29_%2853490165560%29.jpg",
-  "renault:arkana": "https://upload.wikimedia.org/wikipedia/commons/8/85/Renault_Arkana_%28CMF-B%29_Facelift_IMG_9961.jpg",
-  "renault:duster": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Dacia_Duster_TCe_130_Extreme_%28III%29_%E2%80%93_f_13102024.jpg",
-  "renault:logan": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Dacia_Logan_2023_Front_2_%28cropped%29.jpg",
-  "roewe:rx5": "https://upload.wikimedia.org/wikipedia/commons/4/44/2023_SAIC-Roewe_eRX5_charging%2C_front_8.18.23.jpg",
-  "skoda:karoq": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Skoda_Karoq_%E2%80%93_f_18042025.jpg",
-  "skoda:kodiaq": "https://upload.wikimedia.org/wikipedia/commons/6/67/%C5%A0koda_Kodiaq_II_IMG_9825.jpg",
-  "skoda:octavia": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Skoda_Octavia_IV_liftback_%28cropped%29.jpg",
-  "skoda:rapid": "https://upload.wikimedia.org/wikipedia/commons/5/5e/2019_Skoda_Rapid_Hockey_Edition_blue_front.jpg",
-  "subaru:forester": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Subaru_Forester_Wilderness_%282023%29_%2853651855176%29.jpg",
-  "suzuki:vitara": "https://upload.wikimedia.org/wikipedia/commons/9/9b/2018_Suzuki_Vitara_%28LY%29_S_Turbo_wagon_%282018-11-02%29_01.jpg",
-  "tank:300": "https://upload.wikimedia.org/wikipedia/commons/e/e9/TANK_300_IMG006.jpg",
-  "tank:400": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Tank_400_001.jpg",
-  "tank:500": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Tank_500_IMG001.jpg",
-  "tesla:model-3": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Tesla_Model_3_%282023%29_Autofr%C3%BChling_Ulm_IMG_9282.jpg",
-  "tesla:model-y": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Tesla_Model_Y_Premium_%28Facelift%29_%E2%80%93_f_05052026.jpg",
-  "toyota:camry": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Toyota_Camry_Elegance_%28XV80%29%2C_Singapore.jpg",
-  "toyota:corolla": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Toyota_Corolla_Hybrid_%28E210%29_IMG_4338.jpg",
-  "toyota:highlander": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Toyota_Highlander_Hybrid_%28XU70%29_1X7A6356.jpg",
-  "toyota:rav4": "https://upload.wikimedia.org/wikipedia/commons/3/36/2021_Toyota_RAV4_XLE_AWD%2C_front_right.jpg",
-  "trumpchi:gs8": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Moscow%2C_GAC_GS8_Aug_2024_01.jpg",
-  "volkswagen:golf": "https://upload.wikimedia.org/wikipedia/commons/8/8a/2020_Volkswagen_Golf_Style_1.5_Front.jpg",
-  "volkswagen:passat": "https://upload.wikimedia.org/wikipedia/commons/5/50/Volkswagen_Passat_Pro_001_%28cropped%29.jpg",
-  "volkswagen:polo": "https://upload.wikimedia.org/wikipedia/commons/7/79/VW_Polo_beats_%28VI%29_%E2%80%93_f_03032019.jpg",
-  "volkswagen:tiguan": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Volkswagen_Tiguan_III_IMG_8823_%28cropped%29.jpg",
-  "volvo:xc60": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Volvo_XC60_%28II%2C_Facelift%29_%E2%80%93_f_01092024.jpg",
-  "volvo:xc90": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Volvo_XC90_B5_AWD_%282022%29_%2853332917927%29.jpg",
-  "voyah:dream": "https://upload.wikimedia.org/wikipedia/commons/6/68/2021_Voyah_Dreamer_%28front%29.jpg",
-  "voyah:free": "https://upload.wikimedia.org/wikipedia/commons/5/50/%28CHN-Shanghai%29_Showcar_Voyah_Free%2B_No-plate_2025-12-21.jpg",
-  "wey:coffee-01": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Wey_Coffee_01_PHEV_IAA_2021_1X7A0222.jpg",
-  "wuling:bingo": "https://upload.wikimedia.org/wikipedia/commons/6/6b/2024_Wuling_BinguoEV_Long_Range_%28Indonesia%29_front_view.jpg",
-  "wuling:hongguang-mini-ev": "https://upload.wikimedia.org/wikipedia/commons/1/1a/2022_Wuling_Hongguang_Mini_EV_GameBoy_Edition_%28front%29.jpg",
-  "wuling:starlight": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Wuling_Starlight_009.jpg",
-  "xiaomi:su7": "https://upload.wikimedia.org/wikipedia/commons/f/fc/%28CHN-Shanghai%29_Private_Xiaomi_SU7_%E6%B2%AAA7WE106_2024-11-24.jpg",
-  "xpeng:g6": "https://upload.wikimedia.org/wikipedia/commons/a/a5/XPeng_G6_018_%28cropped%29.jpg",
-  "xpeng:g9": "https://upload.wikimedia.org/wikipedia/commons/7/7f/2022_XPeng_G9_%28front%29.jpg",
-  "xpeng:p7": "https://upload.wikimedia.org/wikipedia/commons/0/06/XPeng_P7_II_MY2025_IMG03.jpg",
-  "xpeng:x9": "https://upload.wikimedia.org/wikipedia/commons/d/dc/XPeng_X9_003_%28cropped%29.jpg",
-  "zeekr:001": "https://upload.wikimedia.org/wikipedia/commons/0/0a/2022_Zeekr_001_%28front%29.jpg",
-  "zeekr:007": "https://upload.wikimedia.org/wikipedia/commons/0/07/Zeekr_007_006_%28cropped%29.jpg",
-  "zeekr:009": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Zeekr_009_003.jpg",
-  "zeekr:x": "https://upload.wikimedia.org/wikipedia/commons/3/34/2023_Zeekr_X_%28front%29.jpg",
+function unsplash(id: string): string {
+  return `https://images.unsplash.com/${id}?auto=format&fit=crop&w=1200&q=80`;
+}
+
+/** Verified Unsplash car photos by body type (stable CDN). */
+const TYPE_PHOTO_POOLS: Record<CarType, string[]> = {
+  sedan: [
+    unsplash("photo-1618843479313-40f8afb4b4d8"),
+    unsplash("photo-1552519507-da3b142c6e3d"),
+    unsplash("photo-1492144534655-ae79c964c9d7"),
+    unsplash("photo-1494976388531-d1058494cdd8"),
+    unsplash("photo-1489824904134-891ab64532f1"),
+    unsplash("photo-1541899481282-d53bffe3c35d"),
+  ],
+  hatchback: [
+    unsplash("photo-1549317661-bd32c8ce0db2"),
+    unsplash("photo-1550355291-bbee04a92027"),
+    unsplash("photo-1544636331-e26879cd4d9b"),
+    unsplash("photo-1606664515524-ed2f786a0bd6"),
+  ],
+  crossover: [
+    unsplash("photo-1519641471654-76ce0107ad1b"),
+    unsplash("photo-1583121274602-3e2820c69888"),
+    unsplash("photo-1542362567-b07e54358753"),
+    unsplash("photo-1609521263047-f8f205293f24"),
+    unsplash("photo-1614162692292-7ac56d7f7f1e"),
+  ],
+  suv: [
+    unsplash("photo-1519641471654-76ce0107ad1b"),
+    unsplash("photo-1583121274602-3e2820c69888"),
+    unsplash("photo-1542362567-b07e54358753"),
+    unsplash("photo-1614162692292-7ac56d7f7f1e"),
+    unsplash("photo-1609521263047-f8f205293f24"),
+  ],
+  coupe: [
+    unsplash("photo-1503376780353-7e6692767b70"),
+    unsplash("photo-1492144534655-ae79c964c9d7"),
+    unsplash("photo-1552519507-da3b142c6e3d"),
+    unsplash("photo-1544636331-e26879cd4d9b"),
+  ],
 };
 
-/** Reliable CDN fallbacks by body type when a curated photo is missing. */
-const TYPE_FALLBACK: Record<CarType, string> = {
-  sedan:
-    "https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?auto=format&fit=crop&w=1200&q=80",
-  hatchback:
-    "https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=1200&q=80",
-  crossover:
-    "https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&w=1200&q=80",
-  suv: "https://images.unsplash.com/photo-1511919884226-fd3cad34687a?auto=format&fit=crop&w=1200&q=80",
-  coupe:
-    "https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1200&q=80",
-};
+function hashSeed(value: string): number {
+  let h = 0;
+  for (let i = 0; i < value.length; i++) {
+    h = (h * 31 + value.charCodeAt(i)) >>> 0;
+  }
+  return h;
+}
 
-export function photoForDemoCar(type: CarType, brandSlug: string, model: string): string {
+function pickFromPool(type: CarType, seed: string): string {
+  const pool = TYPE_PHOTO_POOLS[type] || TYPE_PHOTO_POOLS.crossover;
+  return pool[hashSeed(seed) % pool.length];
+}
+
+/** Secondary image when the primary URL fails in the browser. */
+export function fallbackPhotoForType(type: CarType, seed = "default"): string {
+  return pickFromPool(type, `fallback:${seed}`);
+}
+
+export function photoForDemoCar(
+  type: CarType,
+  brandSlug: string,
+  model: string
+): string {
   const key = modelPhotoKey(brandSlug, model);
-  return MODEL_PHOTOS[key] || TYPE_FALLBACK[type] || TYPE_FALLBACK.crossover;
+  return pickFromPool(type, key);
 }

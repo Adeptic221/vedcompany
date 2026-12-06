@@ -9,6 +9,7 @@ import { CarDetailPricing } from "@/components/CarDetailPricing";
 import { CarRequestSection } from "@/components/CarRequestSection";
 import { CarPhoto } from "@/components/CarPhoto";
 import { carTypeLabels, getTotalPrice } from "@/data/cars";
+import { fallbackPhotoForType } from "@/data/demo-car-photos";
 import { findAnalogCars } from "@/lib/catalog/analogs";
 import { DEFAULT_OG_IMAGE, SITE_URL } from "@/lib/seo/site";
 import { getCarsCatalog } from "@/lib/storage/cars-store";
@@ -124,6 +125,7 @@ export default async function CarDetailPage({ params }: { params: Promise<{ id: 
                 priority
                 fallbackColor={car.imageColor}
                 fallbackLabel={car.brand}
+                fallbackSrc={fallbackPhotoForType(car.type, car.id)}
               />
             </div>
             <div>

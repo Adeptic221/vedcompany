@@ -1,6 +1,7 @@
 import Link from "next/link";
 import type { Car } from "@/types/car";
 import { carTypeLabels, formatCarEngine, formatPrice, getTotalPrice } from "@/data/cars";
+import { fallbackPhotoForType } from "@/data/demo-car-photos";
 import { CarPhoto } from "@/components/CarPhoto";
 
 export function CarCardMini({
@@ -31,6 +32,7 @@ export function CarCardMini({
           sizes="80px"
           fallbackColor={car.imageColor}
           fallbackLabel={car.brand.slice(0, 2)}
+          fallbackSrc={fallbackPhotoForType(car.type, car.id)}
         />
       </div>
       <div className="min-w-0 flex-1">

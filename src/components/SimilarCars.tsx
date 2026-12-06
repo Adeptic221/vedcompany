@@ -1,5 +1,6 @@
 import type { Car } from "@/types/car";
 import { carTypeLabels, formatPrice, getTotalPrice } from "@/data/cars";
+import { fallbackPhotoForType } from "@/data/demo-car-photos";
 import { CarPhoto } from "@/components/CarPhoto";
 import Link from "next/link";
 
@@ -39,6 +40,7 @@ export function SimilarCars({ cars }: { cars: Car[] }) {
                   sizes="(max-width:640px) 45vw, (max-width:1024px) 30vw, 18vw"
                   fallbackColor={car.imageColor}
                   fallbackLabel={car.brand.slice(0, 2)}
+                  fallbackSrc={fallbackPhotoForType(car.type, car.id)}
                 />
                 <span className="absolute bottom-1.5 left-1.5 bg-black/55 px-1.5 py-0.5 text-[10px] tracking-wide text-white/90">
                   {car.year}

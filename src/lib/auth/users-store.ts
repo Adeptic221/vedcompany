@@ -151,10 +151,15 @@ export async function upsertUserByPhone(input: {
 
 export async function updateUserProfile(
   userId: string,
-  patch: { name?: string; phone?: string }
+  patch: { name?: string; phone?: string },
+  opts?: { email?: string }
 ): Promise<PublicUser | null> {
   const users = await listUsers();
-  const idx = users.findIndex((u) => u.id === userId);
+  let idx = users.findIndex((u) => u.id === userId);
+  if (idx < 0 && opts?.email) {
+    const email = opts.email.trim().toLowerCase();
+    idx = users.findIndex((u) => u.email === email);
+  }
   if (idx < 0) return null;
 
   if (typeof patch.name === "string") users[idx].name = patch.name.trim();

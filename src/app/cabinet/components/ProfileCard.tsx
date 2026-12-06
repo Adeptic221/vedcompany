@@ -63,6 +63,7 @@ export function ProfileCard() {
       await refresh();
       setSaved(true);
       setTimeout(() => setSaved(false), 2000);
+      if (data.warning) setError(String(data.warning));
     } catch {
       setError("Ошибка сети");
     } finally {

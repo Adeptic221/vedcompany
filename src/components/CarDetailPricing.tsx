@@ -3,7 +3,15 @@
 import { useState } from "react";
 import type { Car } from "@/types/car";
 import type { DeliveryDestination } from "@/types/cart";
-import { formatCarEngine, formatPrice, getClientCarPrice, getTotalPrice } from "@/data/cars";
+import {
+  formatCarDrive,
+  formatCarEngine,
+  formatCarFuel,
+  formatCarTransmission,
+  formatPrice,
+  getClientCarPrice,
+  getTotalPrice,
+} from "@/data/cars";
 import { getDeliveryCost, getDeliveryDays, formatDeliveryDays } from "@/lib/delivery/calculate";
 import { DeliverySelector } from "@/components/DeliverySelector";
 import { CarDetailActions } from "@/components/CarDetailActions";
@@ -28,22 +36,24 @@ export function CarDetailPricing({ car }: { car: Car }) {
             <span className="text-white">{engine}</span>
           </p>
         )}
-        {car.specs.transmission && (
+        {formatCarTransmission(car.specs.transmission) && (
           <p>
             <span className="text-white/45">{"\u041a\u041f\u041f:"} </span>
-            <span className="text-white">{car.specs.transmission}</span>
+            <span className="text-white">
+              {formatCarTransmission(car.specs.transmission)}
+            </span>
           </p>
         )}
-        {car.specs.drive && (
+        {formatCarDrive(car.specs.drive) && (
           <p>
             <span className="text-white/45">{"\u041f\u0440\u0438\u0432\u043e\u0434:"} </span>
-            <span className="text-white">{car.specs.drive}</span>
+            <span className="text-white">{formatCarDrive(car.specs.drive)}</span>
           </p>
         )}
-        {car.specs.fuel && (
+        {formatCarFuel(car.specs.fuel) && (
           <p>
             <span className="text-white/45">{"\u0422\u043e\u043f\u043b\u0438\u0432\u043e:"} </span>
-            <span className="text-white">{car.specs.fuel}</span>
+            <span className="text-white">{formatCarFuel(car.specs.fuel)}</span>
           </p>
         )}
       </div>

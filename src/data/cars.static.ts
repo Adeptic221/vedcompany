@@ -120,7 +120,53 @@ export const fuelLabels: Record<string, string> = {
   Diesel: "Дизель",
   Hybrid: "Гибрид",
   Electric: "Электро",
+  Бензин: "Бензин",
+  Дизель: "Дизель",
+  Гибрид: "Гибрид",
+  Электро: "Электро",
 };
+
+export const transmissionLabels: Record<string, string> = {
+  Auto: "Автомат",
+  Automatic: "Автомат",
+  Manual: "Механика",
+  CVT: "Вариатор",
+  DSG: "Робот (DSG)",
+  PDK: "Робот (PDK)",
+  "Single-speed": "Одноступенчатая",
+  Автомат: "Автомат",
+  Механика: "Механика",
+  Вариатор: "Вариатор",
+  Робот: "Робот",
+};
+
+export const driveLabels: Record<string, string> = {
+  FWD: "Передний",
+  RWD: "Задний",
+  AWD: "Полный",
+  "4WD": "Полный",
+  Передний: "Передний",
+  Задний: "Задний",
+  Полный: "Полный",
+};
+
+export function formatCarTransmission(value?: string): string {
+  const raw = (value || "").trim();
+  if (!raw) return "";
+  return transmissionLabels[raw] ?? transmissionLabels[raw.toLowerCase()] ?? raw;
+}
+
+export function formatCarDrive(value?: string): string {
+  const raw = (value || "").trim();
+  if (!raw) return "";
+  return driveLabels[raw] ?? driveLabels[raw.toUpperCase()] ?? raw;
+}
+
+export function formatCarFuel(value?: string): string {
+  const raw = (value || "").trim();
+  if (!raw) return "";
+  return fuelLabels[raw] ?? raw;
+}
 
 export const sortLabels: Record<CatalogSort, string> = {
   newest: "Сначала новые",

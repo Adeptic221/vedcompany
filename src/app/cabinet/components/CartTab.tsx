@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useState } from "react";
 import type { Car } from "@/types/car";
 import type { DeliveryDestination } from "@/types/cart";
-import { formatPrice, getClientCarPrice, getVedServicesFee, getTotalPrice } from "@/data/cars";
+import { formatPrice, getClientCarPrice, getTotalPrice } from "@/data/cars";
 import { getDeliveryCost, getDeliveryDays, formatDeliveryDays } from "@/lib/delivery/calculate";
 import { DeliverySelector } from "@/components/DeliverySelector";
 import { useAuth } from "@/context/AuthContext";
@@ -117,7 +117,6 @@ export function CartTab({ cars, onOrdered }: CartTabProps) {
           const destination: DeliveryDestination =
             item.deliveryDestination === "moscow" ? "moscow" : "none";
           const carPrice = getClientCarPrice(car);
-          const services = getVedServicesFee(car);
           const delivery = getDeliveryCost(destination, car);
           const total = getTotalPrice(car) + delivery;
           const deliveryDays = getDeliveryDays(destination, car.deliveryDays);
@@ -145,10 +144,6 @@ export function CartTab({ cars, onOrdered }: CartTabProps) {
                       <span className="text-white/80">
                         {formatPrice(car.customsCost)}
                       </span>
-                    </div>
-                    <div className="flex justify-between gap-4 text-white/55">
-                      <span>{"\u0423\u0441\u043b\u0443\u0433\u0438 VED"}</span>
-                      <span className="text-white/80">{formatPrice(services)}</span>
                     </div>
                     {delivery > 0 && (
                       <div className="flex justify-between gap-4 text-white/55">

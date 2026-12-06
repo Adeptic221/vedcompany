@@ -1,6 +1,6 @@
 import Link from "next/link";
 import type { Car } from "@/types/car";
-import { carTypeLabels, formatPrice, getTotalPrice } from "@/data/cars";
+import { carTypeLabels, formatCarEngine, formatPrice, getTotalPrice } from "@/data/cars";
 import { CarPhoto } from "@/components/CarPhoto";
 
 export function CarCardMini({
@@ -11,6 +11,7 @@ export function CarCardMini({
   highlight?: boolean;
 }) {
   const total = getTotalPrice(car);
+  const engine = formatCarEngine(car.specs);
   const photo = car.sync?.photos?.[0];
 
   return (
@@ -38,6 +39,7 @@ export function CarCardMini({
         </p>
         <p className="mt-0.5 text-xs text-white/50">
           {car.year} · {carTypeLabels[car.type]}
+          {engine ? ` · ${engine}` : ""}
         </p>
         <p className="mt-1 text-sm text-white/90">{formatPrice(total)}</p>
       </div>

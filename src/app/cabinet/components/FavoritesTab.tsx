@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import type { Car } from "@/types/car";
-import { formatPrice, getTotalPrice } from "@/data/cars";
+import { formatCarEngine, formatPrice, getTotalPrice } from "@/data/cars";
 import { useCart } from "@/context/CartContext";
 import { CarPhoto } from "@/components/CarPhoto";
 
@@ -67,6 +67,11 @@ export function FavoritesTab({ cars }: { cars: Car[] }) {
                 <p className="truncate font-light">
                   {car.brand} {car.model} {car.year}
                 </p>
+                {formatCarEngine(car.specs) && (
+                  <p className="mt-0.5 text-xs text-white/40">
+                    {formatCarEngine(car.specs)}
+                  </p>
+                )}
                 <p className="mt-1 text-sm text-white/50">{formatPrice(total)}</p>
                 <p className="mt-0.5 text-xs text-white/30">
                   Добавлено {new Date(addedAt).toLocaleDateString("ru-RU")}

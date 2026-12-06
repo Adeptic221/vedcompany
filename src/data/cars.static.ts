@@ -26,7 +26,7 @@ export function formatPrice(price: number): string {
 }
 
 /**
- * CNY shown to the client: purchase cost in yuan (no VED fee inside).
+ * CNY purchase cost (internal / admin). Not shown on public cards.
  * Returns null when the car has no sync CNY.
  */
 export function getClientPriceCny(
@@ -38,10 +38,10 @@ export function getClientPriceCny(
 }
 
 /**
- * Car line for the client (before customs / before VED services).
- * With sync: costCny x working rate. Without sync: catalog cost RUB.
+ * Raw car cost before VED services (CNY×rate or catalog RUB).
+ * Prefer getClientCarPrice for client-facing "цена авто".
  */
-export function getClientCarPrice(
+export function getBaseCarCost(
   car: Pick<Car, "price" | "sync">
 ): number {
   const cny = getClientPriceCny(car);
@@ -53,16 +53,25 @@ export function getClientCarPrice(
 }
 
 /**
- * VED services (client-facing label). Stepped fee + internal Vlad package
- * (China logistics + CN/RF brokers). Package is never itemized for the client.
+ * Internal VED fee + Vlad logistics package.
+ * Baked into getClientCarPrice — not shown as its own line.
  */
 export function getVedServicesFee(
   car: Pick<Car, "price" | "sync">
 ): number {
-  return getVedServicesFeeFromCost(getClientCarPrice(car)) + getVladivostokPackageCost();
+  return getVedServicesFeeFromCost(getBaseCarCost(car)) + getVladivostokPackageCost();
 }
 
-/** Car + customs (no services, no delivery). */
+/**
+ * Client-facing car price: raw cost + VED services (not itemized).
+ */
+export function getClientCarPrice(
+  car: Pick<Car, "price" | "sync">
+): number {
+  return getBaseCarCost(car) + getVedServicesFee(car);
+}
+
+/** Car (with baked services) + customs. */
 export function getGoodsTotal(
   car: Pick<Car, "price" | "customsCost" | "sync">
 ): number {
@@ -70,12 +79,25 @@ export function getGoodsTotal(
 }
 
 /**
- * Client deal before delivery: car + customs + VED services.
+ * Client deal before delivery: car (services inside) + customs.
  */
 export function getTotalPrice(
   car: Pick<Car, "price" | "customsCost" | "sync">
 ): number {
-  return getGoodsTotal(car) + getVedServicesFee(car);
+  return getGoodsTotal(car);
+}
+
+/** Short engine line for cards: "1.5 L · 110 л.с." */
+export function formatCarEngine(
+  specs: Pick<Car["specs"], "engine" | "power"> | undefined
+): string {
+  if (!specs) return "";
+  const engine = (specs.engine || "").trim();
+  const power = (specs.power || "")
+    .trim()
+    .replace(/\bhp\b/gi, "\u043b.\u0441.")
+    .replace(/\bPS\b/g, "\u043b.\u0441.");
+  return [engine, power].filter(Boolean).join(" \u00b7 ");
 }
 
 export type CatalogSort = "price-asc" | "price-desc" | "year-desc" | "year-asc" | "newest";

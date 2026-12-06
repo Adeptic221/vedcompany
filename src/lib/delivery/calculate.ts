@@ -18,7 +18,7 @@ export {
  * - self-pickup in Vladivostok: no extra line (0)
  * - Moscow: auto transport only (Vlad→Moscow by body type)
  *
- * China + RF broker to Vlad are internal: baked into Услуги VED, not itemized.
+ * China + RF broker to Vlad are internal: baked into car price, not itemized.
  */
 export const DELIVERY_DEFAULTS = {
   ...INTERNAL_LOGISTICS_DEFAULTS,
@@ -75,7 +75,7 @@ type DeliveryCar = Pick<Car, "type" | "price">;
 /**
  * Client-facing delivery total.
  * Pickup / legacy Vlad option: 0.
- * Moscow: auto transport only (China+RF package is inside Услуги VED).
+ * Moscow: auto transport only (China+RF package is inside car price).
  */
 export function getDeliveryCost(
   destination: DeliveryDestination,

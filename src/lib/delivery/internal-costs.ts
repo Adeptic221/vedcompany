@@ -1,6 +1,6 @@
 /**
  * Internal logistics to Vladivostok handoff.
- * Included in client totals via Услуги VED — never shown as its own line.
+ * Baked into client "цена авто" — never shown as its own line.
  */
 export const INTERNAL_LOGISTICS_DEFAULTS = {
   /** Chinese auto transport to Ussuriysk customs (RUB). */
@@ -51,7 +51,7 @@ export function getChinaLogisticsCost(): number {
   return c.chinaAutoToUssuriyskRub + c.chinaExportBrokerRub;
 }
 
-/** Full internal package to Vlad (baked into Услуги VED, not itemized). */
+/** Full internal package to Vlad (baked into car price, not itemized). */
 export function getVladivostokPackageCost(): number {
   return getChinaLogisticsCost() + getInternalLogisticsConfig().russiaVladBrokerRub;
 }

@@ -246,7 +246,7 @@ function buildOne(entry: RawListing, year: number): Car {
   const priceCny = Math.round(priceCnyRef * factor);
   const id = `ah-${slugify(brand)}-${slugify(model)}-${year}`;
   const price = Math.round(priceCny * RATE);
-  const photo = photoForDemoCar(type, brandSlug, model);
+  const photo = photoForDemoCar(type, brandSlug, model, year);
   const days =
     deliveryDays +
     (year <= 2018 ? 8 : year <= 2020 ? 6 : year <= 2022 ? 4 : year === 2023 ? 2 : year >= 2026 ? -1 : 0);

@@ -43,11 +43,12 @@ export function LoginForm() {
         Enter ADMIN_SECRET from environment variables.
       </p>
       <input
-        type="password"
+        type="text"
         value={password}
         onChange={(e) => setPassword(e.target.value)}
         placeholder="Password"
         className="ved-select"
+        autoComplete="current-password"
         autoFocus
         required
       />

@@ -4,8 +4,8 @@
     "email": "vedcompany@internet.ru",
     "name": "Трепачук Артем",
     "phone": "+79155633284",
-    "passwordHash": "17990920bcfed3e26b03228cb0fe3701d7af86d2229a3d27d1a58dcfa4f5e940",
-    "passwordSalt": "18386fa714b4bd91959f54bd333140a2",
+    "passwordHash": "025c99bbcfe5ce56739313e178416de61d738466f72999f59eaf8b6b87b7b290",
+    "passwordSalt": "22201450323aefda650f526fe2a6a9b3",
     "authProvider": "email",
     "createdAt": "2026-08-13T13:18:39.430Z"
   }

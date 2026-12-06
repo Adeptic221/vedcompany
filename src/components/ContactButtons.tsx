@@ -22,7 +22,8 @@ interface ContactButtonsProps {
 
 export function ContactButtons({ layout = "row", size = "md", className = "" }: ContactButtonsProps) {
   const telegramUrl = process.env.NEXT_PUBLIC_TELEGRAM_URL || "https://t.me/vedcompany_bot";
-  const whatsappUrl = process.env.NEXT_PUBLIC_WHATSAPP_URL || "https://wa.me/79155633284";
+  const whatsappUrl =
+    process.env.NEXT_PUBLIC_WHATSAPP_URL || "https://wa.me/79155633284";
   const sizeClasses = size === "sm" ? "px-3 py-2 text-[10px] gap-2" : "px-4 py-3 text-xs gap-2.5";
   const iconSize = size === "sm" ? "h-4 w-4" : "h-5 w-5";
   return (

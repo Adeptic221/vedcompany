@@ -1,5 +1,6 @@
 import type { Car } from "@/types/car";
 import { getVedServicesFeeFromCost } from "@/lib/pricing/margins";
+import { getVladivostokPackageCost } from "@/lib/delivery/internal-costs";
 
 export const cars: Car[] = [
   { id: "toyota-camry-2024", brand: "Toyota", brandSlug: "toyota", model: "Camry", year: 2024, type: "sedan", price: 2850000, customsCost: 420000, deliveryDays: 45, country: "Japan", imageColor: "#1a3a5c", specs: { engine: "2.5 L", power: "181 hp", transmission: "Auto", drive: "FWD", fuel: "Petrol", consumption: "7.1 L/100km" }, description: "Reliable business sedan." },
@@ -51,11 +52,14 @@ export function getClientCarPrice(
   return Math.round(car.price);
 }
 
-/** VED services (client-facing label) — 13% of car cost, not shown as margin. */
+/**
+ * VED services (client-facing label). Stepped fee + internal Vlad package
+ * (China logistics + CN/RF brokers). Package is never itemized for the client.
+ */
 export function getVedServicesFee(
   car: Pick<Car, "price" | "sync">
 ): number {
-  return getVedServicesFeeFromCost(getClientCarPrice(car));
+  return getVedServicesFeeFromCost(getClientCarPrice(car)) + getVladivostokPackageCost();
 }
 
 /** Car + customs (no services, no delivery). */

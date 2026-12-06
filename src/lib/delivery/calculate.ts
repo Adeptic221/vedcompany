@@ -1,24 +1,27 @@
 import type { Car, CarType } from "@/types/car";
 import type { DeliveryDestination } from "@/types/cart";
 import { getTotalPrice } from "@/data/cars";
+import {
+  getChinaLogisticsCost,
+  getInternalLogisticsConfig,
+  getVladivostokPackageCost,
+  INTERNAL_LOGISTICS_DEFAULTS,
+} from "@/lib/delivery/internal-costs";
+
+export {
+  getChinaLogisticsCost,
+  getVladivostokPackageCost,
+} from "@/lib/delivery/internal-costs";
 
 /**
  * Client-facing delivery is simple:
  * - self-pickup in Vladivostok: no extra line (0)
  * - Moscow: auto transport only (Vlad→Moscow by body type)
  *
- * China + RF broker to Vlad are internal (not shown / not billed as a line).
+ * China + RF broker to Vlad are internal: baked into Услуги VED, not itemized.
  */
 export const DELIVERY_DEFAULTS = {
-  /** Chinese auto transport to Ussuriysk customs (RUB). Internal. */
-  chinaAutoToUssuriyskRub: 50_000,
-  /** Chinese export broker VED hires (RUB). Internal. */
-  chinaExportBrokerRub: 30_000,
-  /**
-   * RF broker package (RUB, flat): clearance, SVH, SBKTS/EPTS,
-   * and transfer from SVH to Vladivostok. Internal.
-   */
-  russiaVladBrokerRub: 80_000,
+  ...INTERNAL_LOGISTICS_DEFAULTS,
   /** Client-facing: auto transport Vladivostok area -> Moscow by body type. */
   moscowTransportByType: {
     hatchback: 175_000,
@@ -45,21 +48,7 @@ function readNumber(
 
 export function getDeliveryConfig() {
   return {
-    chinaAutoToUssuriyskRub: readNumber(
-      process.env.NEXT_PUBLIC_DELIVERY_CHINA_AUTO_TO_USSURIYSK_RUB,
-      process.env.DELIVERY_CHINA_AUTO_TO_USSURIYSK_RUB,
-      DELIVERY_DEFAULTS.chinaAutoToUssuriyskRub
-    ),
-    chinaExportBrokerRub: readNumber(
-      process.env.NEXT_PUBLIC_DELIVERY_CHINA_BROKER_RUB,
-      process.env.DELIVERY_CHINA_BROKER_RUB,
-      DELIVERY_DEFAULTS.chinaExportBrokerRub
-    ),
-    russiaVladBrokerRub: readNumber(
-      process.env.NEXT_PUBLIC_DELIVERY_RUSSIA_VLAD_BROKER_RUB,
-      process.env.DELIVERY_RUSSIA_VLAD_BROKER_RUB,
-      DELIVERY_DEFAULTS.russiaVladBrokerRub
-    ),
+    ...getInternalLogisticsConfig(),
     vladivostokDays: readNumber(
       process.env.NEXT_PUBLIC_DELIVERY_VLAD_DAYS,
       process.env.DELIVERY_VLAD_DAYS,
@@ -74,17 +63,6 @@ export function getDeliveryConfig() {
   };
 }
 
-/** China leg: auto to Ussuriysk + export broker (internal). */
-export function getChinaLogisticsCost(): number {
-  const c = getDeliveryConfig();
-  return c.chinaAutoToUssuriyskRub + c.chinaExportBrokerRub;
-}
-
-/** Full internal package to Vlad handoff (not billed to client as a line). */
-export function getVladivostokPackageCost(): number {
-  return getChinaLogisticsCost() + getDeliveryConfig().russiaVladBrokerRub;
-}
-
 export function getMoscowTransportCost(type: CarType): number {
   return (
     getDeliveryConfig().moscowTransportByType[type] ??
@@ -97,7 +75,7 @@ type DeliveryCar = Pick<Car, "type" | "price">;
 /**
  * Client-facing delivery total.
  * Pickup / legacy Vlad option: 0.
- * Moscow: auto transport only (not China+RF package).
+ * Moscow: auto transport only (China+RF package is inside Услуги VED).
  */
 export function getDeliveryCost(
   destination: DeliveryDestination,

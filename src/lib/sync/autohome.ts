@@ -1,6 +1,5 @@
 import type { Car, CarType } from "@/types/car";
 import type { VtbExchangeRate } from "@/types/sync";
-import { autohomeDemoCars } from "@/data/cars.autohome-demo";
 import { convertCnyToRub } from "@/lib/exchange/vtb";
 import {
   calculateCustoms,
@@ -273,37 +272,16 @@ export async function fetchAutohomeCatalog(): Promise<AutohomeRawCar[]> {
           console.info(`[autohome] Fetched ${parsed.length} listings from API`);
           return parsed;
         }
-        console.warn("[autohome] API returned empty results, using demo catalog");
+        console.warn("[autohome] API returned empty results");
       }
     } catch (e) {
       console.error("[autohome] fetch failed:", e);
     }
   } else {
-    console.info("[autohome] No AUTOHOME_API_KEY/URL — using demo catalog");
+    console.info("[autohome] No AUTOHOME_API_KEY/URL — catalog stays empty until sync");
   }
 
-  return getDemoAutohomeCatalog();
-}
-
-/** Demo listings when API key is not configured (dev / Netlify without Carapis) */
-export function getDemoAutohomeCatalog(): AutohomeRawCar[] {
-  return autohomeDemoCars
-    .filter((car) => !isChinaCountry(car.country) && !isChinaBrandSlug(car.brandSlug))
-    .map((car) => ({
-      sourceId: car.id,
-      sourceUrl: car.sync?.sourceUrl ?? "https://www.autohome.com.cn/",
-      brand: car.brand,
-      brandSlug: car.brandSlug,
-      model: car.model,
-      year: car.year,
-      type: car.type,
-      priceCny: car.sync?.priceCny ?? Math.round(car.price / 12.5),
-      photos: car.sync?.photos ?? [],
-      specs: car.specs,
-      descriptionRu: car.description,
-      deliveryDays: car.deliveryDays,
-      country: car.country,
-    }));
+  return [];
 }
 
 export async function mapAutohomeToCatalog(raw: AutohomeRawCar, exchangeRate: VtbExchangeRate): Promise<Car> {

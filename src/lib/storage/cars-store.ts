@@ -1,8 +1,6 @@
 import { promises as fs } from "fs";
 import path from "path";
 import type { Car, SyncLogEntry } from "@/types/car";
-import { cars as staticCars } from "@/data/cars.static";
-import { autohomeDemoCars } from "@/data/cars.autohome-demo";
 import {
   fetchCatalogFromGithub,
   isGithubCatalogEnabled,
@@ -42,18 +40,9 @@ async function readJsonFile<T>(filePath: string): Promise<T | null> {
   }
 }
 
-function mergeCatalogs(...sources: Car[][]): Car[] {
-  const byId = new Map<string, Car>();
-  for (const source of sources) {
-    for (const car of source) {
-      byId.set(car.id, car);
-    }
-  }
-  return Array.from(byId.values());
-}
-
+/** No demo/static fallback — catalog comes only from sync / admin / GitHub. */
 function getDefaultCatalog(): Car[] {
-  return withoutChinaCars(mergeCatalogs(autohomeDemoCars, staticCars));
+  return [];
 }
 
 async function writeLocalCatalog(cars: Car[]): Promise<void> {
@@ -68,10 +57,10 @@ async function writeLocalCatalog(cars: Car[]): Promise<void> {
 
 async function readLocalCatalog(): Promise<Car[] | null> {
   const runtime = await readJsonFile<Car[]>(CARS_FILE);
-  if (Array.isArray(runtime) && runtime.length > 0) return runtime;
+  if (Array.isArray(runtime)) return runtime;
 
   const committed = await readJsonFile<Car[]>(COMMITTED_CATALOG);
-  if (Array.isArray(committed) && committed.length > 0) return committed;
+  if (Array.isArray(committed)) return committed;
 
   return null;
 }
@@ -84,7 +73,8 @@ export async function getCarsCatalog(): Promise<Car[]> {
   if (isGithubCatalogEnabled()) {
     try {
       const remote = await fetchCatalogFromGithub();
-      if (remote && remote.cars.length > 0) {
+      // Empty array is a valid cleared catalog (no demo fallback).
+      if (remote && Array.isArray(remote.cars)) {
         const cars = withoutChinaCars(remote.cars);
         memoryCatalog = { cars, fetchedAt: Date.now() };
         try {

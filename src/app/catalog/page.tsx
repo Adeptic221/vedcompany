@@ -108,7 +108,7 @@ export default async function CatalogPage({
               <p className="mt-2 max-w-md text-sm text-white/50">
                 {activeFilters > 0 || params.q?.trim()
                   ? "Попробуйте изменить параметры поиска или сбросить фильтры."
-                  : "Скоро здесь появятся автомобили. А пока вы можете вернуться на главную."}
+                  : "Каталог обновляется с площадки Autohome. Как только появятся объявления — они будут здесь."}
               </p>
               <div className="mt-6 flex flex-wrap justify-center gap-3">
                 {(activeFilters > 0 || params.q?.trim()) && (

@@ -1,1 +1,5186 @@
-[]
+[
+  {
+    "id": "che168-58002754",
+    "brand": "Mercedes-Benz",
+    "brandSlug": "mercedes-benz",
+    "model": "GLS",
+    "year": 2017,
+    "type": "suv",
+    "price": 2103360,
+    "customsCost": 882530,
+    "deliveryDays": 38,
+    "country": "Germany",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "2.0T",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Передний",
+      "fuel": "Бензин",
+      "consumption": "—"
+    },
+    "description": "Mercedes-Benz GLS 2017 · Китай (武汉) · пробег 143 000 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-58002754",
+      "sourceUrl": "https://www.che168.com/dealer/204711/58002754.html",
+      "photos": [
+        "https://2sc2.autoimg.cn/escimg/g34/M0B/B3/0A/440x330_q87_c42_autohomecar__ChxpV2nKSluAFS4-AASX0xqk2FE963.jpg"
+      ],
+      "priceCny": 168000,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.093Z"
+    }
+  },
+  {
+    "id": "che168-57827156",
+    "brand": "Toyota",
+    "brandSlug": "toyota",
+    "model": "Sienna",
+    "year": 2020,
+    "type": "sedan",
+    "price": 1862976,
+    "customsCost": 6014005,
+    "deliveryDays": 38,
+    "country": "Japan",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "3.5L",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Передний",
+      "fuel": "Бензин",
+      "consumption": "—"
+    },
+    "description": "Toyota Sienna 2020 · Китай (武汉) · пробег 89 000 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-57827156",
+      "sourceUrl": "https://www.che168.com/dealer/204711/57827156.html",
+      "photos": [
+        "https://2sc2.autoimg.cn/escimg/g34/M09/C3/E9/440x330_q87_c42_autohomecar__ChtpWGmyRTKAIeZtAAPukdNG324052.jpg"
+      ],
+      "priceCny": 148800,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-57333177",
+    "brand": "Toyota",
+    "brandSlug": "toyota",
+    "model": "Land Cruiser Prado",
+    "year": 2020,
+    "type": "suv",
+    "price": 2353760,
+    "customsCost": 1235480,
+    "deliveryDays": 38,
+    "country": "Japan",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "2.7L",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Передний",
+      "fuel": "Бензин",
+      "consumption": "—"
+    },
+    "description": "Toyota Land Cruiser Prado 2020 · Китай (武汉) · пробег 120 000 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-57333177",
+      "sourceUrl": "https://www.che168.com/dealer/204711/57333177.html",
+      "photos": [
+        "https://2sc2.autoimg.cn/escimg/g33/M04/CB/6A/440x330_q87_c42_autohomecar__ChxpVmlXe12ACPFAAARHPNmdFTU067.jpg"
+      ],
+      "priceCny": 188000,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-58916398",
+    "brand": "Toyota",
+    "brandSlug": "toyota",
+    "model": "Alphard",
+    "year": 2022,
+    "type": "sedan",
+    "price": 4484664,
+    "customsCost": 699450,
+    "deliveryDays": 38,
+    "country": "Japan",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "2.5L",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Передний",
+      "fuel": "Гибрид",
+      "consumption": "—"
+    },
+    "description": "Toyota Alphard 2022 · Китай (武汉) · пробег 117 000 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-58916398",
+      "sourceUrl": "https://www.che168.com/dealer/204711/58916398.html",
+      "photos": [
+        "https://2sc2.autoimg.cn/escimg/g33/M04/FD/49/440x330_q87_c42_autohomecar__ChxpVmpEb6eAeZtQAAR_elwPDy8930.jpg"
+      ],
+      "priceCny": 358200,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-59718192",
+    "brand": "Bentley",
+    "brandSlug": "bentley",
+    "model": "Flying Spur",
+    "year": 2011,
+    "type": "sedan",
+    "price": 3718440,
+    "customsCost": 886000,
+    "deliveryDays": 38,
+    "country": "UK",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "6.0T",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Передний",
+      "fuel": "Бензин",
+      "consumption": "—"
+    },
+    "description": "Bentley Flying Spur 2011 · Китай (武汉) · пробег 62 000 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-59718192",
+      "sourceUrl": "https://www.che168.com/dealer/204711/59718192.html",
+      "photos": [
+        "https://2sc2.autoimg.cn/escimg/g34/M06/8E/B9/440x330_q87_c42_autohomecar__ChxpWGrLD2qANscJAAShKel825Y399.jpg"
+      ],
+      "priceCny": 297000,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-58843985",
+    "brand": "Aston Martin",
+    "brandSlug": "aston-martin",
+    "model": "V8 Vantage",
+    "year": 2010,
+    "type": "coupe",
+    "price": 1730264,
+    "customsCost": 882530,
+    "deliveryDays": 38,
+    "country": "UK",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "2.0T",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Передний",
+      "fuel": "Бензин",
+      "consumption": "—"
+    },
+    "description": "Aston Martin V8 Vantage 2010 · Китай (武汉) · пробег 68 000 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-58843985",
+      "sourceUrl": "https://www.che168.com/dealer/204711/58843985.html",
+      "photos": [
+        "https://2sc2.autoimg.cn/escimg/g33/M0A/B8/C9/440x330_q87_c42_autohomecar__Chto52o96ZmADO2jAAO7vWtleBk486.jpg"
+      ],
+      "priceCny": 138200,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-58644757",
+    "brand": "Volkswagen",
+    "brandSlug": "volkswagen",
+    "model": "Caravelle",
+    "year": 2017,
+    "type": "sedan",
+    "price": 964040,
+    "customsCost": 877100,
+    "deliveryDays": 38,
+    "country": "Germany",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "2.0T",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Полный",
+      "fuel": "Бензин",
+      "consumption": "—"
+    },
+    "description": "Volkswagen Caravelle 2017 · Китай (武汉) · пробег 120 000 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-58644757",
+      "sourceUrl": "https://www.che168.com/dealer/204711/58644757.html",
+      "photos": [
+        "https://2sc2.autoimg.cn/escimg/g33/M08/67/05/440x330_q87_c42_autohomecar__Chto52oeXZuAeqQkAAJ3VX-xElw878.jpg"
+      ],
+      "priceCny": 77000,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-59630641",
+    "brand": "Jeep",
+    "brandSlug": "jeep",
+    "model": "Wrangler",
+    "year": 2019,
+    "type": "suv",
+    "price": 1827920,
+    "customsCost": 6865590,
+    "deliveryDays": 38,
+    "country": "USA",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "3.6L",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Передний",
+      "fuel": "Бензин",
+      "consumption": "—"
+    },
+    "description": "Jeep Wrangler 2019 · Китай (武汉) · пробег 63 000 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-59630641",
+      "sourceUrl": "https://www.che168.com/dealer/204711/59630641.html",
+      "photos": [
+        "https://x.autoimg.cn/2scimg/m/20221226/default-220x165.png"
+      ],
+      "priceCny": 146000,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-59265968",
+    "brand": "Maserati",
+    "brandSlug": "maserati",
+    "model": "Levante",
+    "year": 2018,
+    "type": "suv",
+    "price": 1978160,
+    "customsCost": 882530,
+    "deliveryDays": 38,
+    "country": "Italy",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "3.0T",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Передний",
+      "fuel": "Бензин",
+      "consumption": "—"
+    },
+    "description": "Maserati Levante 2018 · Китай (武汉) · пробег 91 000 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-59265968",
+      "sourceUrl": "https://www.che168.com/dealer/204711/59265968.html",
+      "photos": [
+        "https://x.autoimg.cn/2scimg/m/20221226/default-220x165.png"
+      ],
+      "priceCny": 158000,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-57741936",
+    "brand": "Toyota",
+    "brandSlug": "toyota",
+    "model": "Alphard",
+    "year": 2018,
+    "type": "sedan",
+    "price": 4131600,
+    "customsCost": 6017475,
+    "deliveryDays": 38,
+    "country": "Japan",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "3.5L",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Передний",
+      "fuel": "Бензин",
+      "consumption": "—"
+    },
+    "description": "Toyota Alphard 2018 · Китай (武汉) · пробег 100 000 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-57741936",
+      "sourceUrl": "https://www.che168.com/dealer/204711/57741936.html",
+      "photos": [
+        "https://x.autoimg.cn/2scimg/m/20221226/default-220x165.png"
+      ],
+      "priceCny": 330000,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-60278876",
+    "brand": "Land Rover",
+    "brandSlug": "land-rover",
+    "model": "Range Rover",
+    "year": 2021,
+    "type": "suv",
+    "price": 9239760,
+    "customsCost": 846700,
+    "deliveryDays": 38,
+    "country": "UK",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "3.0L",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Передний",
+      "fuel": "Бензин",
+      "consumption": "—"
+    },
+    "description": "Land Rover Range Rover 2021 · Китай (济南) · пробег 57 000 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-60278876",
+      "sourceUrl": "https://www.che168.com/dealer/78978/60278876.html",
+      "photos": [
+        "https://x.autoimg.cn/2scimg/m/20221226/default-220x165.png"
+      ],
+      "priceCny": 738000,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-60468560",
+    "brand": "Toyota",
+    "brandSlug": "toyota",
+    "model": "Alphard",
+    "year": 2024,
+    "type": "sedan",
+    "price": 9865760,
+    "customsCost": 4765965,
+    "deliveryDays": 38,
+    "country": "Japan",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "2.5L",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Передний",
+      "fuel": "Гибрид",
+      "consumption": "—"
+    },
+    "description": "Toyota Alphard 2024 · Китай (济南) · пробег 16 000 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-60468560",
+      "sourceUrl": "https://www.che168.com/dealer/78978/60468560.html",
+      "photos": [
+        "https://x.autoimg.cn/2scimg/m/20221226/default-220x165.png"
+      ],
+      "priceCny": 788000,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-60526426",
+    "brand": "BMW",
+    "brandSlug": "bmw",
+    "model": "3 Series",
+    "year": 2024,
+    "type": "sedan",
+    "price": 2103360,
+    "customsCost": 1021543,
+    "deliveryDays": 38,
+    "country": "Germany",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "2.0T",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Передний",
+      "fuel": "Бензин",
+      "consumption": "—"
+    },
+    "description": "BMW 3 Series 2024 · Китай (西安) · пробег 36 000 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-60526426",
+      "sourceUrl": "https://www.che168.com/dealer/633528/60526426.html",
+      "photos": [
+        "https://x.autoimg.cn/2scimg/m/20221226/default-220x165.png"
+      ],
+      "priceCny": 168000,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-60312710",
+    "brand": "Mercedes-Benz",
+    "brandSlug": "mercedes-benz",
+    "model": "S-Class",
+    "year": 2022,
+    "type": "sedan",
+    "price": 5734160,
+    "customsCost": 513900,
+    "deliveryDays": 38,
+    "country": "Germany",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "2.0T",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Передний",
+      "fuel": "Бензин",
+      "consumption": "—"
+    },
+    "description": "Mercedes-Benz S-Class 2022 · Китай (西安) · пробег 48 000 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-60312710",
+      "sourceUrl": "https://www.che168.com/dealer/633528/60312710.html",
+      "photos": [
+        "https://x.autoimg.cn/2scimg/m/20221226/default-220x165.png"
+      ],
+      "priceCny": 458000,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-60287999",
+    "brand": "BMW",
+    "brandSlug": "bmw",
+    "model": "X3",
+    "year": 2020,
+    "type": "crossover",
+    "price": 1565000,
+    "customsCost": 882530,
+    "deliveryDays": 38,
+    "country": "Germany",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "2.0T",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Полный",
+      "fuel": "Бензин",
+      "consumption": "—"
+    },
+    "description": "BMW X3 2020 · Китай (西安) · пробег 74 000 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-60287999",
+      "sourceUrl": "https://www.che168.com/dealer/633528/60287999.html",
+      "photos": [
+        "https://x.autoimg.cn/2scimg/m/20221226/default-220x165.png"
+      ],
+      "priceCny": 125000,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-60232044",
+    "brand": "Mercedes-Benz",
+    "brandSlug": "mercedes-benz",
+    "model": "E-Class",
+    "year": 2024,
+    "type": "sedan",
+    "price": 3981360,
+    "customsCost": 1926453,
+    "deliveryDays": 38,
+    "country": "Germany",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "2.0T",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Передний",
+      "fuel": "Бензин",
+      "consumption": "—"
+    },
+    "description": "Mercedes-Benz E-Class 2024 · Китай (西安) · пробег 45 000 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-60232044",
+      "sourceUrl": "https://www.che168.com/dealer/633528/60232044.html",
+      "photos": [
+        "https://x.autoimg.cn/2scimg/m/20221226/default-220x165.png"
+      ],
+      "priceCny": 318000,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-60772839",
+    "brand": "Land Rover",
+    "brandSlug": "land-rover",
+    "model": "Discovery",
+    "year": 2018,
+    "type": "suv",
+    "price": 2353760,
+    "customsCost": 882530,
+    "deliveryDays": 38,
+    "country": "UK",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "2.0T",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Передний",
+      "fuel": "Бензин",
+      "consumption": "—"
+    },
+    "description": "Land Rover Discovery 2018 · Китай (临沂) · пробег 52 000 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-60772839",
+      "sourceUrl": "https://www.che168.com/dealer/603416/60772839.html",
+      "photos": [
+        "https://x.autoimg.cn/2scimg/m/20221226/default-220x165.png"
+      ],
+      "priceCny": 188000,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-60805569",
+    "brand": "Mercedes-Benz",
+    "brandSlug": "mercedes-benz",
+    "model": "E-Class",
+    "year": 2023,
+    "type": "sedan",
+    "price": 2854560,
+    "customsCost": 1385589,
+    "deliveryDays": 38,
+    "country": "Germany",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "2.0T",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Передний",
+      "fuel": "Бензин",
+      "consumption": "—"
+    },
+    "description": "Mercedes-Benz E-Class 2023 · Китай (临沂) · пробег 84 000 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-60805569",
+      "sourceUrl": "https://www.che168.com/dealer/603416/60805569.html",
+      "photos": [
+        "https://x.autoimg.cn/2scimg/m/20221226/default-220x165.png"
+      ],
+      "priceCny": 228000,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-60542237",
+    "brand": "Cadillac",
+    "brandSlug": "cadillac",
+    "model": "CT6",
+    "year": 2020,
+    "type": "sedan",
+    "price": 1625096,
+    "customsCost": 882530,
+    "deliveryDays": 38,
+    "country": "USA",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "2.0T",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Передний",
+      "fuel": "Бензин",
+      "consumption": "—"
+    },
+    "description": "Cadillac CT6 2020 · Китай (佛山) · пробег 35 000 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-60542237",
+      "sourceUrl": "https://www.che168.com/dealer/126844/60542237.html",
+      "photos": [
+        "https://x.autoimg.cn/2scimg/m/20221226/default-220x165.png"
+      ],
+      "priceCny": 129800,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-58149196",
+    "brand": "Kia",
+    "brandSlug": "kia",
+    "model": "KX3",
+    "year": 2021,
+    "type": "crossover",
+    "price": 736176,
+    "customsCost": 239075,
+    "deliveryDays": 38,
+    "country": "Korea",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "1.5L",
+      "power": "—",
+      "transmission": "Вариатор",
+      "drive": "Передний",
+      "fuel": "Бензин",
+      "consumption": "—"
+    },
+    "description": "Kia KX3 2021 · Китай (西安) · пробег 48 200 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-58149196",
+      "sourceUrl": "https://www.che168.com/dealer/665957/58149196.html",
+      "photos": [
+        "https://x.autoimg.cn/2scimg/m/20221226/default-220x165.png"
+      ],
+      "priceCny": 58800,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-58778809",
+    "brand": "Porsche",
+    "brandSlug": "porsche",
+    "model": "911",
+    "year": 2016,
+    "type": "coupe",
+    "price": 10616960,
+    "customsCost": 904000,
+    "deliveryDays": 38,
+    "country": "Germany",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "3.8T",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Передний",
+      "fuel": "Бензин",
+      "consumption": "—"
+    },
+    "description": "Porsche 911 2016 · Китай (上海) · пробег 60 000 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-58778809",
+      "sourceUrl": "https://www.che168.com/dealer/436065/58778809.html",
+      "photos": [
+        "https://x.autoimg.cn/2scimg/m/20221226/default-220x165.png"
+      ],
+      "priceCny": 848000,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-59386680",
+    "brand": "Porsche",
+    "brandSlug": "porsche",
+    "model": "911",
+    "year": 2023,
+    "type": "coupe",
+    "price": 15875360,
+    "customsCost": 7653573,
+    "deliveryDays": 38,
+    "country": "Germany",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "3.0T",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Передний",
+      "fuel": "Бензин",
+      "consumption": "—"
+    },
+    "description": "Porsche 911 2023 · Китай (上海) · пробег 10 000 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-59386680",
+      "sourceUrl": "https://www.che168.com/dealer/436065/59386680.html",
+      "photos": [
+        "https://x.autoimg.cn/2scimg/m/20221226/default-220x165.png"
+      ],
+      "priceCny": 1268000,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-58970526",
+    "brand": "Mercedes-Benz",
+    "brandSlug": "mercedes-benz",
+    "model": "G-Class",
+    "year": 2024,
+    "type": "suv",
+    "price": 14623360,
+    "customsCost": 7052613,
+    "deliveryDays": 38,
+    "country": "Germany",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "2.0T",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Передний",
+      "fuel": "Бензин",
+      "consumption": "—"
+    },
+    "description": "Mercedes-Benz G-Class 2024 · Китай (上海) · пробег 30 000 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-58970526",
+      "sourceUrl": "https://www.che168.com/dealer/436065/58970526.html",
+      "photos": [
+        "https://x.autoimg.cn/2scimg/m/20221226/default-220x165.png"
+      ],
+      "priceCny": 1168000,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-58885492",
+    "brand": "Mercedes-Benz",
+    "brandSlug": "mercedes-benz",
+    "model": "CLS AMG",
+    "year": 2018,
+    "type": "coupe",
+    "price": 5358560,
+    "customsCost": 889500,
+    "deliveryDays": 38,
+    "country": "Germany",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "2.0T",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Полный",
+      "fuel": "Бензин",
+      "consumption": "—"
+    },
+    "description": "Mercedes-Benz CLS AMG 2018 · Китай (上海) · пробег 70 000 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-58885492",
+      "sourceUrl": "https://www.che168.com/dealer/436065/58885492.html",
+      "photos": [
+        "https://x.autoimg.cn/2scimg/m/20221226/default-220x165.png"
+      ],
+      "priceCny": 428000,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-60673773",
+    "brand": "Audi",
+    "brandSlug": "audi",
+    "model": "A4L",
+    "year": 2022,
+    "type": "sedan",
+    "price": 1324616,
+    "customsCost": 502430,
+    "deliveryDays": 38,
+    "country": "Germany",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "2.0T",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Передний",
+      "fuel": "Бензин",
+      "consumption": "—"
+    },
+    "description": "Audi A4L 2022 · Китай (成都) · пробег 79 000 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-60673773",
+      "sourceUrl": "https://www.che168.com/dealer/217181/60673773.html",
+      "photos": [
+        "https://x.autoimg.cn/2scimg/m/20221226/default-220x165.png"
+      ],
+      "priceCny": 105800,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-60388206",
+    "brand": "Audi",
+    "brandSlug": "audi",
+    "model": "A3",
+    "year": 2024,
+    "type": "sedan",
+    "price": 1249496,
+    "customsCost": 645430,
+    "deliveryDays": 38,
+    "country": "Germany",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "2.0T",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Передний",
+      "fuel": "Бензин",
+      "consumption": "—"
+    },
+    "description": "Audi A3 2024 · Китай (成都) · пробег 22 000 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-60388206",
+      "sourceUrl": "https://www.che168.com/dealer/217181/60388206.html",
+      "photos": [
+        "https://x.autoimg.cn/2scimg/m/20221226/default-220x165.png"
+      ],
+      "priceCny": 99800,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-60364039",
+    "brand": "Audi",
+    "brandSlug": "audi",
+    "model": "A3",
+    "year": 2024,
+    "type": "hatchback",
+    "price": 1374696,
+    "customsCost": 671784,
+    "deliveryDays": 38,
+    "country": "Germany",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "2.0T",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Передний",
+      "fuel": "Бензин",
+      "consumption": "—"
+    },
+    "description": "Audi A3 2024 · Китай (成都) · пробег 16 000 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-60364039",
+      "sourceUrl": "https://www.che168.com/dealer/217181/60364039.html",
+      "photos": [
+        "https://x.autoimg.cn/2scimg/m/20221226/default-220x165.png"
+      ],
+      "priceCny": 109800,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-60392683",
+    "brand": "BMW",
+    "brandSlug": "bmw",
+    "model": "1 Series",
+    "year": 2018,
+    "type": "sedan",
+    "price": 573416,
+    "customsCost": 877100,
+    "deliveryDays": 38,
+    "country": "Germany",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "2.0T",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Передний",
+      "fuel": "Бензин",
+      "consumption": "—"
+    },
+    "description": "BMW 1 Series 2018 · Китай (成都) · пробег 136 000 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-60392683",
+      "sourceUrl": "https://www.che168.com/dealer/217181/60392683.html",
+      "photos": [
+        "https://x.autoimg.cn/2scimg/m/20221226/default-220x165.png"
+      ],
+      "priceCny": 45800,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-60392855",
+    "brand": "Audi",
+    "brandSlug": "audi",
+    "model": "A1",
+    "year": 2014,
+    "type": "hatchback",
+    "price": 485776,
+    "customsCost": 877100,
+    "deliveryDays": 38,
+    "country": "Germany",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "2.0T",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Передний",
+      "fuel": "Бензин",
+      "consumption": "—"
+    },
+    "description": "Audi A1 2014 · Китай (成都) · пробег 97 000 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-60392855",
+      "sourceUrl": "https://www.che168.com/dealer/217181/60392855.html",
+      "photos": [
+        "https://x.autoimg.cn/2scimg/m/20221226/default-220x165.png"
+      ],
+      "priceCny": 38800,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-60363924",
+    "brand": "Audi",
+    "brandSlug": "audi",
+    "model": "A8",
+    "year": 2021,
+    "type": "sedan",
+    "price": 4629896,
+    "customsCost": 509400,
+    "deliveryDays": 38,
+    "country": "Germany",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "2.0T",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Полный",
+      "fuel": "Бензин",
+      "consumption": "—"
+    },
+    "description": "Audi A8 2021 · Китай (成都) · пробег 35 000 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-60363924",
+      "sourceUrl": "https://www.che168.com/dealer/217181/60363924.html",
+      "photos": [
+        "https://x.autoimg.cn/2scimg/m/20221226/default-220x165.png"
+      ],
+      "priceCny": 369800,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-60363819",
+    "brand": "Audi",
+    "brandSlug": "audi",
+    "model": "Q8",
+    "year": 2024,
+    "type": "suv",
+    "price": 7259096,
+    "customsCost": 3510766,
+    "deliveryDays": 38,
+    "country": "Germany",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "2.0T",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Передний",
+      "fuel": "Бензин",
+      "consumption": "—"
+    },
+    "description": "Audi Q8 2024 · Китай (成都) · пробег 6 000 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-60363819",
+      "sourceUrl": "https://www.che168.com/dealer/217181/60363819.html",
+      "photos": [
+        "https://x.autoimg.cn/2scimg/m/20221226/default-220x165.png"
+      ],
+      "priceCny": 579800,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-59951583",
+    "brand": "BMW",
+    "brandSlug": "bmw",
+    "model": "3 Series",
+    "year": 2026,
+    "type": "sedan",
+    "price": 2561592,
+    "customsCost": 1241494,
+    "deliveryDays": 38,
+    "country": "Germany",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "2.0T",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Передний",
+      "fuel": "Бензин",
+      "consumption": "—"
+    },
+    "description": "BMW 3 Series 2026 · Китай (成都) · пробег 7 000 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-59951583",
+      "sourceUrl": "https://www.che168.com/dealer/150583/59951583.html",
+      "photos": [
+        "https://x.autoimg.cn/2scimg/m/20221226/default-220x165.png"
+      ],
+      "priceCny": 204600,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-60079582",
+    "brand": "Audi",
+    "brandSlug": "audi",
+    "model": "Q5L",
+    "year": 2026,
+    "type": "crossover",
+    "price": 2604160,
+    "customsCost": 1261927,
+    "deliveryDays": 38,
+    "country": "Germany",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "2.0T",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Передний",
+      "fuel": "Бензин",
+      "consumption": "—"
+    },
+    "description": "Audi Q5L 2026 · Китай (西安) · пробег 11 000 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-60079582",
+      "sourceUrl": "https://www.che168.com/dealer/241965/60079582.html",
+      "photos": [
+        "https://x.autoimg.cn/2scimg/m/20221226/default-220x165.png"
+      ],
+      "priceCny": 208000,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-60589272",
+    "brand": "Audi",
+    "brandSlug": "audi",
+    "model": "Q7",
+    "year": 2018,
+    "type": "suv",
+    "price": 2113376,
+    "customsCost": 882530,
+    "deliveryDays": 38,
+    "country": "Germany",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "2.0T",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Передний",
+      "fuel": "Бензин",
+      "consumption": "—"
+    },
+    "description": "Audi Q7 2018 · Китай (西安) · пробег 56 500 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-60589272",
+      "sourceUrl": "https://www.che168.com/dealer/69550/60589272.html",
+      "photos": [
+        "https://x.autoimg.cn/2scimg/m/20221226/default-220x165.png"
+      ],
+      "priceCny": 168800,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-60758684",
+    "brand": "Mercedes-Benz",
+    "brandSlug": "mercedes-benz",
+    "model": "C-Class",
+    "year": 2020,
+    "type": "coupe",
+    "price": 1625096,
+    "customsCost": 882530,
+    "deliveryDays": 38,
+    "country": "Germany",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "2.0T",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Передний",
+      "fuel": "Бензин",
+      "consumption": "—"
+    },
+    "description": "Mercedes-Benz C-Class 2020 · Китай (武汉) · пробег 54 800 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-60758684",
+      "sourceUrl": "https://www.che168.com/dealer/523839/60758684.html",
+      "photos": [
+        "https://x.autoimg.cn/2scimg/m/20221226/default-220x165.png"
+      ],
+      "priceCny": 129800,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-60758652",
+    "brand": "BMW",
+    "brandSlug": "bmw",
+    "model": "X5",
+    "year": 2023,
+    "type": "suv",
+    "price": 4116576,
+    "customsCost": 1991356,
+    "deliveryDays": 38,
+    "country": "Germany",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "2.0T",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Полный",
+      "fuel": "Бензин",
+      "consumption": "—"
+    },
+    "description": "BMW X5 2023 · Китай (武汉) · пробег 50 600 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-60758652",
+      "sourceUrl": "https://www.che168.com/dealer/523839/60758652.html",
+      "photos": [
+        "https://x.autoimg.cn/2scimg/m/20221226/default-220x165.png"
+      ],
+      "priceCny": 328800,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-60758611",
+    "brand": "Audi",
+    "brandSlug": "audi",
+    "model": "Q7",
+    "year": 2020,
+    "type": "suv",
+    "price": 2751896,
+    "customsCost": 886000,
+    "deliveryDays": 38,
+    "country": "Germany",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "2.0T",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Полный",
+      "fuel": "Бензин",
+      "consumption": "—"
+    },
+    "description": "Audi Q7 2020 · Китай (武汉) · пробег 76 800 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-60758611",
+      "sourceUrl": "https://www.che168.com/dealer/523839/60758611.html",
+      "photos": [
+        "https://x.autoimg.cn/2scimg/m/20221226/default-220x165.png"
+      ],
+      "priceCny": 219800,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-60589607",
+    "brand": "Audi",
+    "brandSlug": "audi",
+    "model": "A6L",
+    "year": 2019,
+    "type": "sedan",
+    "price": 2216040,
+    "customsCost": 882530,
+    "deliveryDays": 38,
+    "country": "Germany",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "2.0T",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Полный",
+      "fuel": "Бензин",
+      "consumption": "—"
+    },
+    "description": "Audi A6L 2019 · Китай (西安) · пробег 65 000 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-60589607",
+      "sourceUrl": "https://www.che168.com/dealer/241965/60589607.html",
+      "photos": [
+        "https://x.autoimg.cn/2scimg/m/20221226/default-220x165.png"
+      ],
+      "priceCny": 177000,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-60790258",
+    "brand": "Land Rover",
+    "brandSlug": "land-rover",
+    "model": "Defender",
+    "year": 2023,
+    "type": "suv",
+    "price": 4482160,
+    "customsCost": 2170337,
+    "deliveryDays": 38,
+    "country": "UK",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "3.0T",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Передний",
+      "fuel": "Бензин",
+      "consumption": "—"
+    },
+    "description": "Land Rover Defender 2023 · Китай (武汉) · пробег 53 800 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-60790258",
+      "sourceUrl": "https://www.che168.com/dealer/523839/60790258.html",
+      "photos": [
+        "https://x.autoimg.cn/2scimg/m/20221226/default-220x165.png"
+      ],
+      "priceCny": 358000,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-60759569",
+    "brand": "Mercedes-Benz",
+    "brandSlug": "mercedes-benz",
+    "model": "E-Class",
+    "year": 2023,
+    "type": "sedan",
+    "price": 3067400,
+    "customsCost": 1487752,
+    "deliveryDays": 38,
+    "country": "Germany",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "2.0T",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Передний",
+      "fuel": "Бензин",
+      "consumption": "—"
+    },
+    "description": "Mercedes-Benz E-Class 2023 · Китай (武汉) · пробег 34 000 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-60759569",
+      "sourceUrl": "https://www.che168.com/dealer/523839/60759569.html",
+      "photos": [
+        "https://x.autoimg.cn/2scimg/m/20221226/default-220x165.png"
+      ],
+      "priceCny": 245000,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-60758623",
+    "brand": "BMW",
+    "brandSlug": "bmw",
+    "model": "4 Series",
+    "year": 2022,
+    "type": "sedan",
+    "price": 2228560,
+    "customsCost": 502430,
+    "deliveryDays": 38,
+    "country": "Germany",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "2.0T",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Передний",
+      "fuel": "Бензин",
+      "consumption": "—"
+    },
+    "description": "BMW 4 Series 2022 · Китай (武汉) · пробег 36 000 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-60758623",
+      "sourceUrl": "https://www.che168.com/dealer/523839/60758623.html",
+      "photos": [
+        "https://x.autoimg.cn/2scimg/m/20221226/default-220x165.png"
+      ],
+      "priceCny": 178000,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-60468474",
+    "brand": "BMW",
+    "brandSlug": "bmw",
+    "model": "3 Series",
+    "year": 2026,
+    "type": "sedan",
+    "price": 2501496,
+    "customsCost": 1212648,
+    "deliveryDays": 38,
+    "country": "Germany",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "2.0T",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Передний",
+      "fuel": "Бензин",
+      "consumption": "—"
+    },
+    "description": "BMW 3 Series 2026 · Китай (长春) · пробег 15 000 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-60468474",
+      "sourceUrl": "https://www.che168.com/dealer/553212/60468474.html",
+      "photos": [
+        "https://x.autoimg.cn/2scimg/m/20221226/default-220x165.png"
+      ],
+      "priceCny": 199800,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-60680305",
+    "brand": "Buick",
+    "brandSlug": "buick",
+    "model": "Regal",
+    "year": 2026,
+    "type": "sedan",
+    "price": 1189400,
+    "customsCost": 640000,
+    "deliveryDays": 38,
+    "country": "USA",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "2.0T",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Передний",
+      "fuel": "Бензин",
+      "consumption": "—"
+    },
+    "description": "Buick Regal 2026 · Китай (广州) · пробег 10 000 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-60680305",
+      "sourceUrl": "https://www.che168.com/dealer/659201/60680305.html",
+      "photos": [
+        "https://x.autoimg.cn/2scimg/m/20221226/default-220x165.png"
+      ],
+      "priceCny": 95000,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-60652786",
+    "brand": "Honda",
+    "brandSlug": "honda",
+    "model": "Crider",
+    "year": 2015,
+    "type": "sedan",
+    "price": 335536,
+    "customsCost": 576900,
+    "deliveryDays": 38,
+    "country": "Japan",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "1.8L",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Передний",
+      "fuel": "Бензин",
+      "consumption": "—"
+    },
+    "description": "Honda Crider 2015 · Китай (广州) · пробег 90 000 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-60652786",
+      "sourceUrl": "https://www.che168.com/dealer/659201/60652786.html",
+      "photos": [
+        "https://x.autoimg.cn/2scimg/m/20221226/default-220x165.png"
+      ],
+      "priceCny": 26800,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-60021830",
+    "brand": "BMW",
+    "brandSlug": "bmw",
+    "model": "X4",
+    "year": 2019,
+    "type": "crossover",
+    "price": 1164360,
+    "customsCost": 877100,
+    "deliveryDays": 38,
+    "country": "Germany",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "2.0T",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Полный",
+      "fuel": "Бензин",
+      "consumption": "—"
+    },
+    "description": "BMW X4 2019 · Китай (广州) · пробег 140 000 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-60021830",
+      "sourceUrl": "https://www.che168.com/dealer/659201/60021830.html",
+      "photos": [
+        "https://x.autoimg.cn/2scimg/m/20221226/default-220x165.png"
+      ],
+      "priceCny": 93000,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-59867439",
+    "brand": "BMW",
+    "brandSlug": "bmw",
+    "model": "4 Series",
+    "year": 2015,
+    "type": "coupe",
+    "price": 1064200,
+    "customsCost": 877100,
+    "deliveryDays": 38,
+    "country": "Germany",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "2.0T",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Передний",
+      "fuel": "Бензин",
+      "consumption": "—"
+    },
+    "description": "BMW 4 Series 2015 · Китай (广州) · пробег 50 000 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-59867439",
+      "sourceUrl": "https://www.che168.com/dealer/659201/59867439.html",
+      "photos": [
+        "https://x.autoimg.cn/2scimg/m/20221226/default-220x165.png"
+      ],
+      "priceCny": 85000,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-60574474",
+    "brand": "Volvo",
+    "brandSlug": "volvo",
+    "model": "XC60",
+    "year": 2026,
+    "type": "crossover",
+    "price": 2714336,
+    "customsCost": 1318281,
+    "deliveryDays": 38,
+    "country": "Sweden",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "2.0T",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Полный",
+      "fuel": "Бензин",
+      "consumption": "—"
+    },
+    "description": "Volvo XC60 2026 · Китай (青岛) · пробег 300 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-60574474",
+      "sourceUrl": "https://www.che168.com/dealer/161244/60574474.html",
+      "photos": [
+        "https://2sc2.autoimg.cn/escimg/g34/M0A/FB/37/440x330_q87_c42_autohomecar__ChtpWGsAOLSAM5W7AAi8kTt2IYE275.jpg"
+      ],
+      "priceCny": 216800,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-59362122",
+    "brand": "Mercedes-Benz",
+    "brandSlug": "mercedes-benz",
+    "model": "E-Class",
+    "year": 2023,
+    "type": "sedan",
+    "price": 2751896,
+    "customsCost": 1336310,
+    "deliveryDays": 38,
+    "country": "Germany",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "2.0T",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Передний",
+      "fuel": "Бензин",
+      "consumption": "—"
+    },
+    "description": "Mercedes-Benz E-Class 2023 · Китай (广州) · пробег 80 000 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-59362122",
+      "sourceUrl": "https://www.che168.com/dealer/487448/59362122.html",
+      "photos": [
+        "https://2sc2.autoimg.cn/escimg/g33/M08/77/07/440x330_q87_c42_autohomecar__ChxpVmqCk-mAO0nqAAMfYktEbBM598.jpg"
+      ],
+      "priceCny": 219800,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-59362092",
+    "brand": "Audi",
+    "brandSlug": "audi",
+    "model": "Q5L",
+    "year": 2022,
+    "type": "crossover",
+    "price": 2000696,
+    "customsCost": 502430,
+    "deliveryDays": 38,
+    "country": "Germany",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "2.0T",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Передний",
+      "fuel": "Бензин",
+      "consumption": "—"
+    },
+    "description": "Audi Q5L 2022 · Китай (广州) · пробег 90 000 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-59362092",
+      "sourceUrl": "https://www.che168.com/dealer/487448/59362092.html",
+      "photos": [
+        "https://2sc2.autoimg.cn/escimg/g33/M0B/77/18/440x330_q87_c42_autohomecar__Chto52qCkyyALBG3AALEIf7ugzY260.jpg"
+      ],
+      "priceCny": 159800,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-60622918",
+    "brand": "Honda",
+    "brandSlug": "honda",
+    "model": "Accord",
+    "year": 2023,
+    "type": "sedan",
+    "price": 1101760,
+    "customsCost": 640000,
+    "deliveryDays": 38,
+    "country": "Japan",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "2.0L",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Передний",
+      "fuel": "Гибрид",
+      "consumption": "—"
+    },
+    "description": "Honda Accord 2023 · Китай (广州) · пробег 49 000 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-60622918",
+      "sourceUrl": "https://www.che168.com/dealer/693970/60622918.html",
+      "photos": [
+        "https://2sc2.autoimg.cn/escimg/g33/M0A/51/1C/440x330_q87_c42_autohomecar__ChxpVWsGuIiAZojNABLLou5bO1w022.jpg"
+      ],
+      "priceCny": 88000,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-60757742",
+    "brand": "Porsche",
+    "brandSlug": "porsche",
+    "model": "911",
+    "year": 2013,
+    "type": "coupe",
+    "price": 3605760,
+    "customsCost": 5965890,
+    "deliveryDays": 38,
+    "country": "Germany",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "3.4L",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Передний",
+      "fuel": "Бензин",
+      "consumption": "—"
+    },
+    "description": "Porsche 911 2013 · Китай (广州) · пробег 116 000 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-60757742",
+      "sourceUrl": "https://www.che168.com/dealer/487011/60757742.html",
+      "photos": [
+        "https://2sc2.autoimg.cn/escimg/g34/M0B/CB/1A/440x330_q87_c42_autohomecar__ChxpV2sWXFSAEXxkAAEdMgTUDeE418.jpg"
+      ],
+      "priceCny": 288000,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-60757675",
+    "brand": "Porsche",
+    "brandSlug": "porsche",
+    "model": "911",
+    "year": 2013,
+    "type": "coupe",
+    "price": 4256800,
+    "customsCost": 5969390,
+    "deliveryDays": 38,
+    "country": "Germany",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "3.4L",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Передний",
+      "fuel": "Бензин",
+      "consumption": "—"
+    },
+    "description": "Porsche 911 2013 · Китай (广州) · пробег 72 000 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-60757675",
+      "sourceUrl": "https://www.che168.com/dealer/487011/60757675.html",
+      "photos": [
+        "https://2sc2.autoimg.cn/escimg/g33/M06/BF/9F/440x330_q87_c42_autohomecar__Chto52sWKE2AUZA6AAErNSz8VaQ253.jpg"
+      ],
+      "priceCny": 340000,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-60757604",
+    "brand": "Porsche",
+    "brandSlug": "porsche",
+    "model": "911",
+    "year": 2014,
+    "type": "coupe",
+    "price": 3605760,
+    "customsCost": 5965890,
+    "deliveryDays": 38,
+    "country": "Germany",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "3.4L",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Передний",
+      "fuel": "Бензин",
+      "consumption": "—"
+    },
+    "description": "Porsche 911 2014 · Китай (广州) · пробег 135 000 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-60757604",
+      "sourceUrl": "https://www.che168.com/dealer/487011/60757604.html",
+      "photos": [
+        "https://x.autoimg.cn/2scimg/m/20221226/default-220x165.png"
+      ],
+      "priceCny": 288000,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-60227533",
+    "brand": "Mercedes-Benz",
+    "brandSlug": "mercedes-benz",
+    "model": "奔驰V级",
+    "year": 2023,
+    "type": "sedan",
+    "price": 3002296,
+    "customsCost": 1456502,
+    "deliveryDays": 38,
+    "country": "Germany",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "2.0T",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Передний",
+      "fuel": "Бензин",
+      "consumption": "—"
+    },
+    "description": "Mercedes-Benz 奔驰V级 2023 · Китай (广州) · пробег 80 800 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-60227533",
+      "sourceUrl": "https://www.che168.com/dealer/127024/60227533.html",
+      "photos": [
+        "https://x.autoimg.cn/2scimg/m/20221226/default-220x165.png"
+      ],
+      "priceCny": 239800,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-60640825",
+    "brand": "Mercedes-Benz",
+    "brandSlug": "mercedes-benz",
+    "model": "C-Class",
+    "year": 2023,
+    "type": "sedan",
+    "price": 1862976,
+    "customsCost": 1007430,
+    "deliveryDays": 38,
+    "country": "Germany",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "2.0T",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Передний",
+      "fuel": "Бензин",
+      "consumption": "—"
+    },
+    "description": "Mercedes-Benz C-Class 2023 · Китай (宁波) · пробег 44 000 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-60640825",
+      "sourceUrl": "https://www.che168.com/dealer/684761/60640825.html",
+      "photos": [
+        "https://x.autoimg.cn/2scimg/m/20221226/default-220x165.png"
+      ],
+      "priceCny": 148800,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-60677041",
+    "brand": "Porsche",
+    "brandSlug": "porsche",
+    "model": "718",
+    "year": 2020,
+    "type": "sedan",
+    "price": 2604160,
+    "customsCost": 882530,
+    "deliveryDays": 38,
+    "country": "Germany",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "2.0T",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Передний",
+      "fuel": "Бензин",
+      "consumption": "—"
+    },
+    "description": "Porsche 718 2020 · Китай (深圳) · пробег 40 000 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-60677041",
+      "sourceUrl": "https://www.che168.com/dealer/694509/60677041.html",
+      "photos": [
+        "https://x.autoimg.cn/2scimg/m/20221226/default-220x165.png"
+      ],
+      "priceCny": 208000,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-60677382",
+    "brand": "Porsche",
+    "brandSlug": "porsche",
+    "model": "718",
+    "year": 2021,
+    "type": "sedan",
+    "price": 2979760,
+    "customsCost": 505900,
+    "deliveryDays": 38,
+    "country": "Germany",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "2.0T",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Передний",
+      "fuel": "Бензин",
+      "consumption": "—"
+    },
+    "description": "Porsche 718 2021 · Китай (深圳) · пробег 40 000 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-60677382",
+      "sourceUrl": "https://www.che168.com/dealer/694509/60677382.html",
+      "photos": [
+        "https://x.autoimg.cn/2scimg/m/20221226/default-220x165.png"
+      ],
+      "priceCny": 238000,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-60717568",
+    "brand": "BMW",
+    "brandSlug": "bmw",
+    "model": "5 Series",
+    "year": 2021,
+    "type": "sedan",
+    "price": 1865480,
+    "customsCost": 502430,
+    "deliveryDays": 38,
+    "country": "Germany",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "2.0T",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Передний",
+      "fuel": "Бензин",
+      "consumption": "—"
+    },
+    "description": "BMW 5 Series 2021 · Китай (重庆) · пробег 73 000 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-60717568",
+      "sourceUrl": "https://www.che168.com/dealer/358596/60717568.html",
+      "photos": [
+        "https://x.autoimg.cn/2scimg/m/20221226/default-220x165.png"
+      ],
+      "priceCny": 149000,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-58778210",
+    "brand": "Audi",
+    "brandSlug": "audi",
+    "model": "A3",
+    "year": 2017,
+    "type": "sedan",
+    "price": 1114280,
+    "customsCost": 877100,
+    "deliveryDays": 38,
+    "country": "Germany",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "2.0T",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Передний",
+      "fuel": "Бензин",
+      "consumption": "—"
+    },
+    "description": "Audi A3 2017 · Китай (重庆) · пробег 52 000 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-58778210",
+      "sourceUrl": "https://www.che168.com/dealer/358596/58778210.html",
+      "photos": [
+        "https://x.autoimg.cn/2scimg/m/20221226/default-220x165.png"
+      ],
+      "priceCny": 89000,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-60719397",
+    "brand": "Kia",
+    "brandSlug": "kia",
+    "model": "Sportage",
+    "year": 2019,
+    "type": "crossover",
+    "price": 488280,
+    "customsCost": 877100,
+    "deliveryDays": 38,
+    "country": "Korea",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "2.0L",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Передний",
+      "fuel": "Бензин",
+      "consumption": "—"
+    },
+    "description": "Kia Sportage 2019 · Китай (三沙) · пробег 10 000 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-60719397",
+      "sourceUrl": "https://www.che168.com/dealer/135987/60719397.html",
+      "photos": [
+        "https://x.autoimg.cn/2scimg/m/20221226/default-220x165.png"
+      ],
+      "priceCny": 39000,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-60784637",
+    "brand": "Toyota",
+    "brandSlug": "toyota",
+    "model": "Alphard",
+    "year": 2024,
+    "type": "sedan",
+    "price": 9490160,
+    "customsCost": 4585677,
+    "deliveryDays": 38,
+    "country": "Japan",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "2.5L",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Передний",
+      "fuel": "Гибрид",
+      "consumption": "—"
+    },
+    "description": "Toyota Alphard 2024 · Китай (苏州) · пробег 21 000 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-60784637",
+      "sourceUrl": "https://www.che168.com/dealer/335626/60784637.html",
+      "photos": [
+        "https://x.autoimg.cn/2scimg/m/20221226/default-220x165.png"
+      ],
+      "priceCny": 758000,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-60786761",
+    "brand": "Audi",
+    "brandSlug": "audi",
+    "model": "A6",
+    "year": 2023,
+    "type": "sedan",
+    "price": 2854560,
+    "customsCost": 1385589,
+    "deliveryDays": 38,
+    "country": "Germany",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "2.0T",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Полный",
+      "fuel": "Бензин",
+      "consumption": "—"
+    },
+    "description": "Audi A6 2023 · Китай (苏州) · пробег 113 000 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-60786761",
+      "sourceUrl": "https://www.che168.com/dealer/335626/60786761.html",
+      "photos": [
+        "https://x.autoimg.cn/2scimg/m/20221226/default-220x165.png"
+      ],
+      "priceCny": 228000,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-60787919",
+    "brand": "Audi",
+    "brandSlug": "audi",
+    "model": "Q5L",
+    "year": 2021,
+    "type": "crossover",
+    "price": 1565000,
+    "customsCost": 502430,
+    "deliveryDays": 38,
+    "country": "Germany",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "2.0T",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Передний",
+      "fuel": "Бензин",
+      "consumption": "—"
+    },
+    "description": "Audi Q5L 2021 · Китай (苏州) · пробег 81 800 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-60787919",
+      "sourceUrl": "https://www.che168.com/dealer/335626/60787919.html",
+      "photos": [
+        "https://x.autoimg.cn/2scimg/m/20221226/default-220x165.png"
+      ],
+      "priceCny": 125000,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-60784577",
+    "brand": "Land Rover",
+    "brandSlug": "land-rover",
+    "model": "Defender",
+    "year": 2021,
+    "type": "suv",
+    "price": 4369480,
+    "customsCost": 509400,
+    "deliveryDays": 38,
+    "country": "UK",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "2.0T",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Передний",
+      "fuel": "Бензин",
+      "consumption": "—"
+    },
+    "description": "Land Rover Defender 2021 · Китай (苏州) · пробег 89 000 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-60784577",
+      "sourceUrl": "https://www.che168.com/dealer/335626/60784577.html",
+      "photos": [
+        "https://x.autoimg.cn/2scimg/m/20221226/default-220x165.png"
+      ],
+      "priceCny": 349000,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-60784599",
+    "brand": "Porsche",
+    "brandSlug": "porsche",
+    "model": "Cayenne",
+    "year": 2025,
+    "type": "suv",
+    "price": 7987760,
+    "customsCost": 3860525,
+    "deliveryDays": 38,
+    "country": "Germany",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "3.0T",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Передний",
+      "fuel": "Бензин",
+      "consumption": "—"
+    },
+    "description": "Porsche Cayenne 2025 · Китай (苏州) · пробег 20 000 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-60784599",
+      "sourceUrl": "https://www.che168.com/dealer/335626/60784599.html",
+      "photos": [
+        "https://x.autoimg.cn/2scimg/m/20221226/default-220x165.png"
+      ],
+      "priceCny": 638000,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-60780931",
+    "brand": "Porsche",
+    "brandSlug": "porsche",
+    "model": "Cayenne",
+    "year": 2020,
+    "type": "suv",
+    "price": 4982960,
+    "customsCost": 889500,
+    "deliveryDays": 38,
+    "country": "Germany",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "3.0T",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Передний",
+      "fuel": "Бензин",
+      "consumption": "—"
+    },
+    "description": "Porsche Cayenne 2020 · Китай (苏州) · пробег 47 000 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-60780931",
+      "sourceUrl": "https://www.che168.com/dealer/335626/60780931.html",
+      "photos": [
+        "https://x.autoimg.cn/2scimg/m/20221226/default-220x165.png"
+      ],
+      "priceCny": 398000,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-60753233",
+    "brand": "Lexus",
+    "brandSlug": "lexus",
+    "model": "GX",
+    "year": 2024,
+    "type": "sedan",
+    "price": 8000280,
+    "customsCost": 3868534,
+    "deliveryDays": 38,
+    "country": "Japan",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "2.0T",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Передний",
+      "fuel": "Бензин",
+      "consumption": "—"
+    },
+    "description": "Lexus GX 2024 · Китай (苏州) · пробег 18 000 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-60753233",
+      "sourceUrl": "https://www.che168.com/dealer/335626/60753233.html",
+      "photos": [
+        "https://x.autoimg.cn/2scimg/m/20221226/default-220x165.png"
+      ],
+      "priceCny": 639000,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-60301634",
+    "brand": "Honda",
+    "brandSlug": "honda",
+    "model": "Odyssey",
+    "year": 2019,
+    "type": "sedan",
+    "price": 1374696,
+    "customsCost": 1099730,
+    "deliveryDays": 38,
+    "country": "Japan",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "2.4L",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Передний",
+      "fuel": "Бензин",
+      "consumption": "—"
+    },
+    "description": "Honda Odyssey 2019 · Китай (东莞) · пробег 55 300 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-60301634",
+      "sourceUrl": "https://www.che168.com/dealer/109698/60301634.html",
+      "photos": [
+        "https://x.autoimg.cn/2scimg/m/20221226/default-220x165.png"
+      ],
+      "priceCny": 109800,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-60468710",
+    "brand": "Cadillac",
+    "brandSlug": "cadillac",
+    "model": "CT5",
+    "year": 2022,
+    "type": "sedan",
+    "price": 1625096,
+    "customsCost": 502430,
+    "deliveryDays": 38,
+    "country": "USA",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "2.0T",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Передний",
+      "fuel": "Бензин",
+      "consumption": "—"
+    },
+    "description": "Cadillac CT5 2022 · Китай (东莞) · пробег 37 000 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-60468710",
+      "sourceUrl": "https://www.che168.com/dealer/109698/60468710.html",
+      "photos": [
+        "https://x.autoimg.cn/2scimg/m/20221226/default-220x165.png"
+      ],
+      "priceCny": 129800,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-60448780",
+    "brand": "Ford",
+    "brandSlug": "ford",
+    "model": "探险者",
+    "year": 2025,
+    "type": "sedan",
+    "price": 3002296,
+    "customsCost": 1456502,
+    "deliveryDays": 38,
+    "country": "USA",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "2.3T",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Полный",
+      "fuel": "Бензин",
+      "consumption": "—"
+    },
+    "description": "Ford 探险者 2025 · Китай (东莞) · пробег 43 000 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-60448780",
+      "sourceUrl": "https://www.che168.com/dealer/109698/60448780.html",
+      "photos": [
+        "https://x.autoimg.cn/2scimg/m/20221226/default-220x165.png"
+      ],
+      "priceCny": 239800,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-60416789",
+    "brand": "Mercedes-Benz",
+    "brandSlug": "mercedes-benz",
+    "model": "GLB",
+    "year": 2020,
+    "type": "crossover",
+    "price": 1239480,
+    "customsCost": 882530,
+    "deliveryDays": 38,
+    "country": "Germany",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "2.0T",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Передний",
+      "fuel": "Бензин",
+      "consumption": "—"
+    },
+    "description": "Mercedes-Benz GLB 2020 · Китай (西安) · пробег 57 000 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-60416789",
+      "sourceUrl": "https://www.che168.com/dealer/633528/60416789.html",
+      "photos": [
+        "https://x.autoimg.cn/2scimg/m/20221226/default-220x165.png"
+      ],
+      "priceCny": 99000,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-60294990",
+    "brand": "Mercedes-Benz",
+    "brandSlug": "mercedes-benz",
+    "model": "GLB",
+    "year": 2021,
+    "type": "crossover",
+    "price": 1426028,
+    "customsCost": 502430,
+    "deliveryDays": 38,
+    "country": "Germany",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "2.0T",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Передний",
+      "fuel": "Бензин",
+      "consumption": "—"
+    },
+    "description": "Mercedes-Benz GLB 2021 · Китай (东莞) · пробег 52 000 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-60294990",
+      "sourceUrl": "https://www.che168.com/dealer/109698/60294990.html",
+      "photos": [
+        "https://x.autoimg.cn/2scimg/m/20221226/default-220x165.png"
+      ],
+      "priceCny": 113900,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-60757800",
+    "brand": "Mercedes-Benz",
+    "brandSlug": "mercedes-benz",
+    "model": "E-Class",
+    "year": 2022,
+    "type": "sedan",
+    "price": 2376296,
+    "customsCost": 502430,
+    "deliveryDays": 38,
+    "country": "Germany",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "2.0T",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Передний",
+      "fuel": "Бензин",
+      "consumption": "—"
+    },
+    "description": "Mercedes-Benz E-Class 2022 · Китай (北京) · пробег 56 000 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-60757800",
+      "sourceUrl": "https://www.che168.com/dealer/507024/60757800.html",
+      "photos": [
+        "https://x.autoimg.cn/2scimg/m/20221226/default-220x165.png"
+      ],
+      "priceCny": 189800,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-60699528",
+    "brand": "Buick",
+    "brandSlug": "buick",
+    "model": "世纪",
+    "year": 2023,
+    "type": "sedan",
+    "price": 3127496,
+    "customsCost": 1516598,
+    "deliveryDays": 38,
+    "country": "USA",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "2.0T",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Передний",
+      "fuel": "Бензин",
+      "consumption": "—"
+    },
+    "description": "Buick 世纪 2023 · Китай (北京) · пробег 84 400 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-60699528",
+      "sourceUrl": "https://www.che168.com/dealer/507024/60699528.html",
+      "photos": [
+        "https://x.autoimg.cn/2scimg/m/20221226/default-220x165.png"
+      ],
+      "priceCny": 249800,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-60759487",
+    "brand": "Toyota",
+    "brandSlug": "toyota",
+    "model": "Camry",
+    "year": 2014,
+    "type": "sedan",
+    "price": 423176,
+    "customsCost": 875550,
+    "deliveryDays": 38,
+    "country": "Japan",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "2.0T",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Передний",
+      "fuel": "Бензин",
+      "consumption": "—"
+    },
+    "description": "Toyota Camry 2014 · Китай (深圳) · пробег 127 000 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-60759487",
+      "sourceUrl": "https://www.che168.com/dealer/506635/60759487.html",
+      "photos": [
+        "https://x.autoimg.cn/2scimg/m/20221226/default-220x165.png"
+      ],
+      "priceCny": 33800,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-60711964",
+    "brand": "Lexus",
+    "brandSlug": "lexus",
+    "model": "ES",
+    "year": 2020,
+    "type": "sedan",
+    "price": 1862976,
+    "customsCost": 882530,
+    "deliveryDays": 38,
+    "country": "Japan",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "2.0T",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Передний",
+      "fuel": "Бензин",
+      "consumption": "—"
+    },
+    "description": "Lexus ES 2020 · Китай (北京) · пробег 36 600 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-60711964",
+      "sourceUrl": "https://www.che168.com/dealer/507024/60711964.html",
+      "photos": [
+        "https://x.autoimg.cn/2scimg/m/20221226/default-220x165.png"
+      ],
+      "priceCny": 148800,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-60739971",
+    "brand": "Tesla",
+    "brandSlug": "tesla",
+    "model": "Model 3",
+    "year": 2024,
+    "type": "sedan",
+    "price": 2103360,
+    "customsCost": 1021543,
+    "deliveryDays": 38,
+    "country": "USA",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "Электро",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Передний",
+      "fuel": "Электро",
+      "consumption": "—"
+    },
+    "description": "Tesla Model 3 2024 · Китай (合肥) · пробег 25 500 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-60739971",
+      "sourceUrl": "https://www.che168.com/dealer/113985/60739971.html",
+      "photos": [
+        "https://x.autoimg.cn/2scimg/m/20221226/default-220x165.png"
+      ],
+      "priceCny": 168000,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-60669161",
+    "brand": "Volkswagen",
+    "brandSlug": "volkswagen",
+    "model": "途锐",
+    "year": 2022,
+    "type": "sedan",
+    "price": 2478960,
+    "customsCost": 502430,
+    "deliveryDays": 38,
+    "country": "Germany",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "2.0T",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Передний",
+      "fuel": "Бензин",
+      "consumption": "—"
+    },
+    "description": "Volkswagen 途锐 2022 · Китай (合肥) · пробег 70 100 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-60669161",
+      "sourceUrl": "https://www.che168.com/dealer/113985/60669161.html",
+      "photos": [
+        "https://x.autoimg.cn/2scimg/m/20221226/default-220x165.png"
+      ],
+      "priceCny": 198000,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-60668758",
+    "brand": "Lexus",
+    "brandSlug": "lexus",
+    "model": "ES",
+    "year": 2017,
+    "type": "sedan",
+    "price": 1114280,
+    "customsCost": 877100,
+    "deliveryDays": 38,
+    "country": "Japan",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "2.0T",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Передний",
+      "fuel": "Бензин",
+      "consumption": "—"
+    },
+    "description": "Lexus ES 2017 · Китай (合肥) · пробег 63 100 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-60668758",
+      "sourceUrl": "https://www.che168.com/dealer/113985/60668758.html",
+      "photos": [
+        "https://x.autoimg.cn/2scimg/m/20221226/default-220x165.png"
+      ],
+      "priceCny": 89000,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-60594227",
+    "brand": "BMW",
+    "brandSlug": "bmw",
+    "model": "5 Series",
+    "year": 2021,
+    "type": "sedan",
+    "price": 2125896,
+    "customsCost": 502430,
+    "deliveryDays": 38,
+    "country": "Germany",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "2.0T",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Передний",
+      "fuel": "Бензин",
+      "consumption": "—"
+    },
+    "description": "BMW 5 Series 2021 · Китай (北京) · пробег 73 000 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-60594227",
+      "sourceUrl": "https://www.che168.com/dealer/507024/60594227.html",
+      "photos": [
+        "https://x.autoimg.cn/2scimg/m/20221226/default-220x165.png"
+      ],
+      "priceCny": 169800,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-60576054",
+    "brand": "Ford",
+    "brandSlug": "ford",
+    "model": "探险者",
+    "year": 2023,
+    "type": "sedan",
+    "price": 2125896,
+    "customsCost": 1032360,
+    "deliveryDays": 38,
+    "country": "USA",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "2.0T",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Полный",
+      "fuel": "Бензин",
+      "consumption": "—"
+    },
+    "description": "Ford 探险者 2023 · Китай (北京) · пробег 58 000 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-60576054",
+      "sourceUrl": "https://www.che168.com/dealer/507024/60576054.html",
+      "photos": [
+        "https://x.autoimg.cn/2scimg/m/20221226/default-220x165.png"
+      ],
+      "priceCny": 169800,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-60373270",
+    "brand": "Lexus",
+    "brandSlug": "lexus",
+    "model": "ES",
+    "year": 2025,
+    "type": "sedan",
+    "price": 2350004,
+    "customsCost": 1139932,
+    "deliveryDays": 38,
+    "country": "Japan",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "2.0T",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Передний",
+      "fuel": "Бензин",
+      "consumption": "—"
+    },
+    "description": "Lexus ES 2025 · Китай (北京) · пробег 5 500 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-60373270",
+      "sourceUrl": "https://www.che168.com/dealer/507024/60373270.html",
+      "photos": [
+        "https://x.autoimg.cn/2scimg/m/20221226/default-220x165.png"
+      ],
+      "priceCny": 187700,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-60267684",
+    "brand": "BMW",
+    "brandSlug": "bmw",
+    "model": "X5",
+    "year": 2024,
+    "type": "suv",
+    "price": 5592684,
+    "customsCost": 2707888,
+    "deliveryDays": 38,
+    "country": "Germany",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "2.0T",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Полный",
+      "fuel": "Бензин",
+      "consumption": "—"
+    },
+    "description": "BMW X5 2024 · Китай (北京) · пробег 50 300 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-60267684",
+      "sourceUrl": "https://www.che168.com/dealer/507024/60267684.html",
+      "photos": [
+        "https://x.autoimg.cn/2scimg/m/20221226/default-220x165.png"
+      ],
+      "priceCny": 446700,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-60453932",
+    "brand": "Audi",
+    "brandSlug": "audi",
+    "model": "A6L",
+    "year": 2025,
+    "type": "sedan",
+    "price": 3443000,
+    "customsCost": 1668040,
+    "deliveryDays": 38,
+    "country": "Germany",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "2.0T",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Полный",
+      "fuel": "Бензин",
+      "consumption": "—"
+    },
+    "description": "Audi A6L 2025 · Китай (北京) · пробег 22 000 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-60453932",
+      "sourceUrl": "https://www.che168.com/dealer/507024/60453932.html",
+      "photos": [
+        "https://x.autoimg.cn/2scimg/m/20221226/default-220x165.png"
+      ],
+      "priceCny": 275000,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-60470520",
+    "brand": "BMW",
+    "brandSlug": "bmw",
+    "model": "3 Series",
+    "year": 2024,
+    "type": "sedan",
+    "price": 2276136,
+    "customsCost": 1104475,
+    "deliveryDays": 38,
+    "country": "Germany",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "2.0T",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Передний",
+      "fuel": "Бензин",
+      "consumption": "—"
+    },
+    "description": "BMW 3 Series 2024 · Китай (北京) · пробег 36 000 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-60470520",
+      "sourceUrl": "https://www.che168.com/dealer/507024/60470520.html",
+      "photos": [
+        "https://x.autoimg.cn/2scimg/m/20221226/default-220x165.png"
+      ],
+      "priceCny": 181800,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-60470115",
+    "brand": "BMW",
+    "brandSlug": "bmw",
+    "model": "5 Series",
+    "year": 2025,
+    "type": "sedan",
+    "price": 3402936,
+    "customsCost": 1648809,
+    "deliveryDays": 38,
+    "country": "Germany",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "2.0T",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Передний",
+      "fuel": "Бензин",
+      "consumption": "—"
+    },
+    "description": "BMW 5 Series 2025 · Китай (北京) · пробег 16 000 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-60470115",
+      "sourceUrl": "https://www.che168.com/dealer/507024/60470115.html",
+      "photos": [
+        "https://x.autoimg.cn/2scimg/m/20221226/default-220x165.png"
+      ],
+      "priceCny": 271800,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-60267762",
+    "brand": "BMW",
+    "brandSlug": "bmw",
+    "model": "X5",
+    "year": 2026,
+    "type": "suv",
+    "price": 5506296,
+    "customsCost": 2666422,
+    "deliveryDays": 38,
+    "country": "Germany",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "2.0T",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Полный",
+      "fuel": "Бензин",
+      "consumption": "—"
+    },
+    "description": "BMW X5 2026 · Китай (北京) · пробег 10 000 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-60267762",
+      "sourceUrl": "https://www.che168.com/dealer/507024/60267762.html",
+      "photos": [
+        "https://x.autoimg.cn/2scimg/m/20221226/default-220x165.png"
+      ],
+      "priceCny": 439800,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-60350022",
+    "brand": "Audi",
+    "brandSlug": "audi",
+    "model": "Q7",
+    "year": 2025,
+    "type": "suv",
+    "price": 4254296,
+    "customsCost": 2060962,
+    "deliveryDays": 38,
+    "country": "Germany",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "2.0T",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Полный",
+      "fuel": "Бензин",
+      "consumption": "—"
+    },
+    "description": "Audi Q7 2025 · Китай (北京) · пробег 41 100 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-60350022",
+      "sourceUrl": "https://www.che168.com/dealer/507024/60350022.html",
+      "photos": [
+        "https://x.autoimg.cn/2scimg/m/20221226/default-220x165.png"
+      ],
+      "priceCny": 339800,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-60325735",
+    "brand": "Volvo",
+    "brandSlug": "volvo",
+    "model": "XC90",
+    "year": 2022,
+    "type": "crossover",
+    "price": 2601656,
+    "customsCost": 502430,
+    "deliveryDays": 38,
+    "country": "Sweden",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "2.0T",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Передний",
+      "fuel": "Бензин",
+      "consumption": "—"
+    },
+    "description": "Volvo XC90 2022 · Китай (北京) · пробег 84 700 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-60325735",
+      "sourceUrl": "https://www.che168.com/dealer/507024/60325735.html",
+      "photos": [
+        "https://x.autoimg.cn/2scimg/m/20221226/default-220x165.png"
+      ],
+      "priceCny": 207800,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-60249336",
+    "brand": "BMW",
+    "brandSlug": "bmw",
+    "model": "5 Series",
+    "year": 2026,
+    "type": "sedan",
+    "price": 3630800,
+    "customsCost": 1758184,
+    "deliveryDays": 38,
+    "country": "Germany",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "2.0T",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Передний",
+      "fuel": "Бензин",
+      "consumption": "—"
+    },
+    "description": "BMW 5 Series 2026 · Китай (合肥) · пробег 3 900 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-60249336",
+      "sourceUrl": "https://www.che168.com/dealer/113985/60249336.html",
+      "photos": [
+        "https://x.autoimg.cn/2scimg/m/20221226/default-220x165.png"
+      ],
+      "priceCny": 290000,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-60059736",
+    "brand": "Volvo",
+    "brandSlug": "volvo",
+    "model": "XC90",
+    "year": 2024,
+    "type": "crossover",
+    "price": 3242680,
+    "customsCost": 1571886,
+    "deliveryDays": 38,
+    "country": "Sweden",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "2.0T",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Передний",
+      "fuel": "Бензин",
+      "consumption": "—"
+    },
+    "description": "Volvo XC90 2024 · Китай (合肥) · пробег 39 000 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-60059736",
+      "sourceUrl": "https://www.che168.com/dealer/113985/60059736.html",
+      "photos": [
+        "https://x.autoimg.cn/2scimg/m/20221226/default-220x165.png"
+      ],
+      "priceCny": 259000,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-60434550",
+    "brand": "Toyota",
+    "brandSlug": "toyota",
+    "model": "雷凌",
+    "year": 2022,
+    "type": "sedan",
+    "price": 698616,
+    "customsCost": 497000,
+    "deliveryDays": 38,
+    "country": "Japan",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "2.0T",
+      "power": "—",
+      "transmission": "Вариатор",
+      "drive": "Передний",
+      "fuel": "Бензин",
+      "consumption": "—"
+    },
+    "description": "Toyota 雷凌 2022 · Китай (深圳) · пробег 86 000 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-60434550",
+      "sourceUrl": "https://www.che168.com/dealer/506635/60434550.html",
+      "photos": [
+        "https://x.autoimg.cn/2scimg/m/20221226/default-220x165.png"
+      ],
+      "priceCny": 55800,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-60673177",
+    "brand": "BMW",
+    "brandSlug": "bmw",
+    "model": "i3",
+    "year": 2023,
+    "type": "sedan",
+    "price": 1700216,
+    "customsCost": 1007430,
+    "deliveryDays": 38,
+    "country": "Germany",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "2.0T",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Передний",
+      "fuel": "Бензин",
+      "consumption": "—"
+    },
+    "description": "BMW i3 2023 · Китай (深圳) · пробег 35 000 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-60673177",
+      "sourceUrl": "https://www.che168.com/dealer/74082/60673177.html",
+      "photos": [
+        "https://2sc2.autoimg.cn/escimg/g33/M00/BE/66/440x330_q87_c42_autohomecar__Chto52sWByKANmxjAAahJwE92y4739.jpg"
+      ],
+      "priceCny": 135800,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-60340636",
+    "brand": "Tesla",
+    "brandSlug": "tesla",
+    "model": "Model 3",
+    "year": 2020,
+    "type": "sedan",
+    "price": 1036656,
+    "customsCost": 877100,
+    "deliveryDays": 38,
+    "country": "USA",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "Электро",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Задний",
+      "fuel": "Электро",
+      "consumption": "—"
+    },
+    "description": "Tesla Model 3 2020 · Китай (深圳) · пробег 133 000 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-60340636",
+      "sourceUrl": "https://www.che168.com/dealer/506635/60340636.html",
+      "photos": [
+        "https://2sc2.autoimg.cn/escimg/g33/M0B/66/71/440x330_q87_c42_autohomecar__ChxpVmrit8GAA6guAAjOYJtonY8006.jpg"
+      ],
+      "priceCny": 82800,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-60663700",
+    "brand": "Cadillac",
+    "brandSlug": "cadillac",
+    "model": "XTS",
+    "year": 2018,
+    "type": "sedan",
+    "price": 836336,
+    "customsCost": 877100,
+    "deliveryDays": 38,
+    "country": "USA",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "2.0T",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Передний",
+      "fuel": "Бензин",
+      "consumption": "—"
+    },
+    "description": "Cadillac XTS 2018 · Китай (北京) · пробег 120 000 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-60663700",
+      "sourceUrl": "https://www.che168.com/dealer/447382/60663700.html",
+      "photos": [
+        "https://2sc2.autoimg.cn/escimg/g34/M06/86/7B/440x330_q87_c42_autohomecar__ChxpWGsM36KAM2ZKAAexKbRzTpQ311.jpg"
+      ],
+      "priceCny": 66800,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-60084443",
+    "brand": "Audi",
+    "brandSlug": "audi",
+    "model": "A6",
+    "year": 2023,
+    "type": "sedan",
+    "price": 3128748,
+    "customsCost": 1517199,
+    "deliveryDays": 38,
+    "country": "Germany",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "2.0T",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Передний",
+      "fuel": "Бензин",
+      "consumption": "—"
+    },
+    "description": "Audi A6 2023 · Китай (西安) · пробег 30 600 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-60084443",
+      "sourceUrl": "https://www.che168.com/dealer/241965/60084443.html",
+      "photos": [
+        "https://2sc2.autoimg.cn/escimg/g33/M09/78/D2/440x330_q87_c42_autohomecar__ChxpVmsLm7-ANbEDAAG5Pi4UqlQ522.jpg"
+      ],
+      "priceCny": 249900,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-60483207",
+    "brand": "BMW",
+    "brandSlug": "bmw",
+    "model": "3 Series",
+    "year": 2025,
+    "type": "sedan",
+    "price": 2326216,
+    "customsCost": 1128514,
+    "deliveryDays": 38,
+    "country": "Germany",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "2.0T",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Передний",
+      "fuel": "Бензин",
+      "consumption": "—"
+    },
+    "description": "BMW 3 Series 2025 · Китай (西安) · пробег 7 800 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-60483207",
+      "sourceUrl": "https://www.che168.com/dealer/241965/60483207.html",
+      "photos": [
+        "https://2sc2.autoimg.cn/escimg/g33/M00/5D/9F/440x330_q87_c42_autohomecar__Chto52sIBOCARoYXAAFgxa5WDpc029.jpg"
+      ],
+      "priceCny": 185800,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-60605210",
+    "brand": "Land Rover",
+    "brandSlug": "land-rover",
+    "model": "Range Rover Sport",
+    "year": 2019,
+    "type": "suv",
+    "price": 3605760,
+    "customsCost": 886000,
+    "deliveryDays": 38,
+    "country": "UK",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "2.0T",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Передний",
+      "fuel": "Бензин",
+      "consumption": "—"
+    },
+    "description": "Land Rover Range Rover Sport 2019 · Китай (武汉) · пробег 31 500 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-60605210",
+      "sourceUrl": "https://www.che168.com/dealer/523839/60605210.html",
+      "photos": [
+        "https://2sc2.autoimg.cn/escimg/g33/M00/3E/CD/440x330_q87_c42_autohomecar__ChxpVWsE9oiAFYTOAAGbhFUfJ5g723.jpg"
+      ],
+      "priceCny": 288000,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-60339988",
+    "brand": "Audi",
+    "brandSlug": "audi",
+    "model": "Q7",
+    "year": 2018,
+    "type": "suv",
+    "price": 2201016,
+    "customsCost": 882530,
+    "deliveryDays": 38,
+    "country": "Germany",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "2.0T",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Передний",
+      "fuel": "Бензин",
+      "consumption": "—"
+    },
+    "description": "Audi Q7 2018 · Китай (成都) · пробег 65 000 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-60339988",
+      "sourceUrl": "https://www.che168.com/dealer/84424/60339988.html",
+      "photos": [
+        "https://x.autoimg.cn/2scimg/m/20221226/default-220x165.png"
+      ],
+      "priceCny": 175800,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-60484754",
+    "brand": "Land Rover",
+    "brandSlug": "land-rover",
+    "model": "Range Rover Sport",
+    "year": 2019,
+    "type": "suv",
+    "price": 3127496,
+    "customsCost": 886000,
+    "deliveryDays": 38,
+    "country": "UK",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "2.0T",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Передний",
+      "fuel": "Бензин",
+      "consumption": "—"
+    },
+    "description": "Land Rover Range Rover Sport 2019 · Китай (北京) · пробег 137 000 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-60484754",
+      "sourceUrl": "https://www.che168.com/dealer/447382/60484754.html",
+      "photos": [
+        "https://x.autoimg.cn/2scimg/m/20221226/default-220x165.png"
+      ],
+      "priceCny": 249800,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-60372089",
+    "brand": "Mercedes-Benz",
+    "brandSlug": "mercedes-benz",
+    "model": "C-Class",
+    "year": 2021,
+    "type": "sedan",
+    "price": 1375948,
+    "customsCost": 502430,
+    "deliveryDays": 38,
+    "country": "Germany",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "2.0T",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Передний",
+      "fuel": "Бензин",
+      "consumption": "—"
+    },
+    "description": "Mercedes-Benz C-Class 2021 · Китай (西安) · пробег 68 500 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-60372089",
+      "sourceUrl": "https://www.che168.com/dealer/241965/60372089.html",
+      "photos": [
+        "https://x.autoimg.cn/2scimg/m/20221226/default-220x165.png"
+      ],
+      "priceCny": 109900,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-60328935",
+    "brand": "Audi",
+    "brandSlug": "audi",
+    "model": "Q5",
+    "year": 2018,
+    "type": "crossover",
+    "price": 1238228,
+    "customsCost": 882530,
+    "deliveryDays": 38,
+    "country": "Germany",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "2.0T",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Передний",
+      "fuel": "Бензин",
+      "consumption": "—"
+    },
+    "description": "Audi Q5 2018 · Китай (西安) · пробег 62 100 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-60328935",
+      "sourceUrl": "https://www.che168.com/dealer/69550/60328935.html",
+      "photos": [
+        "https://x.autoimg.cn/2scimg/m/20221226/default-220x165.png"
+      ],
+      "priceCny": 98900,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-60327670",
+    "brand": "Lexus",
+    "brandSlug": "lexus",
+    "model": "ES",
+    "year": 2019,
+    "type": "sedan",
+    "price": 2749392,
+    "customsCost": 886000,
+    "deliveryDays": 38,
+    "country": "Japan",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "2.0T",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Передний",
+      "fuel": "Бензин",
+      "consumption": "—"
+    },
+    "description": "Lexus ES 2019 · Китай (东莞) · пробег 53 400 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-60327670",
+      "sourceUrl": "https://www.che168.com/dealer/350468/60327670.html",
+      "photos": [
+        "https://x.autoimg.cn/2scimg/m/20221226/default-220x165.png"
+      ],
+      "priceCny": 219600,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-60266522",
+    "brand": "BMW",
+    "brandSlug": "bmw",
+    "model": "X1",
+    "year": 2023,
+    "type": "crossover",
+    "price": 1374696,
+    "customsCost": 671784,
+    "deliveryDays": 38,
+    "country": "Germany",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "2.0T",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Передний",
+      "fuel": "Бензин",
+      "consumption": "—"
+    },
+    "description": "BMW X1 2023 · Китай (深圳) · пробег 46 000 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-60266522",
+      "sourceUrl": "https://www.che168.com/dealer/74082/60266522.html",
+      "photos": [
+        "https://x.autoimg.cn/2scimg/m/20221226/default-220x165.png"
+      ],
+      "priceCny": 109800,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-60666596",
+    "brand": "Audi",
+    "brandSlug": "audi",
+    "model": "S8",
+    "year": 2021,
+    "type": "sedan",
+    "price": 9740560,
+    "customsCost": 520900,
+    "deliveryDays": 38,
+    "country": "Germany",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "4.0T",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Полный",
+      "fuel": "Бензин",
+      "consumption": "—"
+    },
+    "description": "Audi S8 2021 · Китай (苏州) · пробег 43 000 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-60666596",
+      "sourceUrl": "https://www.che168.com/dealer/335626/60666596.html",
+      "photos": [
+        "https://x.autoimg.cn/2scimg/m/20221226/default-220x165.png"
+      ],
+      "priceCny": 778000,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-60751786",
+    "brand": "Bentley",
+    "brandSlug": "bentley",
+    "model": "Continental GT",
+    "year": 2021,
+    "type": "coupe",
+    "price": 20845800,
+    "customsCost": 523900,
+    "deliveryDays": 38,
+    "country": "UK",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "4.0T",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Передний",
+      "fuel": "Бензин",
+      "consumption": "—"
+    },
+    "description": "Bentley Continental GT 2021 · Китай (苏州) · пробег 27 000 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-60751786",
+      "sourceUrl": "https://www.che168.com/dealer/335626/60751786.html",
+      "photos": [
+        "https://x.autoimg.cn/2scimg/m/20221226/default-220x165.png"
+      ],
+      "priceCny": 1665000,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-60789397",
+    "brand": "Mercedes-Benz",
+    "brandSlug": "mercedes-benz",
+    "model": "CLE",
+    "year": 2026,
+    "type": "coupe",
+    "price": 3868680,
+    "customsCost": 1872366,
+    "deliveryDays": 38,
+    "country": "Germany",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "2.0T",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Передний",
+      "fuel": "Бензин",
+      "consumption": "—"
+    },
+    "description": "Mercedes-Benz CLE 2026 · Китай (苏州) · пробег 5 000 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-60789397",
+      "sourceUrl": "https://www.che168.com/dealer/335626/60789397.html",
+      "photos": [
+        "https://x.autoimg.cn/2scimg/m/20221226/default-220x165.png"
+      ],
+      "priceCny": 309000,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-60760892",
+    "brand": "Lexus",
+    "brandSlug": "lexus",
+    "model": "ES",
+    "year": 2025,
+    "type": "sedan",
+    "price": 3375392,
+    "customsCost": 1635588,
+    "deliveryDays": 38,
+    "country": "Japan",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "2.0T",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Передний",
+      "fuel": "Бензин",
+      "consumption": "—"
+    },
+    "description": "Lexus ES 2025 · Китай (东莞) · пробег 2 500 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-60760892",
+      "sourceUrl": "https://www.che168.com/dealer/350468/60760892.html",
+      "photos": [
+        "https://x.autoimg.cn/2scimg/m/20221226/default-220x165.png"
+      ],
+      "priceCny": 269600,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-60793911",
+    "brand": "Porsche",
+    "brandSlug": "porsche",
+    "model": "Cayenne",
+    "year": 2021,
+    "type": "suv",
+    "price": 5245880,
+    "customsCost": 509400,
+    "deliveryDays": 38,
+    "country": "Germany",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "3.0T",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Передний",
+      "fuel": "Бензин",
+      "consumption": "—"
+    },
+    "description": "Porsche Cayenne 2021 · Китай (苏州) · пробег 49 000 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-60793911",
+      "sourceUrl": "https://www.che168.com/dealer/335626/60793911.html",
+      "photos": [
+        "https://x.autoimg.cn/2scimg/m/20221226/default-220x165.png"
+      ],
+      "priceCny": 419000,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-60794746",
+    "brand": "Land Rover",
+    "brandSlug": "land-rover",
+    "model": "Defender",
+    "year": 2023,
+    "type": "suv",
+    "price": 9865760,
+    "customsCost": 4765965,
+    "deliveryDays": 38,
+    "country": "UK",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "5.0T",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Передний",
+      "fuel": "Бензин",
+      "consumption": "—"
+    },
+    "description": "Land Rover Defender 2023 · Китай (苏州) · пробег 37 000 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-60794746",
+      "sourceUrl": "https://www.che168.com/dealer/335626/60794746.html",
+      "photos": [
+        "https://x.autoimg.cn/2scimg/m/20221226/default-220x165.png"
+      ],
+      "priceCny": 788000,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-60794817",
+    "brand": "Porsche",
+    "brandSlug": "porsche",
+    "model": "Cayenne",
+    "year": 2025,
+    "type": "suv",
+    "price": 7862560,
+    "customsCost": 3800429,
+    "deliveryDays": 38,
+    "country": "Germany",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "3.0T",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Передний",
+      "fuel": "Бензин",
+      "consumption": "—"
+    },
+    "description": "Porsche Cayenne 2025 · Китай (苏州) · пробег 28 000 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-60794817",
+      "sourceUrl": "https://www.che168.com/dealer/335626/60794817.html",
+      "photos": [
+        "https://x.autoimg.cn/2scimg/m/20221226/default-220x165.png"
+      ],
+      "priceCny": 628000,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-60794299",
+    "brand": "Tesla",
+    "brandSlug": "tesla",
+    "model": "Model X",
+    "year": 2019,
+    "type": "sedan",
+    "price": 1727760,
+    "customsCost": 882530,
+    "deliveryDays": 38,
+    "country": "USA",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "Электро",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Передний",
+      "fuel": "Электро",
+      "consumption": "—"
+    },
+    "description": "Tesla Model X 2019 · Китай (苏州) · пробег 198 000 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-60794299",
+      "sourceUrl": "https://www.che168.com/dealer/335626/60794299.html",
+      "photos": [
+        "https://x.autoimg.cn/2scimg/m/20221226/default-220x165.png"
+      ],
+      "priceCny": 138000,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-60793397",
+    "brand": "BMW",
+    "brandSlug": "bmw",
+    "model": "4 Series",
+    "year": 2025,
+    "type": "sedan",
+    "price": 3568200,
+    "customsCost": 1728136,
+    "deliveryDays": 38,
+    "country": "Germany",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "2.0T",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Передний",
+      "fuel": "Бензин",
+      "consumption": "—"
+    },
+    "description": "BMW 4 Series 2025 · Китай (苏州) · пробег 285 000 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-60793397",
+      "sourceUrl": "https://www.che168.com/dealer/335626/60793397.html",
+      "photos": [
+        "https://x.autoimg.cn/2scimg/m/20221226/default-220x165.png"
+      ],
+      "priceCny": 285000,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-60789389",
+    "brand": "Lexus",
+    "brandSlug": "lexus",
+    "model": "ES",
+    "year": 2026,
+    "type": "sedan",
+    "price": 3212632,
+    "customsCost": 1557463,
+    "deliveryDays": 38,
+    "country": "Japan",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "2.0T",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Передний",
+      "fuel": "Бензин",
+      "consumption": "—"
+    },
+    "description": "Lexus ES 2026 · Китай (东莞) · пробег 17 300 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-60789389",
+      "sourceUrl": "https://www.che168.com/dealer/350468/60789389.html",
+      "photos": [
+        "https://x.autoimg.cn/2scimg/m/20221226/default-220x165.png"
+      ],
+      "priceCny": 256600,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-60787872",
+    "brand": "Lexus",
+    "brandSlug": "lexus",
+    "model": "LS",
+    "year": 2021,
+    "type": "sedan",
+    "price": 7244072,
+    "customsCost": 516900,
+    "deliveryDays": 38,
+    "country": "Japan",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "2.0T",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Передний",
+      "fuel": "Бензин",
+      "consumption": "—"
+    },
+    "description": "Lexus LS 2021 · Китай (东莞) · пробег 77 000 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-60787872",
+      "sourceUrl": "https://www.che168.com/dealer/350468/60787872.html",
+      "photos": [
+        "https://x.autoimg.cn/2scimg/m/20221226/default-220x165.png"
+      ],
+      "priceCny": 578600,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-60785998",
+    "brand": "Mercedes-Benz",
+    "brandSlug": "mercedes-benz",
+    "model": "GLC AMG",
+    "year": 2019,
+    "type": "crossover",
+    "price": 1978160,
+    "customsCost": 882530,
+    "deliveryDays": 38,
+    "country": "Germany",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "2.0T",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Полный",
+      "fuel": "Бензин",
+      "consumption": "—"
+    },
+    "description": "Mercedes-Benz GLC AMG 2019 · Китай (苏州) · пробег 73 000 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-60785998",
+      "sourceUrl": "https://www.che168.com/dealer/335626/60785998.html",
+      "photos": [
+        "https://x.autoimg.cn/2scimg/m/20221226/default-220x165.png"
+      ],
+      "priceCny": 158000,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-60512392",
+    "brand": "Audi",
+    "brandSlug": "audi",
+    "model": "Q5L Sportback",
+    "year": 2022,
+    "type": "hatchback",
+    "price": 2125896,
+    "customsCost": 502430,
+    "deliveryDays": 38,
+    "country": "Germany",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "2.0T",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Передний",
+      "fuel": "Бензин",
+      "consumption": "—"
+    },
+    "description": "Audi Q5L Sportback 2022 · Китай (西安) · пробег 48 100 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-60512392",
+      "sourceUrl": "https://www.che168.com/dealer/69550/60512392.html",
+      "photos": [
+        "https://x.autoimg.cn/2scimg/m/20221226/default-220x165.png"
+      ],
+      "priceCny": 169800,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-60784708",
+    "brand": "Porsche",
+    "brandSlug": "porsche",
+    "model": "Macan",
+    "year": 2022,
+    "type": "crossover",
+    "price": 3480560,
+    "customsCost": 505900,
+    "deliveryDays": 38,
+    "country": "Germany",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "2.0T",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Передний",
+      "fuel": "Бензин",
+      "consumption": "—"
+    },
+    "description": "Porsche Macan 2022 · Китай (苏州) · пробег 24 000 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-60784708",
+      "sourceUrl": "https://www.che168.com/dealer/335626/60784708.html",
+      "photos": [
+        "https://x.autoimg.cn/2scimg/m/20221226/default-220x165.png"
+      ],
+      "priceCny": 278000,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-60685712",
+    "brand": "Lexus",
+    "brandSlug": "lexus",
+    "model": "ES",
+    "year": 2024,
+    "type": "sedan",
+    "price": 3250192,
+    "customsCost": 1575492,
+    "deliveryDays": 38,
+    "country": "Japan",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "2.0T",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Передний",
+      "fuel": "Бензин",
+      "consumption": "—"
+    },
+    "description": "Lexus ES 2024 · Китай (东莞) · пробег 19 900 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-60685712",
+      "sourceUrl": "https://www.che168.com/dealer/350468/60685712.html",
+      "photos": [
+        "https://x.autoimg.cn/2scimg/m/20221226/default-220x165.png"
+      ],
+      "priceCny": 259600,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-60781092",
+    "brand": "Audi",
+    "brandSlug": "audi",
+    "model": "Q4 e-tron",
+    "year": 2025,
+    "type": "sedan",
+    "price": 1690200,
+    "customsCost": 1007430,
+    "deliveryDays": 38,
+    "country": "Germany",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "Электро",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Передний",
+      "fuel": "Электро",
+      "consumption": "—"
+    },
+    "description": "Audi Q4 e-tron 2025 · Китай (成都) · пробег 7 700 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-60781092",
+      "sourceUrl": "https://www.che168.com/dealer/84424/60781092.html",
+      "photos": [
+        "https://x.autoimg.cn/2scimg/m/20221226/default-220x165.png"
+      ],
+      "priceCny": 135000,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-60780928",
+    "brand": "Mercedes-Benz",
+    "brandSlug": "mercedes-benz",
+    "model": "SL AMG",
+    "year": 2025,
+    "type": "sedan",
+    "price": 16000560,
+    "customsCost": 7713669,
+    "deliveryDays": 38,
+    "country": "Germany",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "2.0T",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Полный",
+      "fuel": "Бензин",
+      "consumption": "—"
+    },
+    "description": "Mercedes-Benz SL AMG 2025 · Китай (苏州) · пробег 9 700 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-60780928",
+      "sourceUrl": "https://www.che168.com/dealer/335626/60780928.html",
+      "photos": [
+        "https://x.autoimg.cn/2scimg/m/20221226/default-220x165.png"
+      ],
+      "priceCny": 1278000,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-60780937",
+    "brand": "Mercedes-Benz",
+    "brandSlug": "mercedes-benz",
+    "model": "G-ClassAMG",
+    "year": 2021,
+    "type": "suv",
+    "price": 20006960,
+    "customsCost": 523900,
+    "deliveryDays": 38,
+    "country": "Germany",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "2.0T",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Передний",
+      "fuel": "Бензин",
+      "consumption": "—"
+    },
+    "description": "Mercedes-Benz G-ClassAMG 2021 · Китай (苏州) · пробег 33 500 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-60780937",
+      "sourceUrl": "https://www.che168.com/dealer/335626/60780937.html",
+      "photos": [
+        "https://x.autoimg.cn/2scimg/m/20221226/default-220x165.png"
+      ],
+      "priceCny": 1598000,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-60780823",
+    "brand": "Ferrari",
+    "brandSlug": "ferrari",
+    "model": "812",
+    "year": 2018,
+    "type": "sedan",
+    "price": 41065600,
+    "customsCost": 8383025,
+    "deliveryDays": 38,
+    "country": "Italy",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "6.5L",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Передний",
+      "fuel": "Бензин",
+      "consumption": "—"
+    },
+    "description": "Ferrari 812 2018 · Китай (苏州) · пробег 33 000 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-60780823",
+      "sourceUrl": "https://www.che168.com/dealer/335626/60780823.html",
+      "photos": [
+        "https://x.autoimg.cn/2scimg/m/20221226/default-220x165.png"
+      ],
+      "priceCny": 3280000,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-60010836",
+    "brand": "Audi",
+    "brandSlug": "audi",
+    "model": "A6",
+    "year": 2023,
+    "type": "sedan",
+    "price": 3365376,
+    "customsCost": 1630780,
+    "deliveryDays": 38,
+    "country": "Germany",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "2.0T",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Полный",
+      "fuel": "Бензин",
+      "consumption": "—"
+    },
+    "description": "Audi A6 2023 · Китай (西安) · пробег 60 300 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-60010836",
+      "sourceUrl": "https://www.che168.com/dealer/69550/60010836.html",
+      "photos": [
+        "https://x.autoimg.cn/2scimg/m/20221226/default-220x165.png"
+      ],
+      "priceCny": 268800,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-60753159",
+    "brand": "Land Rover",
+    "brandSlug": "land-rover",
+    "model": "Range Rover Sport",
+    "year": 2021,
+    "type": "suv",
+    "price": 4119080,
+    "customsCost": 831700,
+    "deliveryDays": 38,
+    "country": "UK",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "3.0L",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Передний",
+      "fuel": "Бензин",
+      "consumption": "—"
+    },
+    "description": "Land Rover Range Rover Sport 2021 · Китай (苏州) · пробег 64 000 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-60753159",
+      "sourceUrl": "https://www.che168.com/dealer/335626/60753159.html",
+      "photos": [
+        "https://x.autoimg.cn/2scimg/m/20221226/default-220x165.png"
+      ],
+      "priceCny": 329000,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-60739342",
+    "brand": "Land Rover",
+    "brandSlug": "land-rover",
+    "model": "Range Rover Sport",
+    "year": 2024,
+    "type": "suv",
+    "price": 6485360,
+    "customsCost": 3136373,
+    "deliveryDays": 38,
+    "country": "UK",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "2.0T",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Передний",
+      "fuel": "Бензин",
+      "consumption": "—"
+    },
+    "description": "Land Rover Range Rover Sport 2024 · Китай (武汉) · пробег 36 840 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-60739342",
+      "sourceUrl": "https://www.che168.com/dealer/523839/60739342.html",
+      "photos": [
+        "https://x.autoimg.cn/2scimg/m/20221226/default-220x165.png"
+      ],
+      "priceCny": 518000,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-60737408",
+    "brand": "Mercedes-Benz",
+    "brandSlug": "mercedes-benz",
+    "model": "迈巴赫S级",
+    "year": 2024,
+    "type": "sedan",
+    "price": 11618560,
+    "customsCost": 5610309,
+    "deliveryDays": 38,
+    "country": "Germany",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "2.0T",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Полный",
+      "fuel": "Бензин",
+      "consumption": "—"
+    },
+    "description": "Mercedes-Benz 迈巴赫S级 2024 · Китай (苏州) · пробег 15 000 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-60737408",
+      "sourceUrl": "https://www.che168.com/dealer/335626/60737408.html",
+      "photos": [
+        "https://x.autoimg.cn/2scimg/m/20221226/default-220x165.png"
+      ],
+      "priceCny": 928000,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-60735830",
+    "brand": "Lexus",
+    "brandSlug": "lexus",
+    "model": "RX",
+    "year": 2023,
+    "type": "sedan",
+    "price": 4326912,
+    "customsCost": 2095818,
+    "deliveryDays": 38,
+    "country": "Japan",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "2.0T",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Полный",
+      "fuel": "Бензин",
+      "consumption": "—"
+    },
+    "description": "Lexus RX 2023 · Китай (东莞) · пробег 7 500 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-60735830",
+      "sourceUrl": "https://www.che168.com/dealer/350468/60735830.html",
+      "photos": [
+        "https://x.autoimg.cn/2scimg/m/20221226/default-220x165.png"
+      ],
+      "priceCny": 345600,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-60714899",
+    "brand": "Porsche",
+    "brandSlug": "porsche",
+    "model": "Cayenne",
+    "year": 2024,
+    "type": "suv",
+    "price": 8738960,
+    "customsCost": 4223101,
+    "deliveryDays": 38,
+    "country": "Germany",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "3.0T",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Передний",
+      "fuel": "Бензин",
+      "consumption": "—"
+    },
+    "description": "Porsche Cayenne 2024 · Китай (苏州) · пробег 20 000 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-60714899",
+      "sourceUrl": "https://www.che168.com/dealer/335626/60714899.html",
+      "photos": [
+        "https://x.autoimg.cn/2scimg/m/20221226/default-220x165.png"
+      ],
+      "priceCny": 698000,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-60716688",
+    "brand": "Land Rover",
+    "brandSlug": "land-rover",
+    "model": "Range Rover",
+    "year": 2025,
+    "type": "suv",
+    "price": 14122560,
+    "customsCost": 6812229,
+    "deliveryDays": 38,
+    "country": "UK",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "3.0L",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Передний",
+      "fuel": "Бензин",
+      "consumption": "—"
+    },
+    "description": "Land Rover Range Rover 2025 · Китай (武汉) · пробег 27 600 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-60716688",
+      "sourceUrl": "https://www.che168.com/dealer/523839/60716688.html",
+      "photos": [
+        "https://x.autoimg.cn/2scimg/m/20221226/default-220x165.png"
+      ],
+      "priceCny": 1128000,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-60714735",
+    "brand": "Land Rover",
+    "brandSlug": "land-rover",
+    "model": "Discovery Sport",
+    "year": 2022,
+    "type": "suv",
+    "price": 1439800,
+    "customsCost": 502430,
+    "deliveryDays": 38,
+    "country": "UK",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "2.0T",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Передний",
+      "fuel": "Бензин",
+      "consumption": "—"
+    },
+    "description": "Land Rover Discovery Sport 2022 · Китай (武汉) · пробег 34 000 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-60714735",
+      "sourceUrl": "https://www.che168.com/dealer/523839/60714735.html",
+      "photos": [
+        "https://x.autoimg.cn/2scimg/m/20221226/default-220x165.png"
+      ],
+      "priceCny": 115000,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-60683564",
+    "brand": "Mercedes-Benz",
+    "brandSlug": "mercedes-benz",
+    "model": "S-Class",
+    "year": 2022,
+    "type": "sedan",
+    "price": 5608960,
+    "customsCost": 513900,
+    "deliveryDays": 38,
+    "country": "Germany",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "2.0T",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Передний",
+      "fuel": "Бензин",
+      "consumption": "—"
+    },
+    "description": "Mercedes-Benz S-Class 2022 · Китай (武汉) · пробег 39 900 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-60683564",
+      "sourceUrl": "https://www.che168.com/dealer/523839/60683564.html",
+      "photos": [
+        "https://x.autoimg.cn/2scimg/m/20221226/default-220x165.png"
+      ],
+      "priceCny": 448000,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-60683155",
+    "brand": "BMW",
+    "brandSlug": "bmw",
+    "model": "4 Series",
+    "year": 2026,
+    "type": "sedan",
+    "price": 3230160,
+    "customsCost": 1565877,
+    "deliveryDays": 38,
+    "country": "Germany",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "2.0T",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Передний",
+      "fuel": "Бензин",
+      "consumption": "—"
+    },
+    "description": "BMW 4 Series 2026 · Китай (武汉) · пробег 6 900 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-60683155",
+      "sourceUrl": "https://www.che168.com/dealer/523839/60683155.html",
+      "photos": [
+        "https://x.autoimg.cn/2scimg/m/20221226/default-220x165.png"
+      ],
+      "priceCny": 258000,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-60120607",
+    "brand": "Audi",
+    "brandSlug": "audi",
+    "model": "A4L",
+    "year": 2022,
+    "type": "sedan",
+    "price": 1612576,
+    "customsCost": 502430,
+    "deliveryDays": 38,
+    "country": "Germany",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "2.0T",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Передний",
+      "fuel": "Бензин",
+      "consumption": "—"
+    },
+    "description": "Audi A4L 2022 · Китай (西安) · пробег 35 200 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-60120607",
+      "sourceUrl": "https://www.che168.com/dealer/69550/60120607.html",
+      "photos": [
+        "https://x.autoimg.cn/2scimg/m/20221226/default-220x165.png"
+      ],
+      "priceCny": 128800,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-60375087",
+    "brand": "Toyota",
+    "brandSlug": "toyota",
+    "model": "Land Cruiser Prado",
+    "year": 2018,
+    "type": "suv",
+    "price": 3377896,
+    "customsCost": 7075400,
+    "deliveryDays": 38,
+    "country": "Japan",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "4.0L",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Передний",
+      "fuel": "Бензин",
+      "consumption": "—"
+    },
+    "description": "Toyota Land Cruiser Prado 2018 · Китай (北京) · пробег 93 000 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-60375087",
+      "sourceUrl": "https://www.che168.com/dealer/447382/60375087.html",
+      "photos": [
+        "https://x.autoimg.cn/2scimg/m/20221226/default-220x165.png"
+      ],
+      "priceCny": 269800,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-60627038",
+    "brand": "Mercedes-Benz",
+    "brandSlug": "mercedes-benz",
+    "model": "E-Class",
+    "year": 2025,
+    "type": "sedan",
+    "price": 3730960,
+    "customsCost": 1806261,
+    "deliveryDays": 38,
+    "country": "Germany",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "2.0T",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Передний",
+      "fuel": "Гибрид",
+      "consumption": "—"
+    },
+    "description": "Mercedes-Benz E-Class 2025 · Китай (武汉) · пробег 27 300 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-60627038",
+      "sourceUrl": "https://www.che168.com/dealer/523839/60627038.html",
+      "photos": [
+        "https://x.autoimg.cn/2scimg/m/20221226/default-220x165.png"
+      ],
+      "priceCny": 298000,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-60605224",
+    "brand": "Mercedes-Benz",
+    "brandSlug": "mercedes-benz",
+    "model": "G-Class",
+    "year": 2023,
+    "type": "suv",
+    "price": 12870560,
+    "customsCost": 6211269,
+    "deliveryDays": 38,
+    "country": "Germany",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "2.0T",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Передний",
+      "fuel": "Бензин",
+      "consumption": "—"
+    },
+    "description": "Mercedes-Benz G-Class 2023 · Китай (武汉) · пробег 39 500 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-60605224",
+      "sourceUrl": "https://www.che168.com/dealer/523839/60605224.html",
+      "photos": [
+        "https://x.autoimg.cn/2scimg/m/20221226/default-220x165.png"
+      ],
+      "priceCny": 1028000,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-60594995",
+    "brand": "Mercedes-Benz",
+    "brandSlug": "mercedes-benz",
+    "model": "C-Class",
+    "year": 2022,
+    "type": "sedan",
+    "price": 2165960,
+    "customsCost": 502430,
+    "deliveryDays": 38,
+    "country": "Germany",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "2.0T",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Передний",
+      "fuel": "Бензин",
+      "consumption": "—"
+    },
+    "description": "Mercedes-Benz C-Class 2022 · Китай (武汉) · пробег 23 400 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-60594995",
+      "sourceUrl": "https://www.che168.com/dealer/523839/60594995.html",
+      "photos": [
+        "https://x.autoimg.cn/2scimg/m/20221226/default-220x165.png"
+      ],
+      "priceCny": 173000,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-60558722",
+    "brand": "Mercedes-Benz",
+    "brandSlug": "mercedes-benz",
+    "model": "E-Class",
+    "year": 2025,
+    "type": "sedan",
+    "price": 3628296,
+    "customsCost": 1756982,
+    "deliveryDays": 38,
+    "country": "Germany",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "2.0T",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Передний",
+      "fuel": "Гибрид",
+      "consumption": "—"
+    },
+    "description": "Mercedes-Benz E-Class 2025 · Китай (武汉) · пробег 19 000 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-60558722",
+      "sourceUrl": "https://www.che168.com/dealer/523839/60558722.html",
+      "photos": [
+        "https://x.autoimg.cn/2scimg/m/20221226/default-220x165.png"
+      ],
+      "priceCny": 289800,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-60573516",
+    "brand": "Lexus",
+    "brandSlug": "lexus",
+    "model": "RX",
+    "year": 2024,
+    "type": "sedan",
+    "price": 5466232,
+    "customsCost": 2642691,
+    "deliveryDays": 38,
+    "country": "Japan",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "2.0T",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Полный",
+      "fuel": "Бензин",
+      "consumption": "—"
+    },
+    "description": "Lexus RX 2024 · Китай (东莞) · пробег 17 200 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-60573516",
+      "sourceUrl": "https://www.che168.com/dealer/350468/60573516.html",
+      "photos": [
+        "https://x.autoimg.cn/2scimg/m/20221226/default-220x165.png"
+      ],
+      "priceCny": 436600,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-60514378",
+    "brand": "Audi",
+    "brandSlug": "audi",
+    "model": "A6L",
+    "year": 2022,
+    "type": "sedan",
+    "price": 2353760,
+    "customsCost": 502430,
+    "deliveryDays": 38,
+    "country": "Germany",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "2.0T",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Передний",
+      "fuel": "Бензин",
+      "consumption": "—"
+    },
+    "description": "Audi A6L 2022 · Китай (西安) · пробег 66 400 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-60514378",
+      "sourceUrl": "https://www.che168.com/dealer/69550/60514378.html",
+      "photos": [
+        "https://x.autoimg.cn/2scimg/m/20221226/default-220x165.png"
+      ],
+      "priceCny": 188000,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-60511716",
+    "brand": "Audi",
+    "brandSlug": "audi",
+    "model": "A6L",
+    "year": 2026,
+    "type": "sedan",
+    "price": 3377896,
+    "customsCost": 1636790,
+    "deliveryDays": 38,
+    "country": "Germany",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "2.0T",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Передний",
+      "fuel": "Бензин",
+      "consumption": "—"
+    },
+    "description": "Audi A6L 2026 · Китай (西安) · пробег 10 700 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-60511716",
+      "sourceUrl": "https://www.che168.com/dealer/69550/60511716.html",
+      "photos": [
+        "https://x.autoimg.cn/2scimg/m/20221226/default-220x165.png"
+      ],
+      "priceCny": 269800,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-60393247",
+    "brand": "Audi",
+    "brandSlug": "audi",
+    "model": "Q5L",
+    "year": 2025,
+    "type": "crossover",
+    "price": 3002296,
+    "customsCost": 1456502,
+    "deliveryDays": 38,
+    "country": "Germany",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "2.0T",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Передний",
+      "fuel": "Бензин",
+      "consumption": "—"
+    },
+    "description": "Audi Q5L 2025 · Китай (成都) · пробег 3 800 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-60393247",
+      "sourceUrl": "https://www.che168.com/dealer/84424/60393247.html",
+      "photos": [
+        "https://x.autoimg.cn/2scimg/m/20221226/default-220x165.png"
+      ],
+      "priceCny": 239800,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  },
+  {
+    "id": "che168-60304314",
+    "brand": "Audi",
+    "brandSlug": "audi",
+    "model": "A6L",
+    "year": 2024,
+    "type": "sedan",
+    "price": 3104960,
+    "customsCost": 1505781,
+    "deliveryDays": 38,
+    "country": "Germany",
+    "imageColor": "#1a3a5c",
+    "specs": {
+      "engine": "2.0T",
+      "power": "—",
+      "transmission": "Автомат",
+      "drive": "Полный",
+      "fuel": "Бензин",
+      "consumption": "—"
+    },
+    "description": "Audi A6L 2024 · Китай (西安) · пробег 41 600 км. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.",
+    "sync": {
+      "source": "autohome",
+      "sourceId": "che168-60304314",
+      "sourceUrl": "https://www.che168.com/dealer/69550/60304314.html",
+      "photos": [
+        "https://x.autoimg.cn/2scimg/m/20221226/default-220x165.png"
+      ],
+      "priceCny": 248000,
+      "exchangeRate": 12.52,
+      "exchangeBank": "VTB",
+      "exchangeRateAt": "2026-12-11T09:12:06.266Z",
+      "customsSource": "tks.ru",
+      "syncedAt": "2026-12-11T09:12:27.094Z"
+    }
+  }
+]

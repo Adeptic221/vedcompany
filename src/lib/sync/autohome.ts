@@ -8,6 +8,7 @@ import {
   parsePowerHp,
 } from "@/lib/customs/calculate";
 import { isChinaBrandSlug, isChinaCountry } from "@/lib/catalog/china";
+import { fetchReefApiChe168Catalog } from "@/lib/sync/reefapi-che168";
 
 export interface AutohomeRawCar {
   sourceId: string;
@@ -26,14 +27,15 @@ export interface AutohomeRawCar {
 }
 
 function countryForBrandSlug(slug: string): string {
-  if (["toyota", "lexus", "honda", "nissan", "mazda", "subaru"].includes(slug)) return "Japan";
+  if (["toyota", "lexus", "honda", "nissan", "mazda", "subaru", "mitsubishi", "suzuki", "infiniti"].includes(slug)) return "Japan";
   if (["hyundai", "kia", "genesis"].includes(slug)) return "Korea";
   if (slug === "volvo") return "Sweden";
   if (slug === "skoda") return "Czech Republic";
-  if (slug === "land-rover") return "UK";
-  if (slug === "tesla") return "USA";
-  if (slug === "peugeot") return "France";
-  if (["bmw", "mercedes", "audi", "porsche", "volkswagen"].includes(slug)) return "Germany";
+  if (["land-rover", "jaguar", "bentley", "rolls-royce", "aston-martin", "mini"].includes(slug)) return "UK";
+  if (["tesla", "cadillac", "buick", "chevrolet", "ford", "jeep", "lincoln", "dodge"].includes(slug)) return "USA";
+  if (["peugeot", "citroen", "renault"].includes(slug)) return "France";
+  if (["maserati", "ferrari", "lamborghini", "alfa-romeo", "fiat"].includes(slug)) return "Italy";
+  if (["bmw", "mercedes", "mercedes-benz", "audi", "porsche", "volkswagen", "smart"].includes(slug)) return "Germany";
   if (isChinaBrandSlug(slug)) return "China";
   return "Other";
 }
@@ -249,6 +251,11 @@ function buildApiUrl(baseUrl: string, limit: number): string {
 }
 
 export async function fetchAutohomeCatalog(): Promise<AutohomeRawCar[]> {
+  if (process.env.REEF_API_KEY?.trim()) {
+    const reefCars = await fetchReefApiChe168Catalog();
+    if (reefCars.length > 0) return reefCars;
+  }
+
   const apiKey = process.env.AUTOHOME_API_KEY?.trim();
   const apiUrl = process.env.AUTOHOME_API_URL?.trim();
   const limit = Number(process.env.AUTOHOME_API_LIMIT ?? DEFAULT_LIMIT) || DEFAULT_LIMIT;

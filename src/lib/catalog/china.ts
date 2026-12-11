@@ -50,6 +50,14 @@ const CHINA_BRAND_SLUGS = new Set([
   "fangchengbao",
   "trumpchi",
   "gac-aion",
+  "bestune",
+  "baojun",
+  "jac",
+  "jmc",
+  "arcfox",
+  "forthing",
+  "kaiyi",
+  "venucia",
 ]);
 
 export function isChinaCountry(country: string | undefined | null): boolean {

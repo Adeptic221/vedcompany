@@ -237,6 +237,15 @@ const MODEL_TRANSLATIONS: Array<[RegExp, string]> = [
   [/轩逸/g, "Sylphy"],
   [/奇骏/g, "X-Trail"],
   [/逍客/g, "Qashqai"],
+  [/英仕派/g, "Inspire"],
+  [/宝来/g, "Bora"],
+  [/朗逸/g, "Lavida"],
+  [/速腾/g, "Sagitar"],
+  [/探岳/g, "Tayron"],
+  [/皓影/g, "Breeze"],
+  [/型格/g, "Integra"],
+  [/威兰达/g, "Wildlander"],
+  [/雷凌/g, "Levin"],
 ];
 
 function resolveBrand(item: ReefChe168Listing): BrandInfo | null {
@@ -264,15 +273,14 @@ function extractModel(title: string, brand: BrandInfo): string {
   model = model.replace(new RegExp(`^${brandEscaped}\\s+`, "i"), "").trim();
   model = model.replace(/\(进口\)|进口/g, "").trim();
 
-  // If mostly Chinese characters remain, keep Latin tokens or fallback
-  if (/[\u4e00-\u9fff]/.test(model)) {
-    const latin = model.match(/[A-Za-z0-9][A-Za-z0-9\-+\s]*/g)?.join(" ").trim();
-    if (latin && latin.length >= 2) {
-      model = latin;
-    }
-  }
+  // Strip any remaining Chinese characters so CJK never leaks into titles/descriptions
+  model = model
+    .replace(/[\u4e00-\u9fff\u3000-\u303f\uff00-\uffef]+/g, " ")
+    .replace(/\(\s*\)/g, "")
+    .replace(/\s+/g, " ")
+    .trim();
 
-  return model.replace(/\s+/g, " ").trim() || "Model";
+  return model || "Model";
 }
 
 function inferCarType(model: string, title: string): CarType {

@@ -438,7 +438,7 @@ export function mapReefChe168Listing(item: ReefChe168Listing): AutohomeRawCar | 
     priceCny,
     photos: [photo],
     specs: extractSpecs(title),
-    descriptionRu: `${brand.brand} ${model} ${year}${mileagePart}. Проверка, выкуп и доставка под ключ в РФ.`,
+    descriptionRu: `${brand.brand} ${model} ${year}${mileagePart}.`,
     deliveryDays: 38,
     country: brand.country,
     firstRegistration:

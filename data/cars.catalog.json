@@ -19,7 +19,7 @@
       "fuel": "Бензин",
       "consumption": "—"
     },
-    "description": "Kia KX3 2021 · пробег 48 200 км. Проверка, выкуп и доставка под ключ в РФ.",
+    "description": "Kia KX3 2021 · пробег 48 200 км.",
     "sync": {
       "source": "autohome",
       "sourceId": "che168-58149196",
@@ -56,7 +56,7 @@
       "fuel": "Бензин",
       "consumption": "—"
     },
-    "description": "BMW 1 Series 2018 · пробег 136 000 км. Проверка, выкуп и доставка под ключ в РФ.",
+    "description": "BMW 1 Series 2018 · пробег 136 000 км.",
     "sync": {
       "source": "autohome",
       "sourceId": "che168-60392683",
@@ -93,7 +93,7 @@
       "fuel": "Гибрид",
       "consumption": "—"
     },
-    "description": "Honda Accord 2023 · пробег 49 000 км. Проверка, выкуп и доставка под ключ в РФ.",
+    "description": "Honda Accord 2023 · пробег 49 000 км.",
     "sync": {
       "source": "autohome",
       "sourceId": "che168-60622918",
@@ -130,7 +130,7 @@
       "fuel": "Бензин",
       "consumption": "—"
     },
-    "description": "Toyota Sienna 2020 · пробег 89 000 км. Проверка, выкуп и доставка под ключ в РФ.",
+    "description": "Toyota Sienna 2020 · пробег 89 000 км.",
     "sync": {
       "source": "autohome",
       "sourceId": "che168-57827156",
@@ -167,7 +167,7 @@
       "fuel": "Бензин",
       "consumption": "—"
     },
-    "description": "Jeep Wrangler 2019 · пробег 63 000 км. Проверка, выкуп и доставка под ключ в РФ.",
+    "description": "Jeep Wrangler 2019 · пробег 63 000 км.",
     "sync": {
       "source": "autohome",
       "sourceId": "che168-59630641",
@@ -204,7 +204,7 @@
       "fuel": "Бензин",
       "consumption": "—"
     },
-    "description": "BMW X3 2020 · пробег 74 000 км. Проверка, выкуп и доставка под ключ в РФ.",
+    "description": "BMW X3 2020 · пробег 74 000 км.",
     "sync": {
       "source": "autohome",
       "sourceId": "che168-60287999",
@@ -241,7 +241,7 @@
       "fuel": "Электро",
       "consumption": "—"
     },
-    "description": "Tesla Model 3 2021 · пробег 74 000 км. Проверка, выкуп и доставка под ключ в РФ.",
+    "description": "Tesla Model 3 2021 · пробег 74 000 км.",
     "sync": {
       "source": "autohome",
       "sourceId": "che168-60796651",
@@ -278,7 +278,7 @@
       "fuel": "Бензин",
       "consumption": "—"
     },
-    "description": "Cadillac CT6 2020 · пробег 35 000 км. Проверка, выкуп и доставка под ключ в РФ.",
+    "description": "Cadillac CT6 2020 · пробег 35 000 км.",
     "sync": {
       "source": "autohome",
       "sourceId": "che168-60542237",
@@ -315,7 +315,7 @@
       "fuel": "Бензин",
       "consumption": "—"
     },
-    "description": "Audi A4L 2022 · пробег 79 000 км. Проверка, выкуп и доставка под ключ в РФ.",
+    "description": "Audi A4L 2022 · пробег 79 000 км.",
     "sync": {
       "source": "autohome",
       "sourceId": "che168-60673773",
@@ -352,7 +352,7 @@
       "fuel": "Бензин",
       "consumption": "—"
     },
-    "description": "Audi A3 2024 · пробег 22 000 км. Проверка, выкуп и доставка под ключ в РФ.",
+    "description": "Audi A3 2024 · пробег 22 000 км.",
     "sync": {
       "source": "autohome",
       "sourceId": "che168-60388206",
@@ -389,7 +389,7 @@
       "fuel": "Бензин",
       "consumption": "—"
     },
-    "description": "Toyota Land Cruiser Prado 2020 · пробег 120 000 км. Проверка, выкуп и доставка под ключ в РФ.",
+    "description": "Toyota Land Cruiser Prado 2020 · пробег 120 000 км.",
     "sync": {
       "source": "autohome",
       "sourceId": "che168-57333177",
@@ -426,7 +426,7 @@
       "fuel": "Бензин",
       "consumption": "—"
     },
-    "description": "BMW 3 Series 2024 · пробег 36 000 км. Проверка, выкуп и доставка под ключ в РФ.",
+    "description": "BMW 3 Series 2024 · пробег 36 000 км.",
     "sync": {
       "source": "autohome",
       "sourceId": "che168-60526426",
@@ -463,7 +463,7 @@
       "fuel": "Бензин",
       "consumption": "—"
     },
-    "description": "BMW 3 Series 2026 · пробег 7 000 км. Проверка, выкуп и доставка под ключ в РФ.",
+    "description": "BMW 3 Series 2026 · пробег 7 000 км.",
     "sync": {
       "source": "autohome",
       "sourceId": "che168-59951583",
@@ -500,7 +500,7 @@
       "fuel": "Бензин",
       "consumption": "—"
     },
-    "description": "Audi Q5L 2026 · пробег 11 000 км. Проверка, выкуп и доставка под ключ в РФ.",
+    "description": "Audi Q5L 2026 · пробег 11 000 км.",
     "sync": {
       "source": "autohome",
       "sourceId": "che168-60079582",
@@ -537,7 +537,7 @@
       "fuel": "Бензин",
       "consumption": "—"
     },
-    "description": "Audi Q7 2020 · пробег 76 800 км. Проверка, выкуп и доставка под ключ в РФ.",
+    "description": "Audi Q7 2020 · пробег 76 800 км.",
     "sync": {
       "source": "autohome",
       "sourceId": "che168-60758611",
@@ -574,7 +574,7 @@
       "fuel": "Бензин",
       "consumption": "—"
     },
-    "description": "Audi Q5L 2025 · пробег 14 500 км. Проверка, выкуп и доставка под ключ в РФ.",
+    "description": "Audi Q5L 2025 · пробег 14 500 км.",
     "sync": {
       "source": "autohome",
       "sourceId": "che168-60515180",
@@ -611,7 +611,7 @@
       "fuel": "Гибрид",
       "consumption": "—"
     },
-    "description": "Toyota Alphard 2022 · пробег 117 000 км. Проверка, выкуп и доставка под ключ в РФ.",
+    "description": "Toyota Alphard 2022 · пробег 117 000 км.",
     "sync": {
       "source": "autohome",
       "sourceId": "che168-58916398",
@@ -648,7 +648,7 @@
       "fuel": "Бензин",
       "consumption": "—"
     },
-    "description": "Land Rover Range Rover 2021 · пробег 57 000 км. Проверка, выкуп и доставка под ключ в РФ.",
+    "description": "Land Rover Range Rover 2021 · пробег 57 000 км.",
     "sync": {
       "source": "autohome",
       "sourceId": "che168-60278876",
@@ -685,7 +685,7 @@
       "fuel": "Гибрид",
       "consumption": "—"
     },
-    "description": "Toyota Alphard 2024 · пробег 16 000 км. Проверка, выкуп и доставка под ключ в РФ.",
+    "description": "Toyota Alphard 2024 · пробег 16 000 км.",
     "sync": {
       "source": "autohome",
       "sourceId": "che168-60468560",
@@ -722,7 +722,7 @@
       "fuel": "Бензин",
       "consumption": "—"
     },
-    "description": "Mercedes-Benz S-Class 2022 · пробег 48 000 км. Проверка, выкуп и доставка под ключ в РФ.",
+    "description": "Mercedes-Benz S-Class 2022 · пробег 48 000 км.",
     "sync": {
       "source": "autohome",
       "sourceId": "che168-60312710",

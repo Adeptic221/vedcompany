@@ -46,16 +46,65 @@ const RECYCLING_VOLUME_LIMIT_CC = 3_000;
 const RECYCLING_EV_POWER_LIMIT_HP = 80;
 
 /**
- * Commercial M1 recycling coefficients (base × coeff), approximate 2026 schedule
- * by engine volume when льготный does not apply (>160 hp or volume >3L).
+ * Коммерческая шкала ПП № 1291 (ред. 1713), ДВС, по ступеням мощности.
+ * Ступени (л.с.): ≤160 | 160–190 | 190–220 | 220–250 | 250–280 | 280–310 |
+ * 310–340 | 340–370 | 370–400 | 400–430 | 430–460 | 460–500 | >500.
+ * Сумма = 20 000 ₽ × коэффициент. Льгота физлица (3 400 / 5 200 ₽) — только ≤160 л.с. и ≤3 000 см³.
  */
-const RECYCLING_COMMERCIAL: { maxCc: number; newCoeff: number; oldCoeff: number }[] = [
-  { maxCc: 1000, newCoeff: 12.8, oldCoeff: 21.4 },
-  { maxCc: 2000, newCoeff: 37.5, oldCoeff: 62.4 },
-  { maxCc: 3000, newCoeff: 112.52, oldCoeff: 170.36 },
-  { maxCc: 3500, newCoeff: 130.0, oldCoeff: 210.0 },
-  { maxCc: Infinity, newCoeff: 150.0, oldCoeff: 250.0 },
-];
+const UTIL_HP_UPPER = [160, 190, 220, 250, 280, 310, 340, 370, 400, 430, 460, 500];
+type UtilBand = "le1" | "1_2" | "2_3" | "3_35" | "35p";
+/** Index 0 = до 160 л.с., … 12 = свыше 500. Для ≤1000 см³ строки выше 250 л.с. одинаковые. */
+const UTIL_COEFF_BY_BAND: Record<UtilBand, { newK: number[]; oldK: number[] }> = {
+  le1: {
+    newK: [14.88, 15.36, 15.84, 16.2, 17.28, 17.28, 17.28, 17.28, 17.28, 17.28, 17.28, 17.28, 17.28],
+    oldK: [27.6, 28.44, 29.28, 30.12, 30.12, 30.12, 30.12, 30.12, 30.12, 30.12, 30.12, 30.12, 30.12],
+  },
+  "1_2": {
+    newK: [40.04, 45, 47.64, 50.52, 57.12, 64.56, 72.96, 83.16, 94.8, 108, 123.24, 140.4, 160.08],
+    oldK: [70.44, 74.64, 79.2, 83.88, 91.92, 100.56, 110.16, 120.6, 132, 144.6, 158.4, 173.4, 189.84],
+  },
+  "2_3": {
+    newK: [112.52, 115.34, 118.2, 120.12, 126, 131.04, 136.32, 141.72, 147.48, 153.36, 159.48, 165.84, 172.44],
+    oldK: [170.36, 172.8, 175.08, 177.6, 183, 188.52, 193.68, 199.08, 204.72, 210.48, 216.36, 222.36, 228.6],
+  },
+  "3_35": {
+    newK: [129.2, 131.76, 134.4, 137.16, 140.52, 144, 151.92, 160.32, 169.2, 178.44, 188.28, 198.6, 209.52],
+    oldK: [197.81, 200.04, 202.2, 204.36, 207.24, 212.4, 217.8, 224.28, 231, 237.96, 245.04, 252.48, 260.04],
+  },
+  "35p": {
+    newK: [164.53, 167.28, 170.16, 173.04, 176.52, 180, 186.36, 192.88, 199.68, 206.64, 213.84, 221.28, 229.08],
+    oldK: [216.29, 219.48, 222.84, 226.2, 231.36, 236.64, 249.6, 263.4, 277.92, 293.16, 309.36, 326.4, 344.28],
+  },
+};
+
+function utilsBand(cc: number): UtilBand {
+  if (cc <= 1000) return "le1";
+  if (cc <= 2000) return "1_2";
+  if (cc <= 3000) return "2_3";
+  if (cc <= 3500) return "3_35";
+  return "35p";
+}
+
+/** Коэффициент перечня ПП № 1291 (ред. 1713) для ДВС; утильсбор = 20 000 × K. */
+function utilsborCoefficient(cc: number, hp: number | undefined, older: boolean): number {
+  const idx = hp == null ? 0 : UTIL_HP_UPPER.findIndex((upper) => hp <= upper);
+  const step = idx === -1 ? 12 : idx;
+  const row = UTIL_COEFF_BY_BAND[utilsBand(cc)];
+  return older ? row.oldK[step] : row.newK[step];
+}
+
+/** Электромобили и EREV: 30-минутная мощность электромотора, 9 строк перечня ПП № 1291 (ред. 1713). */
+const UTIL_EV_HP_UPPER = [80, 100, 130, 160, 190, 220, 250, 280];
+const UTIL_EV_K = {
+  newK: [40.04, 49.56, 65.88, 78, 92.4, 109.68, 129.96, 153.96, 182.4],
+  oldK: [70.44, 82.08, 95.64, 111.36, 129.72, 151.2, 176.16, 205.2, 239.04],
+};
+
+function evUtilsborCoefficient(hp: number | undefined, older: boolean): number {
+  const idx = hp == null ? 0 : UTIL_EV_HP_UPPER.findIndex((upper) => hp <= upper);
+  const step = idx === -1 ? UTIL_EV_K.newK.length - 1 : idx;
+  return older ? UTIL_EV_K.oldK[step] : UTIL_EV_K.newK[step];
+}
 
 /** Under-3y: value brackets in EUR → { percent, minEuroPerCc }. Decision 107. */
 const UNDER3_BY_VALUE: { maxEuro: number; percent: number; minEurPerCc: number }[] = [
@@ -115,7 +164,9 @@ export function customsClearanceFee(priceRub: number): number {
 }
 
 function isElectric(fuel?: CustomsFuel): boolean {
-  return String(fuel || "").toLowerCase() === "electric";
+  const f = String(fuel || "").trim().toLowerCase();
+  // Каталог пишет «Электро», API — «electric» / «ev».
+  return f === "electric" || f === "ev" || f === "электро";
 }
 
 export function calculateRecyclingFee(input: {
@@ -125,7 +176,8 @@ export function calculateRecyclingFee(input: {
   fuel?: CustomsFuel;
 }): number {
   const { ageYears, engineVolumeCc, powerHp, fuel } = input;
-  const older = ageYears > 3;
+  // Год выпуска → возраст целым числом: 3 года и больше уже «старше 3 лет».
+  const older = ageYears >= 3;
   const cc = Math.max(0, engineVolumeCc || 0);
   const hp = powerHp != null && Number.isFinite(powerHp) ? powerHp : undefined;
   const ev = isElectric(fuel);
@@ -143,8 +195,9 @@ export function calculateRecyclingFee(input: {
     return older ? RECYCLING_PREF_OLD : RECYCLING_PREF_NEW;
   }
 
-  const row = pickRate(RECYCLING_COMMERCIAL, ev ? 2000 : cc || 2000);
-  const coeff = older ? row.oldCoeff : row.newCoeff;
+  const coeff = ev
+    ? evUtilsborCoefficient(hp, older)
+    : utilsborCoefficient(cc || 2000, hp, older);
   return Math.round(RECYCLING_BASE * coeff);
 }
 
@@ -197,7 +250,7 @@ export function estimateCustoms(input: CustomsInput): CustomsResult {
     vat = stp.vat;
   } else {
     const cc = Math.max(1, Math.round(input.engineVolumeCc));
-    if (ageYears <= 3) {
+    if (ageYears < 3) {
       duty = unifiedDutyUnder3(priceRub, cc, euroRate);
     } else if (ageYears <= 5) {
       duty = unifiedDutyByCc(cc, euroRate, AGE_3_TO_5_EUR_PER_CC);
@@ -234,13 +287,15 @@ export async function calculateCustoms(input: CustomsInput): Promise<CustomsResu
 }
 
 export function parseEngineVolumeCc(engineStr: string): number {
-  const match = String(engineStr || "").match(/([\d.]+)\s*[lL]/);
+  // Accepts "2.0T", "1.5L", "3.0 л"
+  const match = String(engineStr || "").match(/(\d+(?:\.\d+)?)\s*[LlTtл]/);
   if (match) return Math.round(parseFloat(match[1]) * 1000);
   return 2000;
 }
 
 export function parsePowerHp(powerStr: string): number | undefined {
-  const match = String(powerStr || "").match(/([\d.]+)\s*hp/i);
+  // Accepts "245 hp", "245 л.с.", "245 лс"
+  const match = String(powerStr || "").match(/(\d+(?:\.\d+)?)\s*(?:hp|л\.?\s*с\.?|лс)/i);
   if (!match) return undefined;
   const n = parseFloat(match[1]);
   return Number.isFinite(n) ? n : undefined;
@@ -267,7 +322,7 @@ export function getCustomsAgeBand(
     ? Math.max(0, yearOrAge)
     : carAgeYears(yearOrAge, opts?.now);
 
-  if (ageYears <= 3) {
+  if (ageYears < 3) {
     return {
       key: "under3",
       ageYears,

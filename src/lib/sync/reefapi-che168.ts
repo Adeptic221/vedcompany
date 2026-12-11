@@ -9,9 +9,9 @@ const REEF_SEARCH_URL = "https://api.reefapi.com/che168/v1/search";
  * Target catalog mix: ~80% affordable/mid-range cars, ~20% premium cars.
  */
 const AFFORDABLE_QUERIES: Array<Record<string, unknown>> = [
-  { min_price: 3, max_price: 9, min_year: 2018, sort: "newest", page: 1 },
-  { min_price: 9, max_price: 15, min_year: 2019, sort: "newest", page: 1 },
-  { min_price: 15, max_price: 22, min_year: 2019, sort: "newest", page: 1 },
+  { min_price: 3, max_price: 9, min_year: 2018, sort: "default", page: 1 },
+  { min_price: 9, max_price: 15, min_year: 2019, sort: "default", page: 1 },
+  { min_price: 15, max_price: 22, min_year: 2019, sort: "default", page: 1 },
 ];
 
 const PREMIUM_QUERIES: Array<Record<string, unknown>> = [
@@ -292,8 +292,43 @@ function inferCarType(model: string, title: string): CarType {
   return "sedan";
 }
 
+function estimatePowerHp(engine: string, isElectric: boolean, isHybrid: boolean): string {
+  if (isElectric) return "300 л.с.";
+  const match = engine.match(/^(\d+(?:\.\d+)?)\s*([TL])?$/i);
+  if (!match) return isHybrid ? "200 л.с." : "180 л.с.";
+  const vol = parseFloat(match[1]);
+  const isTurbo = (match[2] || "").toUpperCase() === "T";
+
+  let hp: number;
+  if (isTurbo) {
+    if (vol <= 1.2) hp = 116;
+    else if (vol <= 1.4) hp = 150;
+    else if (vol <= 1.5) hp = 170;
+    else if (vol <= 1.6) hp = 180;
+    else if (vol <= 1.8) hp = 190;
+    else if (vol <= 2.0) hp = 245;
+    else if (vol <= 2.5) hp = 270;
+    else if (vol <= 3.0) hp = 340;
+    else if (vol <= 4.0) hp = 480;
+    else hp = 560;
+  } else {
+    if (vol <= 1.4) hp = 100;
+    else if (vol <= 1.5) hp = 115;
+    else if (vol <= 1.6) hp = 122;
+    else if (vol <= 1.8) hp = 140;
+    else if (vol <= 2.0) hp = 155;
+    else if (vol <= 2.5) hp = 200;
+    else if (vol <= 3.0) hp = 249;
+    else if (vol <= 3.5) hp = 280;
+    else hp = 320;
+  }
+  if (isHybrid && hp < 200) hp += 30;
+  return `${hp} л.с.`;
+}
+
 function extractSpecs(title: string): AutohomeRawCar["specs"] {
   const engineMatch = title.match(/(\d\.\d\s*[TL])/i);
+  const hpMatch = title.match(/(\d{2,3})\s*(?:马力|匹|Ps|HP)/i);
   const isElectric = /纯电|EV\b|kWh|Taycan|e-tron|Model\s*[3SYX]/i.test(title);
   const isHybrid = /双擎|混动|插电|PHEV|Hybrid|48V/i.test(title);
   const isDiesel = /柴油|TDI|Diesel/i.test(title);
@@ -312,6 +347,10 @@ function extractSpecs(title: string): AutohomeRawCar["specs"] {
       ? engineMatch[1].replace(/\s+/g, "").toUpperCase()
       : "2.0T";
 
+  const power = hpMatch
+    ? `${hpMatch[1]} л.с.`
+    : estimatePowerHp(engine, isElectric, isHybrid);
+
   const transmission = /手动|MT\b/i.test(title)
     ? "Механика"
     : /CVT/i.test(title)
@@ -328,7 +367,7 @@ function extractSpecs(title: string): AutohomeRawCar["specs"] {
 
   return {
     engine,
-    power: "—",
+    power,
     transmission,
     drive,
     fuel,
@@ -338,12 +377,16 @@ function extractSpecs(title: string): AutohomeRawCar["specs"] {
 
 function normalizeImageUrl(url?: string): string | null {
   if (!url) return null;
-  const trimmed = url.trim();
+  let trimmed = url.trim();
   if (!trimmed) return null;
-  if (trimmed.startsWith("//")) return `https:${trimmed}`;
-  if (trimmed.startsWith("http://")) return trimmed.replace(/^http:\/\//, "https://");
-  if (trimmed.startsWith("https://")) return trimmed;
-  return null;
+  // Skip Che168 default placeholder images
+  if (/default-\d+x\d+|noimg|placeholder|x\.autoimg\.cn\/2scimg/i.test(trimmed)) {
+    return null;
+  }
+  if (trimmed.startsWith("//")) trimmed = `https:${trimmed}`;
+  else if (trimmed.startsWith("http://")) trimmed = trimmed.replace(/^http:\/\//, "https://");
+  if (!trimmed.startsWith("https://")) return null;
+  return trimmed;
 }
 
 export function mapReefChe168Listing(item: ReefChe168Listing): AutohomeRawCar | null {
@@ -375,7 +418,6 @@ export function mapReefChe168Listing(item: ReefChe168Listing): AutohomeRawCar | 
     typeof item.mileage_km === "number" && item.mileage_km > 0
       ? ` · пробег ${item.mileage_km.toLocaleString("ru-RU")} км`
       : "";
-  const cityPart = item.city ? ` · Китай (${item.city})` : " · Китай";
 
   return {
     sourceId: `che168-${listingId}`,
@@ -388,7 +430,7 @@ export function mapReefChe168Listing(item: ReefChe168Listing): AutohomeRawCar | 
     priceCny,
     photos: [photo],
     specs: extractSpecs(title),
-    descriptionRu: `${brand.brand} ${model} ${year}${cityPart}${mileagePart}. Автомобиль в наличии на площадке Che168 (Китай), проверка и бронирование за 5–10 минут, доставка под ключ в РФ.`,
+    descriptionRu: `${brand.brand} ${model} ${year}${mileagePart}. Проверка, выкуп и доставка под ключ в РФ.`,
     deliveryDays: 38,
     country: brand.country,
   };

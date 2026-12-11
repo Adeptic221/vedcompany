@@ -3,7 +3,22 @@ import type { AutohomeRawCar } from "@/lib/sync/autohome";
 import { isChinaBrandSlug } from "@/lib/catalog/china";
 
 const REEF_SEARCH_URL = "https://api.reefapi.com/che168/v1/search";
-const DEFAULT_PAGES = 3;
+
+/**
+ * Price bands in 万元 (10,000 CNY).
+ * Target catalog mix: ~80% affordable/mid-range cars, ~20% premium cars.
+ */
+const AFFORDABLE_QUERIES: Array<Record<string, unknown>> = [
+  { min_price: 3, max_price: 9, min_year: 2018, sort: "newest", page: 1 },
+  { min_price: 9, max_price: 15, min_year: 2019, sort: "newest", page: 1 },
+  { min_price: 15, max_price: 22, min_year: 2019, sort: "newest", page: 1 },
+];
+
+const PREMIUM_QUERIES: Array<Record<string, unknown>> = [
+  { min_price: 25, min_year: 2020, sort: "default", page: 1 },
+];
+
+const PREMIUM_SHARE = 0.2;
 
 export interface ReefChe168Listing {
   listing_id?: number | string;
@@ -379,54 +394,72 @@ export function mapReefChe168Listing(item: ReefChe168Listing): AutohomeRawCar | 
   };
 }
 
+async function fetchReefQuery(
+  apiKey: string,
+  body: Record<string, unknown>,
+  seenIds: Set<string>
+): Promise<AutohomeRawCar[]> {
+  const cars: AutohomeRawCar[] = [];
+  try {
+    const res = await fetch(REEF_SEARCH_URL, {
+      method: "POST",
+      headers: {
+        "x-api-key": apiKey,
+        "Content-Type": "application/json",
+        Accept: "application/json",
+      },
+      body: JSON.stringify(body),
+      next: { revalidate: 0 },
+    });
+
+    if (!res.ok) {
+      console.error("[reefapi] query error:", res.status, await res.text().catch(() => ""));
+      return cars;
+    }
+
+    const payload = (await res.json()) as ReefSearchResponse;
+    const results = payload.data?.results ?? [];
+
+    for (const item of results) {
+      const mapped = mapReefChe168Listing(item);
+      if (!mapped || seenIds.has(mapped.sourceId)) continue;
+      seenIds.add(mapped.sourceId);
+      cars.push(mapped);
+    }
+  } catch (e) {
+    console.error("[reefapi] query fetch failed:", e);
+  }
+  return cars;
+}
+
 export async function fetchReefApiChe168Catalog(): Promise<AutohomeRawCar[]> {
   const apiKey = process.env.REEF_API_KEY?.trim();
   if (!apiKey) return [];
 
-  const maxPages = Math.min(
-    10,
-    Math.max(1, Number(process.env.REEF_API_PAGES ?? DEFAULT_PAGES) || DEFAULT_PAGES)
-  );
-
   const seenIds = new Set<string>();
-  const cars: AutohomeRawCar[] = [];
+  const affordable: AutohomeRawCar[] = [];
+  const premium: AutohomeRawCar[] = [];
 
-  for (let page = 1; page <= maxPages; page++) {
-    try {
-      const res = await fetch(REEF_SEARCH_URL, {
-        method: "POST",
-        headers: {
-          "x-api-key": apiKey,
-          "Content-Type": "application/json",
-          Accept: "application/json",
-        },
-        body: JSON.stringify({ page }),
-        next: { revalidate: 0 },
-      });
-
-      if (!res.ok) {
-        console.error(`[reefapi] page ${page} error:`, res.status, await res.text().catch(() => ""));
-        break;
-      }
-
-      const payload = (await res.json()) as ReefSearchResponse;
-      const results = payload.data?.results ?? [];
-      if (results.length === 0) break;
-
-      for (const item of results) {
-        const mapped = mapReefChe168Listing(item);
-        if (!mapped || seenIds.has(mapped.sourceId)) continue;
-        seenIds.add(mapped.sourceId);
-        cars.push(mapped);
-      }
-
-      if (payload.data?.pagination?.has_more === false) break;
-    } catch (e) {
-      console.error(`[reefapi] page ${page} fetch failed:`, e);
-      break;
-    }
+  for (const query of AFFORDABLE_QUERIES) {
+    const batch = await fetchReefQuery(apiKey, query, seenIds);
+    affordable.push(...batch);
   }
 
-  console.info(`[reefapi] Fetched ${cars.length} foreign-brand cars from Che168 (${maxPages} pages)`);
+  for (const query of PREMIUM_QUERIES) {
+    const batch = await fetchReefQuery(apiKey, query, seenIds);
+    premium.push(...batch);
+  }
+
+  // Cap premium cars to 20% of the final catalog (affordable = 80%, premium = 20%)
+  const maxPremium =
+    affordable.length > 0
+      ? Math.max(1, Math.round((affordable.length * PREMIUM_SHARE) / (1 - PREMIUM_SHARE)))
+      : premium.length;
+  const selectedPremium = premium.slice(0, maxPremium);
+  const cars = [...affordable, ...selectedPremium];
+
+  console.info(
+    `[reefapi] Fetched ${cars.length} foreign-brand cars from Che168 (${affordable.length} affordable, ${selectedPremium.length} premium)`
+  );
   return cars;
 }

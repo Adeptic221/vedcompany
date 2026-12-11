@@ -441,6 +441,10 @@ export function mapReefChe168Listing(item: ReefChe168Listing): AutohomeRawCar | 
     descriptionRu: `${brand.brand} ${model} ${year}${mileagePart}. Проверка, выкуп и доставка под ключ в РФ.`,
     deliveryDays: 38,
     country: brand.country,
+    firstRegistration:
+      typeof item.first_registration === "string" && /^\d{4}-\d{1,2}$/.test(item.first_registration)
+        ? item.first_registration
+        : undefined,
   };
 }
 

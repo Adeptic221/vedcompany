@@ -11,6 +11,8 @@ export interface CustomsInput {
   priceRub: number;
   engineVolumeCc: number;
   ageYears: number;
+  /** Точный возраст в месяцах (предпочтительно). Если не задан — ageYears × 12. */
+  ageMonths?: number;
   /** Fuel / powertrain; Electric uses STP-style estimate instead of единые ставки. */
   fuel?: CustomsFuel;
   /** Engine power in hp — used for recycling fee льготный threshold (≤160). */
@@ -169,15 +171,40 @@ function isElectric(fuel?: CustomsFuel): boolean {
   return f === "electric" || f === "ev" || f === "электро";
 }
 
+/**
+ * Возраст в месяцах по дате первой регистрации («ГГГГ-ММ» из ReefAPI).
+ * Если даты нет — как в правилах без документа: с 1 июля года выпуска.
+ */
+export function ageMonthsFromRegistration(
+  firstRegistration: string | undefined,
+  fallbackYear: number,
+  now = new Date()
+): number {
+  const nowMonthIndex = now.getFullYear() * 12 + now.getMonth(); // 0-based month index
+  const m = String(firstRegistration || "").match(/^(\d{4})-(\d{1,2})$/);
+  let regMonthIndex: number;
+  if (m) {
+    regMonthIndex = Number(m[1]) * 12 + (Number(m[2]) - 1);
+  } else {
+    regMonthIndex = fallbackYear * 12 + 6; // 1 июля года
+  }
+  return Math.max(0, nowMonthIndex - regMonthIndex);
+}
+
+const UTIL_OLDER_FROM_MONTHS = 36; // «старше 3 лет»
+const DUTY_UNDER3_BELOW_MONTHS = 36; // «до 3 лет»
+const DUTY_3_TO_5_MAX_MONTHS = 60; // «от 3 до 5 лет» включительно
+
 export function calculateRecyclingFee(input: {
   ageYears: number;
+  ageMonths?: number;
   engineVolumeCc: number;
   powerHp?: number;
   fuel?: CustomsFuel;
 }): number {
   const { ageYears, engineVolumeCc, powerHp, fuel } = input;
-  // Год выпуска → возраст целым числом: 3 года и больше уже «старше 3 лет».
-  const older = ageYears >= 3;
+  const ageMonths = input.ageMonths ?? ageYears * 12;
+  const older = ageMonths >= UTIL_OLDER_FROM_MONTHS;
   const cc = Math.max(0, engineVolumeCc || 0);
   const hp = powerHp != null && Number.isFinite(powerHp) ? powerHp : undefined;
   const ev = isElectric(fuel);
@@ -237,6 +264,7 @@ function estimateElectricStp(priceRub: number): { duty: number; vat: number } {
 export function estimateCustoms(input: CustomsInput): CustomsResult {
   const priceRub = Math.max(0, Number(input.priceRub) || 0);
   const ageYears = Math.max(0, Number(input.ageYears) || 0);
+  const ageMonths = Math.max(0, Number(input.ageMonths ?? ageYears * 12) || 0);
   const euroRate = getEuroRate(input.euroRate);
   const fuel = input.fuel;
   const clearanceFee = customsClearanceFee(priceRub);
@@ -250,9 +278,9 @@ export function estimateCustoms(input: CustomsInput): CustomsResult {
     vat = stp.vat;
   } else {
     const cc = Math.max(1, Math.round(input.engineVolumeCc));
-    if (ageYears < 3) {
+    if (ageMonths < DUTY_UNDER3_BELOW_MONTHS) {
       duty = unifiedDutyUnder3(priceRub, cc, euroRate);
-    } else if (ageYears <= 5) {
+    } else if (ageMonths <= DUTY_3_TO_5_MAX_MONTHS) {
       duty = unifiedDutyByCc(cc, euroRate, AGE_3_TO_5_EUR_PER_CC);
     } else {
       duty = unifiedDutyByCc(cc, euroRate, AGE_OVER_5_EUR_PER_CC);
@@ -262,6 +290,7 @@ export function estimateCustoms(input: CustomsInput): CustomsResult {
 
   const recyclingFee = calculateRecyclingFee({
     ageYears,
+    ageMonths,
     engineVolumeCc: input.engineVolumeCc,
     powerHp: input.powerHp,
     fuel,

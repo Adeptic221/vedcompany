@@ -2,6 +2,7 @@ import type { Car, CarType } from "@/types/car";
 import type { VtbExchangeRate } from "@/types/sync";
 import { convertCnyToRub } from "@/lib/exchange/vtb";
 import {
+  ageMonthsFromRegistration,
   calculateCustoms,
   getEuroRate,
   parseEngineVolumeCc,
@@ -24,6 +25,8 @@ export interface AutohomeRawCar {
   descriptionRu: string;
   deliveryDays?: number;
   country?: string;
+  /** Дата первой регистрации «ГГГГ-ММ» (ReefAPI first_registration). */
+  firstRegistration?: string;
 }
 
 function countryForBrandSlug(slug: string): string {
@@ -293,11 +296,12 @@ export async function fetchAutohomeCatalog(): Promise<AutohomeRawCar[]> {
 
 export async function mapAutohomeToCatalog(raw: AutohomeRawCar, exchangeRate: VtbExchangeRate): Promise<Car> {
   const priceRub = convertCnyToRub(raw.priceCny, exchangeRate);
-  const ageYears = Math.max(0, new Date().getFullYear() - raw.year);
+  const ageMonths = ageMonthsFromRegistration(raw.firstRegistration, raw.year);
   const customs = await calculateCustoms({
     priceRub,
     engineVolumeCc: parseEngineVolumeCc(raw.specs.engine),
-    ageYears,
+    ageYears: Math.floor(ageMonths / 12),
+    ageMonths,
     fuel: raw.specs.fuel,
     powerHp: parsePowerHp(raw.specs.power),
     euroRate: getEuroRate(),
@@ -311,6 +315,7 @@ export async function mapAutohomeToCatalog(raw: AutohomeRawCar, exchangeRate: Vt
     type: raw.type,
     price: priceRub,
     customsCost: customs.totalRub,
+    firstRegistration: raw.firstRegistration,
     deliveryDays: raw.deliveryDays ?? 45,
     country: raw.country ?? countryForBrandSlug(raw.brandSlug),
     imageColor: "#1a3a5c",

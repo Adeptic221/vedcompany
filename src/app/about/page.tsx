@@ -86,22 +86,6 @@ export default function AboutPage() {
           ))}
         </div>
 
-        <h2 className="mt-14 text-xs uppercase tracking-[0.2em] text-white/50">Почему VED</h2>
-        <ul className="mt-5 space-y-3 text-sm leading-relaxed text-white/65">
-          <li className="border-l border-white/20 pl-4">
-            Прозрачный расчёт: цена авто, таможня и доставка — до начала работы.
-          </li>
-          <li className="border-l border-white/20 pl-4">
-            Сопровождение на каждом этапе, а не «просто ссылка на объявление».
-          </li>
-          <li className="border-l border-white/20 pl-4">
-            Каталог и подбор аналогов — чтобы быстрее найти подходящий вариант.
-          </li>
-          <li className="border-l border-white/20 pl-4">
-            Связь с менеджером онлайн: заявка на сайте, мессенджеры, личный кабинет.
-          </li>
-        </ul>
-
         <CompanyRequisites className="mt-14" />
 
         <div className="mt-8 border border-white/10 bg-white/[0.03] p-6 text-sm leading-relaxed text-white/50">

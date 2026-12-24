@@ -8,5 +8,15 @@
     "passwordSalt": "22201450323aefda650f526fe2a6a9b3",
     "authProvider": "email",
     "createdAt": "2026-08-13T13:18:39.430Z"
+  },
+  {
+    "id": "748e6523-c6aa-4e32-a6f0-f186d90a54bc",
+    "email": "fr.an.k.lin.z.ac.h.ar.y6.98@gmail.com",
+    "name": "SmUcrIUZvstNxmnvhzFnj",
+    "phone": "5962363547",
+    "passwordHash": "8ce485527178de17a289b3cda9f21e12fa4c3ecd64c5a4ca1a2d2591eb73f32a",
+    "passwordSalt": "9725fbb139e8d1222940297616706727",
+    "authProvider": "email",
+    "createdAt": "2026-12-24T04:48:07.904Z"
   }
 ]

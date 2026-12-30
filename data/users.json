@@ -18,15 +18,5 @@
     "passwordSalt": "9725fbb139e8d1222940297616706727",
     "authProvider": "email",
     "createdAt": "2026-12-24T04:48:07.904Z"
-  },
-  {
-    "id": "fe89d8bd-0f0b-4bcb-8a83-f1dc472ee768",
-    "email": "docs-live-check@example.com",
-    "name": "Проверка документов",
-    "phone": "+79001112244",
-    "passwordHash": "b5386564d019157d632a7e3970a21bc027de4de59b924d51bf9fa9a11700b14e",
-    "passwordSalt": "5073a0c44fa87f9e72e4444c2b1b8808",
-    "authProvider": "email",
-    "createdAt": "2026-12-30T04:58:46.990Z"
   }
 ]

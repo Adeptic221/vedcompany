@@ -33,7 +33,7 @@ export async function POST(request: Request) {
 
     if (!user.passwordHash || !user.passwordSalt) {
       return NextResponse.json(
-        { error: "Этот аккаунт входит по SMS. Выберите вкладку SMS." },
+        { error: "Этот аккаунт входит по звонку. Выберите вкладку «Звонок»." },
         { status: 400 }
       );
     }

@@ -57,7 +57,6 @@ export function AuthForm({ mode }: { mode: Mode }) {
   const [password, setPassword] = useState("");
   const [code, setCode] = useState("");
   const [codeSent, setCodeSent] = useState(false);
-  const [devCode, setDevCode] = useState("");
   const [phoneMasked, setPhoneMasked] = useState("");
   const [error, setError] = useState("");
   const [info, setInfo] = useState("");
@@ -106,48 +105,44 @@ export function AuthForm({ mode }: { mode: Mode }) {
     }
   }
 
-  async function sendSmsCode() {
+  async function requestCall() {
     setLoading(true);
     setError("");
     setInfo("");
-    setDevCode("");
     try {
-      const res = await fetch("/api/auth/sms/send", {
+      const res = await fetch("/api/auth/call/send", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ phone }),
       });
       const data = await res.json().catch(() => ({}));
       if (!res.ok) {
-        setError(data.error || "Не удалось отправить SMS");
+        setError(data.error || "Не удалось выполнить звонок");
         return;
       }
       setCodeSent(true);
       setPhoneMasked(data.phoneMasked || phone);
-      if (data.devCode) {
-        setDevCode(String(data.devCode));
-        setInfo(`Режим разработки: код ${data.devCode}`);
-      } else {
-        setInfo(`Код отправлен на ${data.phoneMasked || "ваш телефон"}`);
-      }
+      setInfo(
+        `Сейчас на ${data.phoneMasked || "ваш телефон"} поступит звонок. Отвечать на него не нужно.`
+      );
     } catch {
-      setError("Ошибка сети при отправке SMS");
+      setError("Ошибка сети при запросе звонка");
     } finally {
       setLoading(false);
     }
   }
 
-  async function onSmsSubmit(e: React.FormEvent) {
+  async function onCallSubmit(e: React.FormEvent) {
     e.preventDefault();
     if (!codeSent) {
-      await sendSmsCode();
+      await requestCall();
       return;
     }
 
     setLoading(true);
     setError("");
     try {
-      const res = await fetch("/api/auth/sms/verify", {
+      const res = await fetch("/api/auth/call/verify", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
@@ -178,8 +173,8 @@ export function AuthForm({ mode }: { mode: Mode }) {
       </h1>
       <p className="text-sm text-white/50">
         {isRegister
-          ? "Создайте аккаунт по email. SMS — дополнительный способ."
-          : "Войдите по email и паролю. SMS — если так удобнее."}
+          ? "Создайте аккаунт по email. Вход по звонку — дополнительный способ."
+          : "Войдите по email и паролю или по звонку на ваш телефон."}
       </p>
 
       <div className="grid grid-cols-2 gap-2">
@@ -211,15 +206,15 @@ export function AuthForm({ mode }: { mode: Mode }) {
               : "border border-white/20 text-white/70 hover:border-white/50"
           }`}
         >
-          SMS
+          Звонок
         </button>
       </div>
       <p className="text-[11px] text-white/35">
-        Основной способ — email. SMS можно использовать, если так удобнее.
+        Основной способ — email. По звонку код — это последние 4 цифры номера, с которого вам позвонят.
       </p>
 
       {method === "sms" ? (
-        <form onSubmit={onSmsSubmit} className="flex flex-col gap-4">
+        <form onSubmit={onCallSubmit} className="flex flex-col gap-4">
           {isRegister && (
             <input
               type="text"
@@ -237,7 +232,6 @@ export function AuthForm({ mode }: { mode: Mode }) {
               setPhone(e.target.value);
               setCodeSent(false);
               setCode("");
-              setDevCode("");
             }}
             placeholder="+7 (___) ___-__-__"
             className="ved-select"
@@ -248,39 +242,45 @@ export function AuthForm({ mode }: { mode: Mode }) {
 
           {codeSent && (
             <>
+              <div className="border border-white/15 bg-white/[0.04] px-4 py-3 text-sm leading-relaxed text-white/75">
+                <p className="text-white">Вам поступит входящий звонок.</p>
+                <p className="mt-2">
+                  Отвечать не нужно. Посмотрите номер, с которого звонили, и введите
+                  последние 4 цифры этого номера.
+                </p>
+                <p className="mt-2 text-white/55">
+                  Пример: если звонили с номера, который заканчивается на{" "}
+                  <span className="text-white">14-35</span>, введите{" "}
+                  <span className="tracking-[0.2em] text-white">1435</span>.
+                </p>
+              </div>
               <input
                 type="text"
                 inputMode="numeric"
                 pattern="[0-9]*"
                 value={code}
                 onChange={(e) =>
-                  setCode(e.target.value.replace(/\D/g, "").slice(0, 6))
+                  setCode(e.target.value.replace(/\D/g, "").slice(0, 4))
                 }
-                placeholder="Код из SMS"
+                placeholder="Последние 4 цифры номера"
                 className="ved-select tracking-[0.3em]"
                 autoComplete="one-time-code"
                 required
-                minLength={6}
-                maxLength={6}
+                minLength={4}
+                maxLength={4}
               />
               <button
                 type="button"
-                onClick={sendSmsCode}
+                onClick={requestCall}
                 disabled={loading}
                 className="text-left text-xs text-white/50 underline-offset-4 hover:text-white hover:underline disabled:opacity-50"
               >
-                Отправить код ещё раз {phoneMasked ? `(${phoneMasked})` : ""}
+                Позвонить ещё раз {phoneMasked ? `(${phoneMasked})` : ""}
               </button>
             </>
           )}
 
           {info && <p className="text-sm text-white/60">{info}</p>}
-          {devCode && (
-            <p className="border border-amber-300/30 bg-amber-300/10 px-3 py-2 text-sm text-amber-100">
-              Dev-код:{" "}
-              <span className="font-medium tracking-widest">{devCode}</span>
-            </p>
-          )}
           {error && <p className="text-sm text-red-300">{error}</p>}
 
           <button
@@ -292,7 +292,7 @@ export function AuthForm({ mode }: { mode: Mode }) {
               ? "..."
               : codeSent
                 ? "Подтвердить и войти"
-                : "Получить код"}
+                : "Позвонить мне"}
           </button>
         </form>
       ) : (

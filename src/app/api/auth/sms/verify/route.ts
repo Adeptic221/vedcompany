@@ -1,10 +1,13 @@
 import { NextResponse } from "next/server";
 import { normalizePhone } from "@/lib/auth/phone";
 import {
-  clearOtp,
-  getOtp,
+  OTP_COOKIE,
+  clearOtpCookieOptions,
   hashOtpCode,
-  setOtp,
+  otpCookieOptions,
+  readCookie,
+  readOtpCookie,
+  sealOtpCookie,
 } from "@/lib/auth/otp-store";
 import { createSessionToken, userCookieOptions } from "@/lib/auth/session";
 import { upsertUserByPhone } from "@/lib/auth/users-store";
@@ -37,39 +40,39 @@ export async function POST(request: Request) {
       );
     }
 
-    const otp = await getOtp(phone);
-    if (!otp) {
+    const otp = await readOtpCookie(readCookie(request, OTP_COOKIE));
+    if (!otp || otp.phone !== phone) {
       return NextResponse.json(
         { error: "Сначала запросите код" },
         { status: 400 }
       );
     }
     if (Date.now() > otp.expiresAt) {
-      await clearOtp(phone);
-      return NextResponse.json(
+      const res = NextResponse.json(
         { error: "Код истёк. Запросите новый." },
         { status: 400 }
       );
+      res.cookies.set(clearOtpCookieOptions());
+      return res;
     }
     if (otp.attempts >= MAX_ATTEMPTS) {
-      await clearOtp(phone);
-      return NextResponse.json(
+      const res = NextResponse.json(
         { error: "Слишком много попыток. Запросите новый код." },
         { status: 429 }
       );
+      res.cookies.set(clearOtpCookieOptions());
+      return res;
     }
 
     const hash = await hashOtpCode(code);
     if (hash !== otp.codeHash) {
       otp.attempts += 1;
-      await setOtp(otp);
-      return NextResponse.json(
-        { error: "Неверный код" },
-        { status: 401 }
-      );
+      const sealed = await sealOtpCookie(otp);
+      const res = NextResponse.json({ error: "Неверный код" }, { status: 401 });
+      if (sealed) res.cookies.set(otpCookieOptions(sealed));
+      return res;
     }
 
-    await clearOtp(phone);
     const user = await upsertUserByPhone({
       phone,
       name: body.name,
@@ -85,6 +88,7 @@ export async function POST(request: Request) {
 
     const res = NextResponse.json({ user });
     res.cookies.set(userCookieOptions(token));
+    res.cookies.set(clearOtpCookieOptions());
     return res;
   } catch (err) {
     console.error("[auth/sms/verify]", err);

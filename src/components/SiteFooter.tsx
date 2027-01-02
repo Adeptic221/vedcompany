@@ -11,6 +11,7 @@ const FOOTER_LINKS = [
   { href: "/legal/consent", label: "Согласие на ПДн" },
   { href: "/legal/cookies", label: "Cookies" },
   { href: "/about", label: "О компании" },
+  { href: "/app", label: "Приложение" },
 ] as const;
 
 export function SiteFooter() {

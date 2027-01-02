@@ -9,6 +9,7 @@ import { VedLogo } from "./VedLogo";
 const links = [
   { href: "/catalog", label: "Каталог" },
   { href: "/about", label: "О компании" },
+  { href: "/app", label: "Приложение" },
 ];
 
 export function Header() {

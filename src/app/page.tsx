@@ -6,6 +6,7 @@ import { JsonLd } from "@/components/JsonLd";
 import { HomeHeroSketch } from "@/components/HomeHeroSketch";
 import { PageBackground } from "@/components/PageBackground";
 import { SiteFooter } from "@/components/SiteFooter";
+import { AppDownloadBadges } from "@/components/AppDownloadBadges";
 import { SITE_DESCRIPTION, SITE_NAME, SITE_TITLE, SITE_URL } from "@/lib/seo/site";
 
 export const metadata: Metadata = {
@@ -63,6 +64,13 @@ export default function HomePage() {
                 Связь с менеджером
               </p>
               <ContactButtons size="sm" />
+            </div>
+
+            <div className="mt-8 border-t border-white/10 pt-8">
+              <p className="mb-3 text-xs uppercase tracking-[0.2em] text-white/50">
+                Приложение
+              </p>
+              <AppDownloadBadges size="sm" />
             </div>
           </div>
 

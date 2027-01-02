@@ -9,6 +9,7 @@ import {
   SITE_TITLE,
   SITE_URL,
 } from "@/lib/seo/site";
+import { getSiteVerification } from "@/lib/seo/verification";
 import "./globals.css";
 
 const geistSans = Geist({
@@ -83,9 +84,7 @@ export const metadata: Metadata = {
     "mobile-web-app-capable": "yes",
     "apple-mobile-web-app-capable": "yes",
   },
-  ...(process.env.GOOGLE_SITE_VERIFICATION
-    ? { verification: { google: process.env.GOOGLE_SITE_VERIFICATION } }
-    : {}),
+  verification: getSiteVerification(),
 };
 
 export const viewport: Viewport = {

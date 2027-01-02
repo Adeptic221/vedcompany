@@ -1,27 +1,34 @@
-================================================================================
-  GOOGLE SEARCH CONSOLE - vedcompany.ru
-================================================================================
+ПОИСКОВИКИ — vedcompany.ru
+==========================
 
-SHAG 1 - Search Console: https://search.google.com/search-console
-  Vojdite cherez Google-akkaunt.
+Сайт должен быть добавлен в кабинеты вебмастера. Без этого шага Google, Яндекс и Bing
+могут долго не показывать vedcompany.ru в поиске.
 
-SHAG 2 - Dobavit sajt: "Prefiks URL" -> https://vedcompany.ru
+Основной адрес сайта: https://www.vedcompany.ru
+Sitemap: https://www.vedcompany.ru/sitemap.xml
 
-SHAG 3A - Meta-teg (prosche):
-  1. Metod "HTML-teg" -> skopirujte content= iz meta-tega
-  2. Netlify -> Environment variables -> Add:
-       GOOGLE_SITE_VERIFICATION = vash_kod
-  3. Trigger deploy without cache
-  4. V Search Console -> "Podtverdit"
+1) Яндекс Вебмастер — https://webmaster.yandex.ru
+   Добавить сайт https://www.vedcompany.ru
+   Подтвердить права: мета-тег yandex-verification
+   Прислать код из content="..." — его нужно поставить на сайт.
+   После подтверждения: Индексирование → Файлы Sitemap → добавить sitemap.xml
 
-SHAG 3B - DNS (dlya "Domen"):
-  Reg.ru -> TXT @ -> google-site-verification=...
+2) Google Search Console — https://search.google.com/search-console
+   Добавить ресурс с префиксом URL: https://www.vedcompany.ru
+   Подтвердить права: HTML-тег google-site-verification
+   Прислать код из content="..."
+   После подтверждения: Файлы Sitemap → sitemap.xml → Отправить
+   Проверка URL главной → Запросить индексирование
 
-SHAG 4 - Sitemap:
-  Fajly Sitemap -> vvesti: sitemap.xml -> Otpravit
+3) Bing Webmaster — https://www.bing.com/webmasters
+   Можно импортировать сайт из Google Search Console
+   либо подтвердить мета-тегом msvalidate.01 и прислать код.
+   Sitemap: https://www.vedcompany.ru/sitemap.xml
 
-SHAG 5 - Proverka URL -> Zaprosit indeksirovanie
+Mail.ru и поиск Yahoo обычно берут данные из Яндекса и Bing.
 
-Sitemap: https://vedcompany.ru/sitemap.xml
-Netlify env: https://app.netlify.com/sites/dashing-eclair-d67cad/configuration/env
-================================================================================
+После получения кодов их нужно прописать на Vercel:
+  GOOGLE_SITE_VERIFICATION
+  YANDEX_SITE_VERIFICATION
+  BING_SITE_VERIFICATION
+и заново опубликовать сайт.

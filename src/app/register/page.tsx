@@ -1,9 +1,15 @@
+import type { Metadata } from "next";
 import { Suspense } from "react";
 import { Header } from "@/components/Header";
 import { PageBackground } from "@/components/PageBackground";
 import { AuthForm } from "@/components/auth/AuthForm";
 
 export const dynamic = "force-dynamic";
+
+export const metadata: Metadata = {
+  title: "Регистрация",
+  robots: { index: false, follow: false },
+};
 
 export default function RegisterPage() {
   return (

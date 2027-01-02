@@ -8,14 +8,14 @@ import { CompanyRequisites } from "@/components/CompanyRequisites";
 export const metadata: Metadata = {
   title: "О компании",
   description:
-    "VED — сервис импорта авто под заказ: подбор, расчёты, оформление и логистика в Россию.",
+    "vedcompany.ru — ВЭД: сервис импорта авто под заказ. Подбор, расчёты, оформление и логистика в Россию.",
   alternates: {
     canonical: "/about",
   },
   openGraph: {
     title: "О компании VED",
     description:
-      "VED — сервис импорта авто под заказ: подбор, расчёты, оформление и логистика в Россию.",
+      "vedcompany.ru — ВЭД: сервис импорта авто под заказ. Подбор, расчёты, оформление и логистика в Россию.",
     url: "/about",
   },
 };

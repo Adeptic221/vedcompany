@@ -20,9 +20,9 @@ import { CarCardMini } from "@/components/CarCardMini";
 import { SiteFooter } from "@/components/SiteFooter";
 
 export const metadata: Metadata = {
-  title: "Каталог автомобилей",
+  title: "Каталог автомобилей для импорта",
   description:
-    "Каталог автомобилей для импорта под ключ: цены, расчёт таможни, доставка. Фильтры по марке, модели и бюджету.",
+    "Каталог vedcompany.ru: автомобили для импорта под ключ из Китая, Кореи, Японии и Германии. Цены, расчёт таможни и доставка по России.",
   alternates: {
     canonical: "/catalog",
   },
